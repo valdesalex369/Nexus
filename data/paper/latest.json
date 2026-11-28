@@ -1,42 +1,37 @@
 {
-  "at": "2026-11-28T05:00:57.318918+00:00",
+  "at": "2026-11-28T14:14:31.079691+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 59945.0,
-      "changePct": -2.291696893135581,
+      "price": 59088.0,
+      "changePct": -3.7661296343559676,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1661.79,
-      "changePct": -3.9559776852223942,
+      "price": 1641.28,
+      "changePct": -4.728509828888924,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 71.55,
-      "changePct": -1.5468701785386108,
+      "price": 70.3,
+      "changePct": -3.871144615515291,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 554.31,
-      "changePct": -1.547271969105751,
+      "price": 549.52,
+      "changePct": -2.27358882202317,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/28fhud54demcvkruclzzlqkpuafz5trcuh8d2gfopump",
-      "tokenAddress": "28FHuD54DEmcVkrUCLZZLqKPUAFZ5TrCuH8d2gfopump",
-      "description": "bob says"
-    },
-    {
-      "url": "https://dexscreener.com/solana/3wsqunarnsh5pyt6etkbq7uujdgkptfea2xfvdewpump",
-      "tokenAddress": "3WsqUNArNSh5pYt6eTKbQ7uUJDgkPtFEA2XFvdEWpump",
-      "description": "Every legend starts at zero."
+      "url": "https://dexscreener.com/solana/atbasdcwrhhvg23drnwpjqx6kx7ivok5o8ysnmu1pump",
+      "tokenAddress": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
+      "description": "Deep in the cave, Bitcoin Inu is mining the future\u2014one glowing block at a time. \u26cf\ufe0f\ud83d\udc15\ud83d\udfe0"
     },
     {
       "url": "https://dexscreener.com/solana/b9wbjdj4fbhmszmoxakjstawuepajukbysvnk5zapump",
@@ -44,9 +39,19 @@
       "description": ""
     },
     {
+      "url": "https://dexscreener.com/solana/3wsqunarnsh5pyt6etkbq7uujdgkptfea2xfvdewpump",
+      "tokenAddress": "3WsqUNArNSh5pYt6eTKbQ7uUJDgkPtFEA2XFvdEWpump",
+      "description": "Every legend starts at zero."
+    },
+    {
       "url": "https://dexscreener.com/solana/8n6wf11pluueuu8b1hbndjhtzyl4bbr8yrdps6znpump",
       "tokenAddress": "8N6WF11pLUUeUu8b1HbnDJHTzyL4bbr8YRdPS6Znpump",
       "description": "PrismeIce works like a prism for your crypto. Your deposit keeps earning, and a slice of the yield goes to real nature p"
+    },
+    {
+      "url": "https://dexscreener.com/solana/wzvwlfthgm14nn8hrdoyieexvvdudmzgmhus3vlpump",
+      "tokenAddress": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+      "description": "Borrow against your NFTs, split a piece into shares and watch every position. One quiet toolkit, no wallet needed."
     },
     {
       "url": "https://dexscreener.com/solana/recrfwnxrbtudwdnvoknv5h4hlqubadzmjwkfshpump",
@@ -54,19 +59,14 @@
       "description": "Official community coin of MOSTO, the memecoin terminal built by meme traders, for meme traders. We listen to our commun"
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+      "url": "https://dexscreener.com/solana/28fhud54demcvkruclzzlqkpuafz5trcuh8d2gfopump",
+      "tokenAddress": "28FHuD54DEmcVkrUCLZZLqKPUAFZ5TrCuH8d2gfopump",
+      "description": "bob says"
     },
     {
       "url": "https://dexscreener.com/solana/85cqsfgbi8mbzxipppbppxuv7j1ha8tbwhjf4gkw6mhg",
       "tokenAddress": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
       "description": "Rizzmas is more than a memecoin, it\u2019s a year-round celebration tied to global cultural events, offering unmatched engage"
-    },
-    {
-      "url": "https://dexscreener.com/solana/5q6dkfforcgdqndgqnf7tpuacfnym8vm4k2nfb7fpump",
-      "tokenAddress": "5Q6DKFFoRCGdqNDGQNF7TPUacfNyM8VM4K2NfB7Fpump",
-      "description": "\ud83c\udf84 THE WAIT IS OVER.\n\nHalf Shiba. Half Machine. All Holiday Spirit.\n\nCYBERMAS has awakened. The cybersecurity Christmas m"
     }
   ],
   "fearGreed": {
