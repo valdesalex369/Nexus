@@ -1,42 +1,52 @@
 {
-  "at": "2026-11-28T14:14:31.079691+00:00",
+  "at": "2026-11-28T21:47:09.989670+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 59088.0,
-      "changePct": -3.7661296343559676,
+      "price": 59193.0,
+      "changePct": -0.9344766104328226,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1641.28,
-      "changePct": -4.728509828888924,
+      "price": 1639.67,
+      "changePct": -1.436802260768939,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 70.3,
-      "changePct": -3.871144615515291,
+      "price": 70.18,
+      "changePct": -2.400389214098666,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 549.52,
-      "changePct": -2.27358882202317,
+      "price": 549.79,
+      "changePct": -0.5142025677633234,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
+      "url": "https://dexscreener.com/solana/28gq3mg66rgta47jvvukvdfhkxgryj7rrf4zonhipump",
+      "tokenAddress": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump",
+      "description": "fsjal, since 2009"
+    },
+    {
+      "url": "https://dexscreener.com/solana/avvxpcvph4ptj5urfhetpkdzyh8o4uw7cawua2mk8hft",
+      "tokenAddress": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+      "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/bee2fepaq5jrovcruxgxqd5ahfbpftk1jks4a1m9pump",
+      "tokenAddress": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+      "description": "XRP1000 is a cross-chain launchpad for XRP Ledger and Solana, built around the XRP to $1000 vision. Developed by the wor"
+    },
+    {
       "url": "https://dexscreener.com/solana/atbasdcwrhhvg23drnwpjqx6kx7ivok5o8ysnmu1pump",
       "tokenAddress": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
       "description": "Deep in the cave, Bitcoin Inu is mining the future\u2014one glowing block at a time. \u26cf\ufe0f\ud83d\udc15\ud83d\udfe0"
-    },
-    {
-      "url": "https://dexscreener.com/solana/b9wbjdj4fbhmszmoxakjstawuepajukbysvnk5zapump",
-      "tokenAddress": "B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump",
-      "description": ""
     },
     {
       "url": "https://dexscreener.com/solana/3wsqunarnsh5pyt6etkbq7uujdgkptfea2xfvdewpump",
@@ -54,19 +64,9 @@
       "description": "Borrow against your NFTs, split a piece into shares and watch every position. One quiet toolkit, no wallet needed."
     },
     {
-      "url": "https://dexscreener.com/solana/recrfwnxrbtudwdnvoknv5h4hlqubadzmjwkfshpump",
-      "tokenAddress": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump",
-      "description": "Official community coin of MOSTO, the memecoin terminal built by meme traders, for meme traders. We listen to our commun"
-    },
-    {
-      "url": "https://dexscreener.com/solana/28fhud54demcvkruclzzlqkpuafz5trcuh8d2gfopump",
-      "tokenAddress": "28FHuD54DEmcVkrUCLZZLqKPUAFZ5TrCuH8d2gfopump",
-      "description": "bob says"
-    },
-    {
-      "url": "https://dexscreener.com/solana/85cqsfgbi8mbzxipppbppxuv7j1ha8tbwhjf4gkw6mhg",
-      "tokenAddress": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-      "description": "Rizzmas is more than a memecoin, it\u2019s a year-round celebration tied to global cultural events, offering unmatched engage"
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     }
   ],
   "fearGreed": {
