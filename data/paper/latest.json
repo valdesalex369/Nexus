@@ -1,42 +1,42 @@
 {
-  "at": "2026-11-28T21:47:09.989670+00:00",
+  "at": "2026-11-29T03:03:20.405255+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 59193.0,
-      "changePct": -0.9344766104328226,
+      "price": 59327.0,
+      "changePct": -0.9966556442570671,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1639.67,
-      "changePct": -1.436802260768939,
+      "price": 1645.28,
+      "changePct": -1.081246759031871,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 70.18,
-      "changePct": -2.400389214098666,
+      "price": 70.45,
+      "changePct": -1.7142489849951248,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 549.79,
-      "changePct": -0.5142025677633234,
+      "price": 550.66,
+      "changePct": -0.7069568882157439,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/28gq3mg66rgta47jvvukvdfhkxgryj7rrf4zonhipump",
-      "tokenAddress": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump",
-      "description": "fsjal, since 2009"
-    },
-    {
       "url": "https://dexscreener.com/solana/avvxpcvph4ptj5urfhetpkdzyh8o4uw7cawua2mk8hft",
       "tokenAddress": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
       "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/28gq3mg66rgta47jvvukvdfhkxgryj7rrf4zonhipump",
+      "tokenAddress": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump",
+      "description": "fsjal, since 2009"
     },
     {
       "url": "https://dexscreener.com/solana/bee2fepaq5jrovcruxgxqd5ahfbpftk1jks4a1m9pump",
@@ -49,9 +49,9 @@
       "description": "Deep in the cave, Bitcoin Inu is mining the future\u2014one glowing block at a time. \u26cf\ufe0f\ud83d\udc15\ud83d\udfe0"
     },
     {
-      "url": "https://dexscreener.com/solana/3wsqunarnsh5pyt6etkbq7uujdgkptfea2xfvdewpump",
-      "tokenAddress": "3WsqUNArNSh5pYt6eTKbQ7uUJDgkPtFEA2XFvdEWpump",
-      "description": "Every legend starts at zero."
+      "url": "https://dexscreener.com/solana/zewqzazgyu6j89qgdisoyuvkpykbssstykbgwxcpump",
+      "tokenAddress": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump",
+      "description": "Superintelligence satellites start answering questions before you ask. Too late. They already know!!"
     },
     {
       "url": "https://dexscreener.com/solana/8n6wf11pluueuu8b1hbndjhtzyl4bbr8yrdps6znpump",
@@ -64,13 +64,13 @@
       "description": "Borrow against your NFTs, split a piece into shares and watch every position. One quiet toolkit, no wallet needed."
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+      "url": "https://dexscreener.com/solana/dfjizgqhebn7zd9wtj7kqmvdneljuckeoh9pnrqdpump",
+      "tokenAddress": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
+      "description": ""
     }
   ],
   "fearGreed": {
-    "value": 10,
+    "value": 11,
     "label": "Extreme Fear"
   },
   "command": "Risk-off. Paper flat. Do not chase memes.",
