@@ -1,29 +1,29 @@
 {
-  "at": "2026-11-29T12:00:05.182304+00:00",
+  "at": "2026-11-29T20:35:15.320408+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 59054.0,
-      "changePct": -0.2349169472964045,
+      "price": 60274.0,
+      "changePct": 1.701506858864494,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1637.2,
-      "changePct": -0.6055590168196865,
+      "price": 1664.7,
+      "changePct": 1.253111546231962,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 70.47,
-      "changePct": -0.5900567679999267,
+      "price": 72.02,
+      "changePct": 2.255199098748599,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 547.65,
-      "changePct": -0.26047656854186274,
+      "price": 557.22,
+      "changePct": 1.350855931145518,
       "source": "CoinGecko"
     }
   ],
@@ -34,14 +34,9 @@
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/28gq3mg66rgta47jvvukvdfhkxgryj7rrf4zonhipump",
-      "tokenAddress": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump",
-      "description": "fsjal, since 2009"
-    },
-    {
-      "url": "https://dexscreener.com/solana/bee2fepaq5jrovcruxgxqd5ahfbpftk1jks4a1m9pump",
-      "tokenAddress": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-      "description": "XRP1000 is a cross-chain launchpad for XRP Ledger and Solana, built around the XRP to $1000 vision. Developed by the wor"
+      "url": "https://dexscreener.com/solana/5pslpcxhlblrqtba2tcgdjyrqmetoxvxupzn85g5pump",
+      "tokenAddress": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
+      "description": "The crew that bonks paper hands. Pepe tried to sell. Shiba had the bat. Nobody sells."
     },
     {
       "url": "https://dexscreener.com/solana/zewqzazgyu6j89qgdisoyuvkpykbssstykbgwxcpump",
@@ -49,14 +44,14 @@
       "description": "Superintelligence satellites start answering questions before you ask. Too late. They already know!!"
     },
     {
-      "url": "https://dexscreener.com/solana/5pslpcxhlblrqtba2tcgdjyrqmetoxvxupzn85g5pump",
-      "tokenAddress": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
-      "description": "The crew that bonks paper hands. Pepe tried to sell. Shiba had the bat. Nobody sells."
-    },
-    {
       "url": "https://dexscreener.com/solana/dfjizgqhebn7zd9wtj7kqmvdneljuckeoh9pnrqdpump",
       "tokenAddress": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
       "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/bee2fepaq5jrovcruxgxqd5ahfbpftk1jks4a1m9pump",
+      "tokenAddress": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+      "description": "XRP1000 is a cross-chain launchpad for XRP Ledger and Solana, built around the XRP to $1000 vision. Developed by the wor"
     },
     {
       "url": "https://dexscreener.com/solana/e3271le2yazdk5zyhwswhg7gsrsgbl9loumzh7cipump",
@@ -67,13 +62,18 @@
       "url": "https://dexscreener.com/solana/recrfwnxrbtudwdnvoknv5h4hlqubadzmjwkfshpump",
       "tokenAddress": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump",
       "description": "Official community coin of MOSTO, the memecoin terminal built by meme traders, for meme traders. We listen to our commun"
+    },
+    {
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     }
   ],
   "fearGreed": {
     "value": 11,
     "label": "Extreme Fear"
   },
-  "command": "Risk-off. Paper flat. Do not chase memes.",
+  "command": "Watch BTC ETH SOL. Paper only. You click live.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
