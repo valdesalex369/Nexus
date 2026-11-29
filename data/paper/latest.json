@@ -1,29 +1,29 @@
 {
-  "at": "2026-11-29T03:03:20.405255+00:00",
+  "at": "2026-11-29T12:00:05.182304+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 59327.0,
-      "changePct": -0.9966556442570671,
+      "price": 59054.0,
+      "changePct": -0.2349169472964045,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1645.28,
-      "changePct": -1.081246759031871,
+      "price": 1637.2,
+      "changePct": -0.6055590168196865,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 70.45,
-      "changePct": -1.7142489849951248,
+      "price": 70.47,
+      "changePct": -0.5900567679999267,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 550.66,
-      "changePct": -0.7069568882157439,
+      "price": 547.65,
+      "changePct": -0.26047656854186274,
       "source": "CoinGecko"
     }
   ],
@@ -44,29 +44,29 @@
       "description": "XRP1000 is a cross-chain launchpad for XRP Ledger and Solana, built around the XRP to $1000 vision. Developed by the wor"
     },
     {
-      "url": "https://dexscreener.com/solana/atbasdcwrhhvg23drnwpjqx6kx7ivok5o8ysnmu1pump",
-      "tokenAddress": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
-      "description": "Deep in the cave, Bitcoin Inu is mining the future\u2014one glowing block at a time. \u26cf\ufe0f\ud83d\udc15\ud83d\udfe0"
-    },
-    {
       "url": "https://dexscreener.com/solana/zewqzazgyu6j89qgdisoyuvkpykbssstykbgwxcpump",
       "tokenAddress": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump",
       "description": "Superintelligence satellites start answering questions before you ask. Too late. They already know!!"
     },
     {
-      "url": "https://dexscreener.com/solana/8n6wf11pluueuu8b1hbndjhtzyl4bbr8yrdps6znpump",
-      "tokenAddress": "8N6WF11pLUUeUu8b1HbnDJHTzyL4bbr8YRdPS6Znpump",
-      "description": "PrismeIce works like a prism for your crypto. Your deposit keeps earning, and a slice of the yield goes to real nature p"
-    },
-    {
-      "url": "https://dexscreener.com/solana/wzvwlfthgm14nn8hrdoyieexvvdudmzgmhus3vlpump",
-      "tokenAddress": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
-      "description": "Borrow against your NFTs, split a piece into shares and watch every position. One quiet toolkit, no wallet needed."
+      "url": "https://dexscreener.com/solana/5pslpcxhlblrqtba2tcgdjyrqmetoxvxupzn85g5pump",
+      "tokenAddress": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
+      "description": "The crew that bonks paper hands. Pepe tried to sell. Shiba had the bat. Nobody sells."
     },
     {
       "url": "https://dexscreener.com/solana/dfjizgqhebn7zd9wtj7kqmvdneljuckeoh9pnrqdpump",
       "tokenAddress": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
       "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/e3271le2yazdk5zyhwswhg7gsrsgbl9loumzh7cipump",
+      "tokenAddress": "E3271Le2YAzDK5ZyHwSwhg7gsrsGBL9LoUmZH7Cipump",
+      "description": "Elon Musk has reportedly adopted Loki from Happy Hearts Dog Rescue the same rescue where his son Saxon adopted Max and R"
+    },
+    {
+      "url": "https://dexscreener.com/solana/recrfwnxrbtudwdnvoknv5h4hlqubadzmjwkfshpump",
+      "tokenAddress": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump",
+      "description": "Official community coin of MOSTO, the memecoin terminal built by meme traders, for meme traders. We listen to our commun"
     }
   ],
   "fearGreed": {
