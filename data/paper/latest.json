@@ -1,29 +1,29 @@
 {
-  "at": "2026-11-29T20:35:15.320408+00:00",
+  "at": "2026-11-30T02:13:39.401776+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 60274.0,
-      "changePct": 1.701506858864494,
+      "price": 59801.0,
+      "changePct": 0.8186106757276929,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1664.7,
-      "changePct": 1.253111546231962,
+      "price": 1649.74,
+      "changePct": 0.3305497571557862,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 72.02,
-      "changePct": 2.255199098748599,
+      "price": 71.04,
+      "changePct": 0.6675652038105618,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 557.22,
-      "changePct": 1.350855931145518,
+      "price": 553.12,
+      "changePct": 0.3942093389255299,
       "source": "CoinGecko"
     }
   ],
@@ -39,24 +39,9 @@
       "description": "The crew that bonks paper hands. Pepe tried to sell. Shiba had the bat. Nobody sells."
     },
     {
-      "url": "https://dexscreener.com/solana/zewqzazgyu6j89qgdisoyuvkpykbssstykbgwxcpump",
-      "tokenAddress": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump",
-      "description": "Superintelligence satellites start answering questions before you ask. Too late. They already know!!"
-    },
-    {
-      "url": "https://dexscreener.com/solana/dfjizgqhebn7zd9wtj7kqmvdneljuckeoh9pnrqdpump",
-      "tokenAddress": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
-      "description": ""
-    },
-    {
       "url": "https://dexscreener.com/solana/bee2fepaq5jrovcruxgxqd5ahfbpftk1jks4a1m9pump",
       "tokenAddress": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
       "description": "XRP1000 is a cross-chain launchpad for XRP Ledger and Solana, built around the XRP to $1000 vision. Developed by the wor"
-    },
-    {
-      "url": "https://dexscreener.com/solana/e3271le2yazdk5zyhwswhg7gsrsgbl9loumzh7cipump",
-      "tokenAddress": "E3271Le2YAzDK5ZyHwSwhg7gsrsGBL9LoUmZH7Cipump",
-      "description": "Elon Musk has reportedly adopted Loki from Happy Hearts Dog Rescue the same rescue where his son Saxon adopted Max and R"
     },
     {
       "url": "https://dexscreener.com/solana/recrfwnxrbtudwdnvoknv5h4hlqubadzmjwkfshpump",
@@ -64,13 +49,28 @@
       "description": "Official community coin of MOSTO, the memecoin terminal built by meme traders, for meme traders. We listen to our commun"
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+      "url": "https://dexscreener.com/solana/aura7hmwmrn7qrdygpan5lcqgxcpvv16ohcenaebpure",
+      "tokenAddress": "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe",
+      "description": "AURA PURE ($AURA) \u2014 Sovereign Wealth Architecture on Solana.\n\nEngineered for long-term capital efficiency, real yield, a"
+    },
+    {
+      "url": "https://dexscreener.com/solana/34wzfpysegnwgzyrsuv49sfwhfiwshprrk173psrpump",
+      "tokenAddress": "34WzfPysegNWGzYRSUV49SfwHFiwsHpRRK173Psrpump",
+      "description": "\ud83c\udf85 Santa Montana has taken over the North Pole. The sleigh is loaded, the bags are stacked, and Christmas belongs to the "
+    },
+    {
+      "url": "https://dexscreener.com/solana/8rxvcenfikcmuyf9d661hy2exbnjco7eqssjcmknpump",
+      "tokenAddress": "8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump",
+      "description": "\"Stop overthinking the charts. Embrace the FOMO. Ape the green candles and run with $HERD\u2014the only honest memecoin on-ch"
+    },
+    {
+      "url": "https://dexscreener.com/solana/ehjmzdc43u4dcq9udcuv5vub9podcophx8pdtbyzpump",
+      "tokenAddress": "EHJMZdc43u4dcQ9uDcUv5VuB9podCoPhx8PDtByzpump",
+      "description": "Elon Musk will be, Harry B\u014dlz , time and time again. Manifest this from day to day, week to week, month to month, year t"
     }
   ],
   "fearGreed": {
-    "value": 11,
+    "value": 19,
     "label": "Extreme Fear"
   },
   "command": "Watch BTC ETH SOL. Paper only. You click live.",
