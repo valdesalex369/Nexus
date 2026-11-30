@@ -1,29 +1,29 @@
 {
-  "at": "2026-11-30T02:13:39.401776+00:00",
+  "at": "2026-11-30T11:51:58.012192+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 59801.0,
-      "changePct": 0.8186106757276929,
+      "price": 59602.0,
+      "changePct": 0.9772439105116301,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1649.74,
-      "changePct": 0.3305497571557862,
+      "price": 1661.99,
+      "changePct": 1.6870709269687798,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 71.04,
-      "changePct": 0.6675652038105618,
+      "price": 71.32,
+      "changePct": 1.3056021111057514,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 553.12,
-      "changePct": 0.3942093389255299,
+      "price": 552.63,
+      "changePct": 1.2020453097250627,
       "source": "CoinGecko"
     }
   ],
@@ -34,9 +34,14 @@
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/5pslpcxhlblrqtba2tcgdjyrqmetoxvxupzn85g5pump",
-      "tokenAddress": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
-      "description": "The crew that bonks paper hands. Pepe tried to sell. Shiba had the bat. Nobody sells."
+      "url": "https://dexscreener.com/solana/7qc8axhbxgrkoyvjb1scvhgfvjiggtzbu69keevmpump",
+      "tokenAddress": "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump",
+      "description": "Dogetimus: the autobot of memes, rolling out to the moon"
+    },
+    {
+      "url": "https://dexscreener.com/solana/bnismzqnkoen37tsez7xewywqdohrhtoadnr8xkpump",
+      "tokenAddress": "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump",
+      "description": "Ani is back."
     },
     {
       "url": "https://dexscreener.com/solana/bee2fepaq5jrovcruxgxqd5ahfbpftk1jks4a1m9pump",
@@ -44,29 +49,24 @@
       "description": "XRP1000 is a cross-chain launchpad for XRP Ledger and Solana, built around the XRP to $1000 vision. Developed by the wor"
     },
     {
-      "url": "https://dexscreener.com/solana/recrfwnxrbtudwdnvoknv5h4hlqubadzmjwkfshpump",
-      "tokenAddress": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump",
-      "description": "Official community coin of MOSTO, the memecoin terminal built by meme traders, for meme traders. We listen to our commun"
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/aura7hmwmrn7qrdygpan5lcqgxcpvv16ohcenaebpure",
-      "tokenAddress": "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe",
-      "description": "AURA PURE ($AURA) \u2014 Sovereign Wealth Architecture on Solana.\n\nEngineered for long-term capital efficiency, real yield, a"
+      "url": "https://dexscreener.com/solana/aqfiizlf6prv4c2blkjp953jqgsezh3yfhgcuzt9pump",
+      "tokenAddress": "AQFiiZLF6PrV4C2bLKjP953jqgSEzH3yFhGcuZt9pump",
+      "description": "HO, HO, HODL!\n\nST. NICKSOLAS IS HERE!\n\n$STNICK \u2014 The Christmas spirit has arrived on Solana!\n\nSanta is bringing a little"
     },
     {
-      "url": "https://dexscreener.com/solana/34wzfpysegnwgzyrsuv49sfwhfiwshprrk173psrpump",
-      "tokenAddress": "34WzfPysegNWGzYRSUV49SfwHFiwsHpRRK173Psrpump",
-      "description": "\ud83c\udf85 Santa Montana has taken over the North Pole. The sleigh is loaded, the bags are stacked, and Christmas belongs to the "
+      "url": "https://dexscreener.com/solana/6c9r2gzu8pr54htevho3x5gsj9jqtpapj7objnrtpump",
+      "tokenAddress": "6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump",
+      "description": "The raccoon who steals the show in Avengers: Doomsday. $ROCKET \ud83d\ude80"
     },
     {
-      "url": "https://dexscreener.com/solana/8rxvcenfikcmuyf9d661hy2exbnjco7eqssjcmknpump",
-      "tokenAddress": "8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump",
-      "description": "\"Stop overthinking the charts. Embrace the FOMO. Ape the green candles and run with $HERD\u2014the only honest memecoin on-ch"
-    },
-    {
-      "url": "https://dexscreener.com/solana/ehjmzdc43u4dcq9udcuv5vub9podcophx8pdtbyzpump",
-      "tokenAddress": "EHJMZdc43u4dcQ9uDcUv5VuB9podCoPhx8PDtByzpump",
-      "description": "Elon Musk will be, Harry B\u014dlz , time and time again. Manifest this from day to day, week to week, month to month, year t"
+      "url": "https://dexscreener.com/solana/9qt8k685hrae4k11dhgxirdtpfaaimextyfwt8cppump",
+      "tokenAddress": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
+      "description": "$DIGS is the in-game and staking token of AiDiglet, a Telegram mini-app where players tap-to-mine across 100 depth layer"
     }
   ],
   "fearGreed": {
