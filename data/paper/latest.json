@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-01T02:14:59.443650+00:00",
+  "at": "2026-12-01T19:33:45.408924+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 59595.0,
-      "changePct": -0.4826743798288132,
+      "price": 60711.0,
+      "changePct": 4.469853431566639,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1668.41,
-      "changePct": 0.9976319230817309,
+      "price": 1689.64,
+      "changePct": 3.9439243305057845,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 72.69,
-      "changePct": 2.17641666081003,
+      "price": 73.63,
+      "changePct": 4.569148877972829,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 554.58,
-      "changePct": 0.1504133305713308,
+      "price": 562.88,
+      "changePct": 3.112303443891096,
       "source": "CoinGecko"
     }
   ],
@@ -34,19 +34,19 @@
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/avvxpcvph4ptj5urfhetpkdzyh8o4uw7cawua2mk8hft",
-      "tokenAddress": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-      "description": ""
+      "url": "https://dexscreener.com/solana/7acq9bghpct33twc6yaxlx5cfnqbbfachy9xkd7spump",
+      "tokenAddress": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
+      "description": "SENDMAS is the Christmas memecoin that actually delivers. While everyone else is talking about going to the moon, we\u2019re "
     },
     {
-      "url": "https://dexscreener.com/solana/7qc8axhbxgrkoyvjb1scvhgfvjiggtzbu69keevmpump",
-      "tokenAddress": "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump",
-      "description": "Dogetimus: the autobot of memes, rolling out to the moon"
+      "url": "https://dexscreener.com/solana/9fctzntw99wdgq7ymqyl3nmw53c15c8xaxfphnaepump",
+      "tokenAddress": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
+      "description": "SI Claudia is the smartest girl in the galaxy. \ud83e\udde1\ud83d\ude80"
     },
     {
-      "url": "https://dexscreener.com/solana/bnismzqnkoen37tsez7xewywqdohrhtoadnr8xkpump",
-      "tokenAddress": "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump",
-      "description": "Ani is back."
+      "url": "https://dexscreener.com/solana/masnghcenfnpknqezjdlfvuehawvlw2eyxcbppppump",
+      "tokenAddress": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
+      "description": "One goggled shiba. One purple glider. One storm that never stops closing in. Jump out, glide down, grab the loot and bar"
     },
     {
       "url": "https://dexscreener.com/solana/4jfrngvvzcce98hwlptizgxmagrcdcvglzdbhgm2pump",
@@ -54,19 +54,19 @@
       "description": "christmas is approaching\ndog has been notified\nhe must do the christmas"
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+      "url": "https://dexscreener.com/solana/9mxb2p3fwokbsnnugeznib6e6ggqmvrqdcndywbbpump",
+      "tokenAddress": "9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
+      "description": "Three best friends from Cartoon Planet refused to let Muungkey go alone. Same rocket, same bubbles, same terrible sense "
     },
     {
-      "url": "https://dexscreener.com/solana/aqmdzvntidbmq5sifezgnc8yddidp1slr6atbqqcs5s2",
-      "tokenAddress": "AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2",
-      "description": "Launch it. Let it rip. No Rug"
+      "url": "https://dexscreener.com/solana/7zrk5g6gpstyhrauisxx9tekyxqyn1k2gycnptx1pump",
+      "tokenAddress": "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
+      "description": "XOXA is a mustache cat and one very large yellow hand. Pats, flicks, bonks and hugs, packed into one meme worth sending."
     },
     {
-      "url": "https://dexscreener.com/solana/hzhjep4plyeruwtq2zqeqkvg51cfvdf1uykmfx1dpump",
-      "tokenAddress": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
-      "description": "Senior Tesla engineer Amir Hadi just came out with the new AI/SI dog collar so we can interpret dogs now."
+      "url": "https://dexscreener.com/solana/bee2fepaq5jrovcruxgxqd5ahfbpftk1jks4a1m9pump",
+      "tokenAddress": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+      "description": "XRP1000 is a cross-chain launchpad for XRP Ledger and Solana, built around the XRP to $1000 vision. Developed by the wor"
     }
   ],
   "fearGreed": {
