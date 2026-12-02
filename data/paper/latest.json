@@ -1,52 +1,42 @@
 {
-  "at": "2026-12-01T19:33:45.408924+00:00",
+  "at": "2026-12-02T15:47:14.306924+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 60711.0,
-      "changePct": 4.469853431566639,
+      "price": 59337.0,
+      "changePct": -2.5027282668275994,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1689.64,
-      "changePct": 3.9439243305057845,
+      "price": 1657.68,
+      "changePct": -2.312702243147928,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 73.63,
-      "changePct": 4.569148877972829,
+      "price": 71.79,
+      "changePct": -2.0195451802440854,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 562.88,
-      "changePct": 3.112303443891096,
+      "price": 560.42,
+      "changePct": -0.23999492349218768,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/569mcff7sfw4c1jryzn67yuyjnfe6zmhx1sx4co8pump",
-      "tokenAddress": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-      "description": ""
+      "url": "https://dexscreener.com/solana/7u5n2a6arjl3epmvfp5ll7dnbhqec6eahz6mmsuspump",
+      "tokenAddress": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+      "description": "Just a street cat with a Bitcoin cap and zero worries. Sleepy eyes, diamond paws."
     },
     {
-      "url": "https://dexscreener.com/solana/7acq9bghpct33twc6yaxlx5cfnqbbfachy9xkd7spump",
-      "tokenAddress": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
-      "description": "SENDMAS is the Christmas memecoin that actually delivers. While everyone else is talking about going to the moon, we\u2019re "
-    },
-    {
-      "url": "https://dexscreener.com/solana/9fctzntw99wdgq7ymqyl3nmw53c15c8xaxfphnaepump",
-      "tokenAddress": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
-      "description": "SI Claudia is the smartest girl in the galaxy. \ud83e\udde1\ud83d\ude80"
-    },
-    {
-      "url": "https://dexscreener.com/solana/masnghcenfnpknqezjdlfvuehawvlw2eyxcbppppump",
-      "tokenAddress": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-      "description": "One goggled shiba. One purple glider. One storm that never stops closing in. Jump out, glide down, grab the loot and bar"
+      "url": "https://dexscreener.com/solana/gma2g6uc6cigzbhpeqluxakeqv7zdcpb8bhju1ckpump",
+      "tokenAddress": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
+      "description": "One small green fella with a giant heart. Always sharing snacks, always up for a hug, always ready for the next little a"
     },
     {
       "url": "https://dexscreener.com/solana/4jfrngvvzcce98hwlptizgxmagrcdcvglzdbhgm2pump",
@@ -54,26 +44,36 @@
       "description": "christmas is approaching\ndog has been notified\nhe must do the christmas"
     },
     {
-      "url": "https://dexscreener.com/solana/9mxb2p3fwokbsnnugeznib6e6ggqmvrqdcndywbbpump",
-      "tokenAddress": "9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
-      "description": "Three best friends from Cartoon Planet refused to let Muungkey go alone. Same rocket, same bubbles, same terrible sense "
-    },
-    {
-      "url": "https://dexscreener.com/solana/7zrk5g6gpstyhrauisxx9tekyxqyn1k2gycnptx1pump",
-      "tokenAddress": "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
-      "description": "XOXA is a mustache cat and one very large yellow hand. Pats, flicks, bonks and hugs, packed into one meme worth sending."
-    },
-    {
       "url": "https://dexscreener.com/solana/bee2fepaq5jrovcruxgxqd5ahfbpftk1jks4a1m9pump",
       "tokenAddress": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
       "description": "XRP1000 is a cross-chain launchpad for XRP Ledger and Solana, built around the XRP to $1000 vision. Developed by the wor"
+    },
+    {
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+    },
+    {
+      "url": "https://dexscreener.com/solana/cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
+      "tokenAddress": "CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
+      "description": "The greatest to ever do it"
+    },
+    {
+      "url": "https://dexscreener.com/solana/7acq9bghpct33twc6yaxlx5cfnqbbfachy9xkd7spump",
+      "tokenAddress": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
+      "description": "SENDMAS is the Christmas memecoin that actually delivers. While everyone else is talking about going to the moon, we\u2019re "
+    },
+    {
+      "url": "https://dexscreener.com/solana/cvxq9qeriggtbmwyf8l1u7oqn9ev8a49n1dzne8cpump",
+      "tokenAddress": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
+      "description": "Cate Inu, the number 1 Cate pair this bull run. We love Cate, and we love Inu. Coded"
     }
   ],
   "fearGreed": {
     "value": 12,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
