@@ -1,52 +1,47 @@
 {
-  "at": "2026-12-02T15:47:14.306924+00:00",
+  "at": "2026-12-03T18:14:07.709706+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 59337.0,
-      "changePct": -2.5027282668275994,
+      "price": 52172.0,
+      "changePct": -12.219028602704636,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1657.68,
-      "changePct": -2.312702243147928,
+      "price": 1588.22,
+      "changePct": -4.64138320620913,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 71.79,
-      "changePct": -2.0195451802440854,
+      "price": 67.29,
+      "changePct": -6.586269965287442,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 560.42,
-      "changePct": -0.23999492349218768,
+      "price": 510.55,
+      "changePct": -9.406432911311475,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/7u5n2a6arjl3epmvfp5ll7dnbhqec6eahz6mmsuspump",
-      "tokenAddress": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
-      "description": "Just a street cat with a Bitcoin cap and zero worries. Sleepy eyes, diamond paws."
+      "url": "https://dexscreener.com/solana/dunrxusqqj6xrqyateq55hpvnpxpzyvobpgu5jfypump",
+      "tokenAddress": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+      "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/gma2g6uc6cigzbhpeqluxakeqv7zdcpb8bhju1ckpump",
-      "tokenAddress": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
-      "description": "One small green fella with a giant heart. Always sharing snacks, always up for a hug, always ready for the next little a"
+      "url": "https://dexscreener.com/solana/2g7ywvndtlxvsngkgfkz38ss4bh58sqsnvgwbeugv28q",
+      "tokenAddress": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q",
+      "description": "EARTH'S MOST AVERAGE HEROES.\n\nSix heroes. One villain. Zero competence. The multiverse has brought the Avengers together"
     },
     {
-      "url": "https://dexscreener.com/solana/4jfrngvvzcce98hwlptizgxmagrcdcvglzdbhgm2pump",
-      "tokenAddress": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
-      "description": "christmas is approaching\ndog has been notified\nhe must do the christmas"
-    },
-    {
-      "url": "https://dexscreener.com/solana/bee2fepaq5jrovcruxgxqd5ahfbpftk1jks4a1m9pump",
-      "tokenAddress": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-      "description": "XRP1000 is a cross-chain launchpad for XRP Ledger and Solana, built around the XRP to $1000 vision. Developed by the wor"
+      "url": "https://dexscreener.com/solana/6btodjpi4bafpeccpkfxvsiwxltsh4pmljkugqsycvi3",
+      "tokenAddress": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3",
+      "description": "The Quantum Inu"
     },
     {
       "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
@@ -54,23 +49,28 @@
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
-      "tokenAddress": "CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
-      "description": "The greatest to ever do it"
+      "url": "https://dexscreener.com/solana/bb843ocdkgqzyqxigff5rahf1zysebqx8oxgq5dpzqhq",
+      "tokenAddress": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
+      "description": "BB84 is building quantum-safe infrastructure on Solana, combining post-quantum cryptography with real quantum hardware. "
     },
     {
-      "url": "https://dexscreener.com/solana/7acq9bghpct33twc6yaxlx5cfnqbbfachy9xkd7spump",
-      "tokenAddress": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
-      "description": "SENDMAS is the Christmas memecoin that actually delivers. While everyone else is talking about going to the moon, we\u2019re "
+      "url": "https://dexscreener.com/solana/28pmfwm7lcyb7vr4cwwmgyibiyhoggvjsqvfntj5pump",
+      "tokenAddress": "28PmfWm7LCYb7vR4CWwMGYiBiYhogGvJsqVFNTj5pump",
+      "description": "\u6700\u706b\u7684\u5143\u8001\u7ea7\u4e2d\u56fd\u732b\u54aa\u6897\u56fe"
     },
     {
-      "url": "https://dexscreener.com/solana/cvxq9qeriggtbmwyf8l1u7oqn9ev8a49n1dzne8cpump",
-      "tokenAddress": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
-      "description": "Cate Inu, the number 1 Cate pair this bull run. We love Cate, and we love Inu. Coded"
+      "url": "https://dexscreener.com/solana/fqftuudngyabxmsnf4eabxpfieprhzkrzycqvaub8c5m",
+      "tokenAddress": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m",
+      "description": "The future of intelligence is quantum"
+    },
+    {
+      "url": "https://dexscreener.com/solana/fujcqe2jfqxpm2a1auaftenkpzzytydwxqxbr76mpump",
+      "tokenAddress": "FujCqe2JFQXPm2A1auAFTENkpzZyTYDwXqxBr76Mpump",
+      "description": "Hello World, I am #PIPPTOP\n\nPIPPTOP is a little sheep who survived childhood cancer and now walks the world so no child "
     }
   ],
   "fearGreed": {
-    "value": 12,
+    "value": 13,
     "label": "Extreme Fear"
   },
   "command": "Risk-off. Paper flat. Do not chase memes.",
