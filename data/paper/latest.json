@@ -1,37 +1,37 @@
 {
-  "at": "2026-12-03T18:14:07.709706+00:00",
+  "at": "2026-12-04T09:44:20.613344+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 52172.0,
-      "changePct": -12.219028602704636,
+      "price": 50880.0,
+      "changePct": -6.037644006591797,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1588.22,
-      "changePct": -4.64138320620913,
+      "price": 1548.93,
+      "changePct": 0.31032981368397583,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 67.29,
-      "changePct": -6.586269965287442,
+      "price": 66.75,
+      "changePct": 1.7527087243286004,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 510.55,
-      "changePct": -9.406432911311475,
+      "price": 497.6,
+      "changePct": -4.885653953632161,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/dunrxusqqj6xrqyateq55hpvnpxpzyvobpgu5jfypump",
-      "tokenAddress": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
-      "description": ""
+      "url": "https://dexscreener.com/solana/4czuq8dbaf7abpwuxcra6gjxsqeychjrw3vhdahgpump",
+      "tokenAddress": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
+      "description": "good dog and bad dog until you look."
     },
     {
       "url": "https://dexscreener.com/solana/2g7ywvndtlxvsngkgfkz38ss4bh58sqsnvgwbeugv28q",
@@ -44,36 +44,36 @@
       "description": "The Quantum Inu"
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
-    },
-    {
       "url": "https://dexscreener.com/solana/bb843ocdkgqzyqxigff5rahf1zysebqx8oxgq5dpzqhq",
       "tokenAddress": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
       "description": "BB84 is building quantum-safe infrastructure on Solana, combining post-quantum cryptography with real quantum hardware. "
     },
     {
-      "url": "https://dexscreener.com/solana/28pmfwm7lcyb7vr4cwwmgyibiyhoggvjsqvfntj5pump",
-      "tokenAddress": "28PmfWm7LCYb7vR4CWwMGYiBiYhogGvJsqVFNTj5pump",
-      "description": "\u6700\u706b\u7684\u5143\u8001\u7ea7\u4e2d\u56fd\u732b\u54aa\u6897\u56fe"
+      "url": "https://dexscreener.com/solana/b2hcnpjxy68kamuqzw3ijhfcwmkgkw3i6iemgzog5y3x",
+      "tokenAddress": "B2hcnpjxy68KAmUqZW3ijHfcwmkgkW3i6iEmGZoG5y3x",
+      "description": "sqlana\n\nToly replied \u201csqlana\u201d to Quantum Solana.\nWe launched it on pqc market.\n\nPQ-attested \u00b7 Leaf #7\nHash-based signatu"
     },
     {
-      "url": "https://dexscreener.com/solana/fqftuudngyabxmsnf4eabxpfieprhzkrzycqvaub8c5m",
-      "tokenAddress": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m",
-      "description": "The future of intelligence is quantum"
+      "url": "https://dexscreener.com/solana/fdb8yi6j2kwjjj6scwndxlacvhun1vsqkmamexngpump",
+      "tokenAddress": "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump",
+      "description": "Christmas has always been about bringing people together, spreading joy, and giving back. This year, we're bringing the "
     },
     {
-      "url": "https://dexscreener.com/solana/fujcqe2jfqxpm2a1auaftenkpzzytydwxqxbr76mpump",
-      "tokenAddress": "FujCqe2JFQXPm2A1auAFTENkpzZyTYDwXqxBr76Mpump",
-      "description": "Hello World, I am #PIPPTOP\n\nPIPPTOP is a little sheep who survived childhood cancer and now walks the world so no child "
+      "url": "https://dexscreener.com/solana/arudb8azet8acus1wencp9kcvvqdzvrfnvtfdxagpump",
+      "tokenAddress": "ARUDb8azeT8aCuS1WENcP9KCvVQDzVRFnvTfdXagpump",
+      "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/gvzhpxhxlnbvv7jqjbba5rvzgexxm6pxce2ngohlpump",
+      "tokenAddress": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "description": "The real funny money is the dollar the Fed keeps printing."
     }
   ],
   "fearGreed": {
-    "value": 13,
+    "value": 6,
     "label": "Extreme Fear"
   },
-  "command": "Risk-off. Paper flat. Do not chase memes.",
+  "command": "Watch BTC ETH SOL. Paper only. You click live.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
