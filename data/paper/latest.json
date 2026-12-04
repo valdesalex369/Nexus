@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-04T09:44:20.613344+00:00",
+  "at": "2026-12-04T18:27:16.358392+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 50880.0,
-      "changePct": -6.037644006591797,
+      "price": 49856.0,
+      "changePct": -4.242329761583056,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1548.93,
-      "changePct": 0.31032981368397583,
+      "price": 1552.77,
+      "changePct": -1.7390577795598938,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 66.75,
-      "changePct": 1.7527087243286004,
+      "price": 63.39,
+      "changePct": -5.213828762646581,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 497.6,
-      "changePct": -4.885653953632161,
+      "price": 488.05,
+      "changePct": -3.9811681901870233,
       "source": "CoinGecko"
     }
   ],
@@ -34,34 +34,34 @@
       "description": "good dog and bad dog until you look."
     },
     {
-      "url": "https://dexscreener.com/solana/2g7ywvndtlxvsngkgfkz38ss4bh58sqsnvgwbeugv28q",
-      "tokenAddress": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q",
-      "description": "EARTH'S MOST AVERAGE HEROES.\n\nSix heroes. One villain. Zero competence. The multiverse has brought the Avengers together"
+      "url": "https://dexscreener.com/solana/andmucfqwcrbrg5kdpwtypxkvcab754kr858iygcpump",
+      "tokenAddress": "AnDmucFqwCRBRG5KDpwtYpxKvcaB754kR858iYGCpump",
+      "description": "\ud83d\udc51 While Europe handed its mints to Brussels, Doctor Doom kept his nation's own money \u2014 the Latverian Franc.\n\nNow it ride"
     },
     {
-      "url": "https://dexscreener.com/solana/6btodjpi4bafpeccpkfxvsiwxltsh4pmljkugqsycvi3",
-      "tokenAddress": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3",
-      "description": "The Quantum Inu"
+      "url": "https://dexscreener.com/solana/dreyuu74vcuvtp5pgah35nti7jywyggygzyzgqgjpump",
+      "tokenAddress": "DrEYUU74vCUVTp5pGAH35nti7JYwyGgYgzyZgQGjpump",
+      "description": "\ud83c\udfc0 $GTABALL | Leonida Streetball Web3 Arcade \ud83c\udfae\n\nWelcome to the courts of Leonida! \n\n$GTABALL isn\u2019t just another Solana me"
     },
     {
-      "url": "https://dexscreener.com/solana/bb843ocdkgqzyqxigff5rahf1zysebqx8oxgq5dpzqhq",
-      "tokenAddress": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
-      "description": "BB84 is building quantum-safe infrastructure on Solana, combining post-quantum cryptography with real quantum hardware. "
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/b2hcnpjxy68kamuqzw3ijhfcwmkgkw3i6iemgzog5y3x",
-      "tokenAddress": "B2hcnpjxy68KAmUqZW3ijHfcwmkgkW3i6iEmGZoG5y3x",
-      "description": "sqlana\n\nToly replied \u201csqlana\u201d to Quantum Solana.\nWe launched it on pqc market.\n\nPQ-attested \u00b7 Leaf #7\nHash-based signatu"
+      "url": "https://dexscreener.com/solana/6qmnd456krrmsyvzummer4xxrlplmi5zv9jpaxdfpump",
+      "tokenAddress": "6qMnD456KRrMsyvZummer4XXRLPLMi5Zv9JpAxDFpump",
+      "description": "Whether you have been naughty or nice it doesn\u2019t matter\u2026 Degen Santa is coming with a sack full."
     },
     {
-      "url": "https://dexscreener.com/solana/fdb8yi6j2kwjjj6scwndxlacvhun1vsqkmamexngpump",
-      "tokenAddress": "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump",
-      "description": "Christmas has always been about bringing people together, spreading joy, and giving back. This year, we're bringing the "
+      "url": "https://dexscreener.com/solana/maxxib7sqaqn4ymrwhhr9qmrucyv8bnhbqxizjn5cck",
+      "tokenAddress": "MAXXib7SQAQn4ymrwhhR9qMRUcYv8BNhbQxizJn5CCk",
+      "description": "We sent Rizzmas. Now we maxx Christmas.\n\nDictionary .com named \u201cmaxxing\u201d its 2026 Word of the Year. Maxsmas is taking it"
     },
     {
-      "url": "https://dexscreener.com/solana/arudb8azet8acus1wencp9kcvvqdzvrfnvtfdxagpump",
-      "tokenAddress": "ARUDb8azeT8aCuS1WENcP9KCvVQDzVRFnvTfdXagpump",
-      "description": ""
+      "url": "https://dexscreener.com/solana/ewuvbpdm5vw1cjhrmslywzvjyqsjzpy6qboxepbkpump",
+      "tokenAddress": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+      "description": "The official Christmas coin for @Pumpfun"
     },
     {
       "url": "https://dexscreener.com/solana/gvzhpxhxlnbvv7jqjbba5rvzgexxm6pxce2ngohlpump",
@@ -73,7 +73,7 @@
     "value": 6,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
