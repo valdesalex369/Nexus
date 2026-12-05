@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-04T18:27:16.358392+00:00",
+  "at": "2026-12-05T01:24:11.209894+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 49856.0,
-      "changePct": -4.242329761583056,
+      "price": 44628.0,
+      "changePct": -15.665975202876284,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1552.77,
-      "changePct": -1.7390577795598938,
+      "price": 1390.4,
+      "changePct": -13.48756959231608,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 63.39,
-      "changePct": -5.213828762646581,
+      "price": 56.35,
+      "changePct": -18.337429834581997,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 488.05,
-      "changePct": -3.9811681901870233,
+      "price": 429.34,
+      "changePct": -17.53369704744805,
       "source": "CoinGecko"
     }
   ],
@@ -39,14 +39,14 @@
       "description": "\ud83d\udc51 While Europe handed its mints to Brussels, Doctor Doom kept his nation's own money \u2014 the Latverian Franc.\n\nNow it ride"
     },
     {
+      "url": "https://dexscreener.com/solana/recrfwnxrbtudwdnvoknv5h4hlqubadzmjwkfshpump",
+      "tokenAddress": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump",
+      "description": "Official community coin of MOSTO, the memecoin terminal built by meme traders, for meme traders. We listen to our commun"
+    },
+    {
       "url": "https://dexscreener.com/solana/dreyuu74vcuvtp5pgah35nti7jywyggygzyzgqgjpump",
       "tokenAddress": "DrEYUU74vCUVTp5pGAH35nti7JYwyGgYgzyZgQGjpump",
       "description": "\ud83c\udfc0 $GTABALL | Leonida Streetball Web3 Arcade \ud83c\udfae\n\nWelcome to the courts of Leonida! \n\n$GTABALL isn\u2019t just another Solana me"
-    },
-    {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
       "url": "https://dexscreener.com/solana/6qmnd456krrmsyvzummer4xxrlplmi5zv9jpaxdfpump",
@@ -54,23 +54,23 @@
       "description": "Whether you have been naughty or nice it doesn\u2019t matter\u2026 Degen Santa is coming with a sack full."
     },
     {
+      "url": "https://dexscreener.com/solana/er82mfs7txaqodbwssa43qofnaz7twqw4gmdag2jpump",
+      "tokenAddress": "Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump",
+      "description": "the definitive christmas coin for the 2026 holiday season."
+    },
+    {
+      "url": "https://dexscreener.com/solana/ht25xkdvveah6sxocfexxzypbam81mz15ztxknw7pump",
+      "tokenAddress": "HT25xKDVVEah6sXocFeXXZyPBaM81mZ15ZTXKNW7pump",
+      "description": "Quantum safe migration for Solana. Scanner live. Vault on Devnet before March 31st 2027. Wallet coming soon."
+    },
+    {
       "url": "https://dexscreener.com/solana/maxxib7sqaqn4ymrwhhr9qmrucyv8bnhbqxizjn5cck",
       "tokenAddress": "MAXXib7SQAQn4ymrwhhR9qMRUcYv8BNhbQxizJn5CCk",
       "description": "We sent Rizzmas. Now we maxx Christmas.\n\nDictionary .com named \u201cmaxxing\u201d its 2026 Word of the Year. Maxsmas is taking it"
-    },
-    {
-      "url": "https://dexscreener.com/solana/ewuvbpdm5vw1cjhrmslywzvjyqsjzpy6qboxepbkpump",
-      "tokenAddress": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-      "description": "The official Christmas coin for @Pumpfun"
-    },
-    {
-      "url": "https://dexscreener.com/solana/gvzhpxhxlnbvv7jqjbba5rvzgexxm6pxce2ngohlpump",
-      "tokenAddress": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "description": "The real funny money is the dollar the Fed keeps printing."
     }
   ],
   "fearGreed": {
-    "value": 6,
+    "value": 9,
     "label": "Extreme Fear"
   },
   "command": "Risk-off. Paper flat. Do not chase memes.",
