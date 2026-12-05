@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-05T09:49:27.065457+00:00",
+  "at": "2026-12-05T18:47:26.790309+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 44437.0,
-      "changePct": -12.174589766729234,
+      "price": 43418.0,
+      "changePct": -12.401395238200582,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1391.95,
-      "changePct": -9.979303215589978,
+      "price": 1322.77,
+      "changePct": -14.476681719879798,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 56.95,
-      "changePct": -14.47039561372262,
+      "price": 56.01,
+      "changePct": -11.049883905011292,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 440.13,
-      "changePct": -11.274584677407514,
+      "price": 424.19,
+      "changePct": -12.494600973023788,
       "source": "CoinGecko"
     }
   ],
@@ -39,34 +39,34 @@
       "description": "Super Quantum 276 is a crypto prediction game for the post-quantum world. Developed by the world's highest IQ record hol"
     },
     {
-      "url": "https://dexscreener.com/solana/572jdvsax5m14p3y3mpppbtbfmsupfbygv4l3r5ppump",
-      "tokenAddress": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
-      "description": "A little walk. A greener world. Beyond the gate: rows of leafy greens, a sunny patch of soil, and plenty of room for a t"
+      "url": "https://dexscreener.com/solana/3myxxrg81p5qbujml3qqh9jqb5pxbxkwcq9lrnz96tqs",
+      "tokenAddress": "3myXXRG81P5qbUjmL3QqH9JqB5PxBXKWcQ9LRNz96TqS",
+      "description": "The Neo Bank for Solana. No-KYC card."
     },
     {
-      "url": "https://dexscreener.com/solana/er82mfs7txaqodbwssa43qofnaz7twqw4gmdag2jpump",
-      "tokenAddress": "Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump",
-      "description": "the definitive christmas coin for the 2026 holiday season."
+      "url": "https://dexscreener.com/solana/gfcybjm53ccubyyduqwtqc2idtsjm1eqcppyuir3pump",
+      "tokenAddress": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump",
+      "description": "\ud83c\udf84 Xmas $COOKE \ud83c\udf6a The Christmas meme coin.\n\nSanta's hungry. Send him a $COOKE.\n\n\ud83d\udef7 Ride Santa's sleigh through the snowy ci"
     },
     {
-      "url": "https://dexscreener.com/solana/ht25xkdvveah6sxocfexxzypbam81mz15ztxknw7pump",
-      "tokenAddress": "HT25xKDVVEah6sXocFeXXZyPBaM81mZ15ZTXKNW7pump",
-      "description": "Quantum safe migration for Solana. Scanner live. Vault on Devnet before March 31st 2027. Wallet coming soon."
+      "url": "https://dexscreener.com/solana/5gdx5fjtqns4arm1j94wjxda8kxfsv5qw46mlfphpump",
+      "tokenAddress": "5GDX5fJTQns4arM1J94wjxdA8KXFsV5qW46MLFpHpump",
+      "description": "Private payments, confidential AI compute and shielded ZEC, straight from your own wallet. Non-custodial. Everywhere. Un"
     },
     {
-      "url": "https://dexscreener.com/solana/gvzhpxhxlnbvv7jqjbba5rvzgexxm6pxce2ngohlpump",
-      "tokenAddress": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "description": "The real funny money is the dollar the Fed keeps printing."
+      "url": "https://dexscreener.com/solana/436bcx8hf6erozlniyl8d75bvjbrvxjjtdrokwc2pump",
+      "tokenAddress": "436BcX8hF6ERozLniyL8d75bVJbRvxJJtdroKWC2pump",
+      "description": "Naughty List ($NAUGHTY) is the meme coin for everyone who'd rather be naughty than nice. It started on Solana at Christm"
+    },
+    {
+      "url": "https://dexscreener.com/solana/cnbnq2k5pygov22awq7kkydzt9qklbpfzpmgrtlfpump",
+      "tokenAddress": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump",
+      "description": "giANT is a Solana community token inspired by a growing ant colony. Meet the Builder, Worker, Scout and Foodie as they t"
     },
     {
       "url": "https://dexscreener.com/solana/24wzwcmrfeqrgt7cybsalmfgx3lxxwkekzwpkqjypump",
       "tokenAddress": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
       "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/9crnpjlfyfgqppsdahde7drhredcd1x37pxtemvrpump",
-      "tokenAddress": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump",
-      "description": "Sandy Cheeks + Meg = Seg"
     }
   ],
   "fearGreed": {
