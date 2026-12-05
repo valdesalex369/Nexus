@@ -1,57 +1,47 @@
 {
-  "at": "2026-12-05T01:24:11.209894+00:00",
+  "at": "2026-12-05T09:49:27.065457+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 44628.0,
-      "changePct": -15.665975202876284,
+      "price": 44437.0,
+      "changePct": -12.174589766729234,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1390.4,
-      "changePct": -13.48756959231608,
+      "price": 1391.95,
+      "changePct": -9.979303215589978,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 56.35,
-      "changePct": -18.337429834581997,
+      "price": 56.95,
+      "changePct": -14.47039561372262,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 429.34,
-      "changePct": -17.53369704744805,
+      "price": 440.13,
+      "changePct": -11.274584677407514,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/4czuq8dbaf7abpwuxcra6gjxsqeychjrw3vhdahgpump",
-      "tokenAddress": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
-      "description": "good dog and bad dog until you look."
+      "url": "https://dexscreener.com/solana/4jfrngvvzcce98hwlptizgxmagrcdcvglzdbhgm2pump",
+      "tokenAddress": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
+      "description": "christmas is approaching\ndog has been notified\nhe must do the christmas"
     },
     {
-      "url": "https://dexscreener.com/solana/andmucfqwcrbrg5kdpwtypxkvcab754kr858iygcpump",
-      "tokenAddress": "AnDmucFqwCRBRG5KDpwtYpxKvcaB754kR858iYGCpump",
-      "description": "\ud83d\udc51 While Europe handed its mints to Brussels, Doctor Doom kept his nation's own money \u2014 the Latverian Franc.\n\nNow it ride"
+      "url": "https://dexscreener.com/solana/enlbkxkicxvem5nhnxwayr7akzy8qldhmtdnjkzpump",
+      "tokenAddress": "eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump",
+      "description": "Super Quantum 276 is a crypto prediction game for the post-quantum world. Developed by the world's highest IQ record hol"
     },
     {
-      "url": "https://dexscreener.com/solana/recrfwnxrbtudwdnvoknv5h4hlqubadzmjwkfshpump",
-      "tokenAddress": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump",
-      "description": "Official community coin of MOSTO, the memecoin terminal built by meme traders, for meme traders. We listen to our commun"
-    },
-    {
-      "url": "https://dexscreener.com/solana/dreyuu74vcuvtp5pgah35nti7jywyggygzyzgqgjpump",
-      "tokenAddress": "DrEYUU74vCUVTp5pGAH35nti7JYwyGgYgzyZgQGjpump",
-      "description": "\ud83c\udfc0 $GTABALL | Leonida Streetball Web3 Arcade \ud83c\udfae\n\nWelcome to the courts of Leonida! \n\n$GTABALL isn\u2019t just another Solana me"
-    },
-    {
-      "url": "https://dexscreener.com/solana/6qmnd456krrmsyvzummer4xxrlplmi5zv9jpaxdfpump",
-      "tokenAddress": "6qMnD456KRrMsyvZummer4XXRLPLMi5Zv9JpAxDFpump",
-      "description": "Whether you have been naughty or nice it doesn\u2019t matter\u2026 Degen Santa is coming with a sack full."
+      "url": "https://dexscreener.com/solana/572jdvsax5m14p3y3mpppbtbfmsupfbygv4l3r5ppump",
+      "tokenAddress": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
+      "description": "A little walk. A greener world. Beyond the gate: rows of leafy greens, a sunny patch of soil, and plenty of room for a t"
     },
     {
       "url": "https://dexscreener.com/solana/er82mfs7txaqodbwssa43qofnaz7twqw4gmdag2jpump",
@@ -64,9 +54,19 @@
       "description": "Quantum safe migration for Solana. Scanner live. Vault on Devnet before March 31st 2027. Wallet coming soon."
     },
     {
-      "url": "https://dexscreener.com/solana/maxxib7sqaqn4ymrwhhr9qmrucyv8bnhbqxizjn5cck",
-      "tokenAddress": "MAXXib7SQAQn4ymrwhhR9qMRUcYv8BNhbQxizJn5CCk",
-      "description": "We sent Rizzmas. Now we maxx Christmas.\n\nDictionary .com named \u201cmaxxing\u201d its 2026 Word of the Year. Maxsmas is taking it"
+      "url": "https://dexscreener.com/solana/gvzhpxhxlnbvv7jqjbba5rvzgexxm6pxce2ngohlpump",
+      "tokenAddress": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "description": "The real funny money is the dollar the Fed keeps printing."
+    },
+    {
+      "url": "https://dexscreener.com/solana/24wzwcmrfeqrgt7cybsalmfgx3lxxwkekzwpkqjypump",
+      "tokenAddress": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
+      "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/9crnpjlfyfgqppsdahde7drhredcd1x37pxtemvrpump",
+      "tokenAddress": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump",
+      "description": "Sandy Cheeks + Meg = Seg"
     }
   ],
   "fearGreed": {
