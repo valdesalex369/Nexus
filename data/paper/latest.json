@@ -1,47 +1,52 @@
 {
-  "at": "2026-12-06T08:54:36.492191+00:00",
+  "at": "2026-12-06T17:55:19.384218+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 43995.0,
-      "changePct": -2.594884781927543,
+      "price": 46406.0,
+      "changePct": 4.359565108580069,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1399.25,
-      "changePct": -0.7856965898477848,
+      "price": 1438.62,
+      "changePct": 5.855136148324039,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 58.96,
-      "changePct": 2.1853541739950737,
+      "price": 61.8,
+      "changePct": 8.49127944330343,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 439.5,
-      "changePct": -1.4316563084425662,
+      "price": 458.03,
+      "changePct": 5.927764357774117,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/3myxxrg81p5qbujml3qqh9jqb5pxbxkwcq9lrnz96tqs",
-      "tokenAddress": "3myXXRG81P5qbUjmL3QqH9JqB5PxBXKWcQ9LRNz96TqS",
-      "description": "The Neo Bank for Solana. No-KYC card."
+      "url": "https://dexscreener.com/solana/5pw5jabqgauy2em34yij1uxvx2r1hgtkqywruzf9pump",
+      "tokenAddress": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/gfcybjm53ccubyyduqwtqc2idtsjm1eqcppyuir3pump",
-      "tokenAddress": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump",
-      "description": "\ud83c\udf84 Xmas $COOKE \ud83c\udf6a The Christmas meme coin.\n\nSanta's hungry. Send him a $COOKE.\n\n\ud83d\udef7 Ride Santa's sleigh through the snowy ci"
+      "url": "https://dexscreener.com/solana/hacbngr9qrwopktvp5vdy4zpl1ppc87wvs9nsmgkpump",
+      "tokenAddress": "HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump",
+      "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/3bnkwp752fdndmvevqpxhpdswsokeiqx5i5nyjl2hdap",
-      "tokenAddress": "3BnKWP752FdNDmVEVQPxhPdswsokeiqx5i5NYjL2hDap",
-      "description": "The Will Smith spaghetti video was a water shed moment for ai\n\nListing via DexVault"
+      "url": "https://dexscreener.com/solana/e25hs13q4vnntgepp8wddzqblpu6hbueqmnstjbepump",
+      "tokenAddress": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
+      "description": "ascend or descend. You must decide."
+    },
+    {
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
       "url": "https://dexscreener.com/solana/by3hjm9hdtnhbhdqlw9nxxifyzerawuisun2rqt5lttu",
@@ -49,31 +54,26 @@
       "description": "The first Post Quantum Charizard.\nHe's our favorite. He's the most collectible. \nAnd now he's fully post-quantum. Still "
     },
     {
-      "url": "https://dexscreener.com/solana/24wzwcmrfeqrgt7cybsalmfgx3lxxwkekzwpkqjypump",
-      "tokenAddress": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
-      "description": ""
-    },
-    {
       "url": "https://dexscreener.com/solana/gvzhpxhxlnbvv7jqjbba5rvzgexxm6pxce2ngohlpump",
       "tokenAddress": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
       "description": "The real funny money is the dollar the Fed keeps printing."
     },
     {
-      "url": "https://dexscreener.com/solana/2z2dxicvk4e6y7ze7bnzhtbqk66asuf2sqxqvko9pump",
-      "tokenAddress": "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
-      "description": "The stonk that turns green before the math is done."
+      "url": "https://dexscreener.com/solana/acta4z1rzwyv8zqxzmqamjssgfoujd5z4eyp1lx8pump",
+      "tokenAddress": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump",
+      "description": "$QROLL\nThe troll that ratioed you while you were still typing."
     },
     {
-      "url": "https://dexscreener.com/solana/434tntr9xrobfbzuj2fjz3eap9qyossmreqfxsxrpump",
-      "tokenAddress": "434tNTr9XrobFbZuj2FJZ3Eap9qYossmReqFxSxRpump",
-      "description": ""
+      "url": "https://dexscreener.com/solana/9brlqfacyd68ec94xxps6clb5aaub8cf6cmopwoupump",
+      "tokenAddress": "9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump",
+      "description": "Fuck You Higher"
     }
   ],
   "fearGreed": {
     "value": 8,
     "label": "Extreme Fear"
   },
-  "command": "Risk-off. Paper flat. Do not chase memes.",
+  "command": "Watch BTC ETH SOL. Paper only. You click live.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
