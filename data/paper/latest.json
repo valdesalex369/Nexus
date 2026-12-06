@@ -1,43 +1,33 @@
 {
-  "at": "2026-12-06T00:58:46.924120+00:00",
+  "at": "2026-12-06T08:54:36.492191+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 43163.0,
-      "changePct": -2.1958100013080304,
+      "price": 43995.0,
+      "changePct": -2.594884781927543,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1333.97,
-      "changePct": -4.472097033279045,
+      "price": 1399.25,
+      "changePct": -0.7856965898477848,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 57.37,
-      "changePct": 1.8182061532011704,
+      "price": 58.96,
+      "changePct": 2.1853541739950737,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 427.68,
-      "changePct": 0.30828944460325525,
+      "price": 439.5,
+      "changePct": -1.4316563084425662,
       "source": "CoinGecko"
     }
   ],
   "memes": [
-    {
-      "url": "https://dexscreener.com/solana/4jfrngvvzcce98hwlptizgxmagrcdcvglzdbhgm2pump",
-      "tokenAddress": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
-      "description": "christmas is approaching\ndog has been notified\nhe must do the christmas"
-    },
-    {
-      "url": "https://dexscreener.com/solana/enlbkxkicxvem5nhnxwayr7akzy8qldhmtdnjkzpump",
-      "tokenAddress": "eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump",
-      "description": "Super Quantum 276 is a crypto prediction game for the post-quantum world. Developed by the world's highest IQ record hol"
-    },
     {
       "url": "https://dexscreener.com/solana/3myxxrg81p5qbujml3qqh9jqb5pxbxkwcq9lrnz96tqs",
       "tokenAddress": "3myXXRG81P5qbUjmL3QqH9JqB5PxBXKWcQ9LRNz96TqS",
@@ -54,26 +44,36 @@
       "description": "The Will Smith spaghetti video was a water shed moment for ai\n\nListing via DexVault"
     },
     {
-      "url": "https://dexscreener.com/solana/4uvjtgjaukr7gnd6d74sxtnejzrf3nf7y5rvfgtxymzx",
-      "tokenAddress": "4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX",
-      "description": "\u4eca\u65e5\u3082\u5143\u6c17\u306b\u3074\u3087\u3093\u3074\u3087\u3093\u3063\uff01\uff01\n\u3054\u306f\u3093\u4e2d\u3082\u304b\u3054\u306b\u8db3\u3092\u639b\u3051\u3061\u3083\u3046\u307b\u3069\u3001\u524d\u306e\u3081\u308a\u306b\u30a2\u30d4\u30fc\u30eb\u3057\u3066\u3044\u307e\u3059\ud83d\udc1f\n\n\u300e\u3075\u308f\u3082\u3053\u300f\u306e\u4eca\u3057\u304b\u898b\u3089\u308c\u306a\u3044\u59ff\u3092\u3001\u671f\u9593\u9650\u5b9a\u3067\u516c\u958b\u4e2d\u3067\u3059\u2601\n\u305c\u3072\u3053\u306e\u6a5f\u4f1a\u306b\u4f1a\u3044\u306b\u6765\u3066\u304f\u3060\u3055\u3044\uff01"
+      "url": "https://dexscreener.com/solana/by3hjm9hdtnhbhdqlw9nxxifyzerawuisun2rqt5lttu",
+      "tokenAddress": "BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu",
+      "description": "The first Post Quantum Charizard.\nHe's our favorite. He's the most collectible. \nAnd now he's fully post-quantum. Still "
     },
     {
-      "url": "https://dexscreener.com/solana/5gdx5fjtqns4arm1j94wjxda8kxfsv5qw46mlfphpump",
-      "tokenAddress": "5GDX5fJTQns4arM1J94wjxdA8KXFsV5qW46MLFpHpump",
-      "description": "Private payments, confidential AI compute and shielded ZEC, straight from your own wallet. Non-custodial. Everywhere. Un"
+      "url": "https://dexscreener.com/solana/24wzwcmrfeqrgt7cybsalmfgx3lxxwkekzwpkqjypump",
+      "tokenAddress": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
+      "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/436bcx8hf6erozlniyl8d75bvjbrvxjjtdrokwc2pump",
-      "tokenAddress": "436BcX8hF6ERozLniyL8d75bVJbRvxJJtdroKWC2pump",
-      "description": "Naughty List ($NAUGHTY) is the meme coin for everyone who'd rather be naughty than nice. It started on Solana at Christm"
+      "url": "https://dexscreener.com/solana/gvzhpxhxlnbvv7jqjbba5rvzgexxm6pxce2ngohlpump",
+      "tokenAddress": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "description": "The real funny money is the dollar the Fed keeps printing."
+    },
+    {
+      "url": "https://dexscreener.com/solana/2z2dxicvk4e6y7ze7bnzhtbqk66asuf2sqxqvko9pump",
+      "tokenAddress": "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
+      "description": "The stonk that turns green before the math is done."
+    },
+    {
+      "url": "https://dexscreener.com/solana/434tntr9xrobfbzuj2fjz3eap9qyossmreqfxsxrpump",
+      "tokenAddress": "434tNTr9XrobFbZuj2FJZ3Eap9qYossmReqFxSxRpump",
+      "description": ""
     }
   ],
   "fearGreed": {
     "value": 8,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
