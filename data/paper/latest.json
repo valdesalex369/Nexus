@@ -1,42 +1,52 @@
 {
-  "at": "2026-12-06T17:55:19.384218+00:00",
+  "at": "2026-12-07T00:17:48.683487+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 46406.0,
-      "changePct": 4.359565108580069,
+      "price": 46516.0,
+      "changePct": 7.527366841987557,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1438.62,
-      "changePct": 5.855136148324039,
+      "price": 1432.96,
+      "changePct": 7.1529890297922964,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 61.8,
-      "changePct": 8.49127944330343,
+      "price": 61.29,
+      "changePct": 7.6761355469170605,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 458.03,
-      "changePct": 5.927764357774117,
+      "price": 459.32,
+      "changePct": 7.634283559900082,
       "source": "CoinGecko"
     }
   ],
   "memes": [
+    {
+      "url": "https://dexscreener.com/solana/6xee4yaxnarfmdh9kmqen9ugpwumscydy2mb5o31pump",
+      "tokenAddress": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+      "description": "Quantum Safe Bitcoin ($QBTC) \u2014 Where Bitcoin\u2019s legacy meets the quantum revolution. A futuristic meme movement inspired "
+    },
     {
       "url": "https://dexscreener.com/solana/5pw5jabqgauy2em34yij1uxvx2r1hgtkqywruzf9pump",
       "tokenAddress": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/hacbngr9qrwopktvp5vdy4zpl1ppc87wvs9nsmgkpump",
-      "tokenAddress": "HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump",
+      "url": "https://dexscreener.com/solana/7jx6yaom1epshvftes6ysvaq9myr3lwgapqerqghpump",
+      "tokenAddress": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
       "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/3emtfwvszn8eq2syjbufntesvsosbixxqhtrajwwpump",
+      "tokenAddress": "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump",
+      "description": "singularity accelerationism is the narrative of 2027"
     },
     {
       "url": "https://dexscreener.com/solana/e25hs13q4vnntgepp8wddzqblpu6hbueqmnstjbepump",
@@ -44,33 +54,23 @@
       "description": "ascend or descend. You must decide."
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+      "url": "https://dexscreener.com/solana/efxc6p572dnjgn8hexwd2udcf5wn2fga124jlhvspump",
+      "tokenAddress": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump",
+      "description": "$FUSION\nTwo bulls. Two incidents. One unanswered question.\n\nIt started with Slingoor.\n\nA sudden incident. A wallet contr"
     },
     {
-      "url": "https://dexscreener.com/solana/by3hjm9hdtnhbhdqlw9nxxifyzerawuisun2rqt5lttu",
-      "tokenAddress": "BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu",
-      "description": "The first Post Quantum Charizard.\nHe's our favorite. He's the most collectible. \nAnd now he's fully post-quantum. Still "
+      "url": "https://dexscreener.com/solana/eukfw1anvgrozdwmdrbjvvmvjbrfngynxmviyigepump",
+      "tokenAddress": "EUKFw1AnVGRozDWmDrbjvvmvJbrfNgyNXmviYigepump",
+      "description": "Quantum Cat ($QCAT): the cat that refused to collapse. Schr\u00f6dinger's kitten, made of starlight, now living on Solana and"
     },
     {
       "url": "https://dexscreener.com/solana/gvzhpxhxlnbvv7jqjbba5rvzgexxm6pxce2ngohlpump",
       "tokenAddress": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
       "description": "The real funny money is the dollar the Fed keeps printing."
-    },
-    {
-      "url": "https://dexscreener.com/solana/acta4z1rzwyv8zqxzmqamjssgfoujd5z4eyp1lx8pump",
-      "tokenAddress": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump",
-      "description": "$QROLL\nThe troll that ratioed you while you were still typing."
-    },
-    {
-      "url": "https://dexscreener.com/solana/9brlqfacyd68ec94xxps6clb5aaub8cf6cmopwoupump",
-      "tokenAddress": "9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump",
-      "description": "Fuck You Higher"
     }
   ],
   "fearGreed": {
-    "value": 8,
+    "value": 6,
     "label": "Extreme Fear"
   },
   "command": "Watch BTC ETH SOL. Paper only. You click live.",
