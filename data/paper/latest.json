@@ -1,41 +1,46 @@
 {
-  "at": "2026-12-07T00:17:48.683487+00:00",
+  "at": "2026-12-07T08:59:52.601372+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 46516.0,
-      "changePct": 7.527366841987557,
+      "price": 48540.0,
+      "changePct": 10.439795072408833,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1432.96,
-      "changePct": 7.1529890297922964,
+      "price": 1502.58,
+      "changePct": 7.5318619476645505,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 61.29,
-      "changePct": 7.6761355469170605,
+      "price": 62.72,
+      "changePct": 6.42500002936393,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 459.32,
-      "changePct": 7.634283559900082,
+      "price": 467.18,
+      "changePct": 6.319968868225391,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/6xee4yaxnarfmdh9kmqen9ugpwumscydy2mb5o31pump",
-      "tokenAddress": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
-      "description": "Quantum Safe Bitcoin ($QBTC) \u2014 Where Bitcoin\u2019s legacy meets the quantum revolution. A futuristic meme movement inspired "
+      "url": "https://dexscreener.com/solana/hapnbjrytrx27cxzappifpbp5jahzsxhaxfihkhhpump",
+      "tokenAddress": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+      "description": "It's going up forever, Laura."
     },
     {
-      "url": "https://dexscreener.com/solana/5pw5jabqgauy2em34yij1uxvx2r1hgtkqywruzf9pump",
-      "tokenAddress": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "url": "https://dexscreener.com/solana/3vkxfukb2nrutfkxhxg76cp5lxk2auqjax5pryvppump",
+      "tokenAddress": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
+      "description": "Terelac is a dark-fantasy strategy game where every win can drop a relic you truly own. Outsmart players in short matche"
+    },
+    {
+      "url": "https://dexscreener.com/solana/bafjqmatcbrj1bxulzx7aft1ovtejg5fsltvu3hhcall",
+      "tokenAddress": "BaFjQmatcbrj1BXuLZx7AFT1ovTEJG5fSLTVU3HhCALL",
       "description": ""
     },
     {
@@ -44,29 +49,24 @@
       "description": ""
     },
     {
+      "url": "https://dexscreener.com/solana/atsgeafycvbsuftz4ncryqnpphh6wckjnywc8fekpump",
+      "tokenAddress": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
+      "description": "he doesn't know how to quit, he only knows how to push"
+    },
+    {
+      "url": "https://dexscreener.com/solana/dwg2ggyuafjzct7cajwz2dszjf38btb9shyf4bvwpump",
+      "tokenAddress": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
+      "description": "the chart dumped so hard it grew a butt. that's not a support level, that's the actual bottom"
+    },
+    {
       "url": "https://dexscreener.com/solana/3emtfwvszn8eq2syjbufntesvsosbixxqhtrajwwpump",
       "tokenAddress": "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump",
       "description": "singularity accelerationism is the narrative of 2027"
     },
     {
-      "url": "https://dexscreener.com/solana/e25hs13q4vnntgepp8wddzqblpu6hbueqmnstjbepump",
-      "tokenAddress": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
-      "description": "ascend or descend. You must decide."
-    },
-    {
-      "url": "https://dexscreener.com/solana/efxc6p572dnjgn8hexwd2udcf5wn2fga124jlhvspump",
-      "tokenAddress": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump",
-      "description": "$FUSION\nTwo bulls. Two incidents. One unanswered question.\n\nIt started with Slingoor.\n\nA sudden incident. A wallet contr"
-    },
-    {
-      "url": "https://dexscreener.com/solana/eukfw1anvgrozdwmdrbjvvmvjbrfngynxmviyigepump",
-      "tokenAddress": "EUKFw1AnVGRozDWmDrbjvvmvJbrfNgyNXmviYigepump",
-      "description": "Quantum Cat ($QCAT): the cat that refused to collapse. Schr\u00f6dinger's kitten, made of starlight, now living on Solana and"
-    },
-    {
-      "url": "https://dexscreener.com/solana/gvzhpxhxlnbvv7jqjbba5rvzgexxm6pxce2ngohlpump",
-      "tokenAddress": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "description": "The real funny money is the dollar the Fed keeps printing."
+      "url": "https://dexscreener.com/solana/fjcghtcnvcqccbtesnqf6tpqnygyahykc9yhsm3ypump",
+      "tokenAddress": "FjCgHtCNVCQCCbTEsnqf6TPQnYgyahyKC9yhsm3Ypump",
+      "description": "TTP is the token of TrendTrader Pro, the algorithmic trading platform serving quantitative firms and professional trader"
     }
   ],
   "fearGreed": {
