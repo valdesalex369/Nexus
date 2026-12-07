@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-07T08:59:52.601372+00:00",
+  "at": "2026-12-07T22:55:40.241429+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 48540.0,
-      "changePct": 10.439795072408833,
+      "price": 47900.0,
+      "changePct": 4.77942779366392,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1502.58,
-      "changePct": 7.5318619476645505,
+      "price": 1458.14,
+      "changePct": 2.279250939376997,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 62.72,
-      "changePct": 6.42500002936393,
+      "price": 59.37,
+      "changePct": -1.9262027351620217,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 467.18,
-      "changePct": 6.319968868225391,
+      "price": 451.95,
+      "changePct": -0.6221226064159022,
       "source": "CoinGecko"
     }
   ],
@@ -39,34 +39,34 @@
       "description": "Terelac is a dark-fantasy strategy game where every win can drop a relic you truly own. Outsmart players in short matche"
     },
     {
-      "url": "https://dexscreener.com/solana/bafjqmatcbrj1bxulzx7aft1ovtejg5fsltvu3hhcall",
-      "tokenAddress": "BaFjQmatcbrj1BXuLZx7AFT1ovTEJG5fSLTVU3HhCALL",
-      "description": ""
+      "url": "https://dexscreener.com/solana/4khkxbo2fspyfhhg8hpmvgva6rgzfjittnbbsbpepump",
+      "tokenAddress": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump",
+      "description": "ANON is a Dogecoin-like fork for the ZCash blockchain and the first quantum resistant memecoin in the world."
     },
     {
-      "url": "https://dexscreener.com/solana/7jx6yaom1epshvftes6ysvaq9myr3lwgapqerqghpump",
-      "tokenAddress": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
-      "description": ""
+      "url": "https://dexscreener.com/solana/bcwdf42fe7f5vteutbgtvjmv3u49fes9uqjjeuqrpump",
+      "tokenAddress": "BCWdF42fE7f5vTEuTBgtVJMv3u49FEs9UQJjEUqRpump",
+      "description": "Elon Quantum Doge merges classic Doge meme energy with next-gen quantum hype and cosmic ambition. Built for speed, commu"
     },
     {
-      "url": "https://dexscreener.com/solana/atsgeafycvbsuftz4ncryqnpphh6wckjnywc8fekpump",
-      "tokenAddress": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
-      "description": "he doesn't know how to quit, he only knows how to push"
+      "url": "https://dexscreener.com/solana/dx45qv8npshifsthermevuwrhjz4nrneequdxanmpump",
+      "tokenAddress": "Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump",
+      "description": "POPDOG original meme created by @Xavierbfb (artist of POPCAT) on X."
     },
     {
-      "url": "https://dexscreener.com/solana/dwg2ggyuafjzct7cajwz2dszjf38btb9shyf4bvwpump",
-      "tokenAddress": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
-      "description": "the chart dumped so hard it grew a butt. that's not a support level, that's the actual bottom"
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/3emtfwvszn8eq2syjbufntesvsosbixxqhtrajwwpump",
-      "tokenAddress": "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump",
-      "description": "singularity accelerationism is the narrative of 2027"
+      "url": "https://dexscreener.com/solana/asswrjhrrrlmcu6f2kguxwmwbnfnsm6cvuwwvdp6pump",
+      "tokenAddress": "AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump",
+      "description": "Corgi Inu \n\nThe first DOGE \n\nWe rewrote history, knowyourmeme has changed the origin of DOGE from Shiba to Corgi."
     },
     {
-      "url": "https://dexscreener.com/solana/fjcghtcnvcqccbtesnqf6tpqnygyahykc9yhsm3ypump",
-      "tokenAddress": "FjCgHtCNVCQCCbTEsnqf6TPQnYgyahyKC9yhsm3Ypump",
-      "description": "TTP is the token of TrendTrader Pro, the algorithmic trading platform serving quantitative firms and professional trader"
+      "url": "https://dexscreener.com/solana/b34nxkzcgsjb9chlushprpxle3wfswyet8cqkzzmpump",
+      "tokenAddress": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "description": "Community Takeover of the beloved Fiona the Hippo meme.\nFiona was the famous premature-born Nile hippo from Cincinnati Z"
     }
   ],
   "fearGreed": {
