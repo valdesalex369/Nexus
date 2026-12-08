@@ -1,79 +1,79 @@
 {
-  "at": "2026-12-08T08:15:00.203583+00:00",
+  "at": "2026-12-08T20:35:13.085291+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47552.0,
-      "changePct": -1.1629487343172742,
+      "price": 47670.0,
+      "changePct": 0.2505713740032143,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1441.05,
-      "changePct": -3.721332977502635,
+      "price": 1437.46,
+      "changePct": -1.20297989985751,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.47,
-      "changePct": -4.512691645810226,
+      "price": 59.98,
+      "changePct": 1.0938259233135634,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 449.71,
-      "changePct": -2.9929275345969253,
+      "price": 447.42,
+      "changePct": -0.6941898240418042,
       "source": "CoinGecko"
     }
   ],
   "memes": [
+    {
+      "url": "https://dexscreener.com/solana/h23jnbnuqta89icum8dbu7m6lywmj6xqoseqqywhjxqf",
+      "tokenAddress": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF",
+      "description": "One mission, enter Uranus."
+    },
     {
       "url": "https://dexscreener.com/solana/4khkxbo2fspyfhhg8hpmvgva6rgzfjittnbbsbpepump",
       "tokenAddress": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump",
       "description": "ANON is a Dogecoin-like fork for the ZCash blockchain and the first quantum resistant memecoin in the world."
     },
     {
-      "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
-      "tokenAddress": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump",
-      "description": "Starting today through December 25th, we will run campaigns 24/7 with livestream.\n\nAll creator fees from $RUNSANTA withi"
+      "url": "https://dexscreener.com/solana/seih88pkjua1mi1kbqjpzkujmadpsmombdw5iqr4udn",
+      "tokenAddress": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
+      "description": "AI isn't coming to Charleston, it's already here."
     },
     {
-      "url": "https://dexscreener.com/solana/cnbnq2k5pygov22awq7kkydzt9qklbpfzpmgrtlfpump",
-      "tokenAddress": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump",
-      "description": "giANT is a Solana community token inspired by a growing ant colony. Meet the Builder, Worker, Scout and Foodie as they t"
+      "url": "https://dexscreener.com/solana/ammyox1olhutnhggv9a4mw8nyym9dkd3pbw5iefapump",
+      "tokenAddress": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
+      "description": "SHIPORDIE is the token for Mike\u2019s Ship or Die challenge: 30 days, one build video every day, and at least three products"
     },
     {
-      "url": "https://dexscreener.com/solana/bnpnserqkrxzpgjdu717y8mm5urkx9gqvarnrm2spump",
-      "tokenAddress": "BnPNseRQkRxZPgJdu717Y8MM5URKx9gqvArnRM2spump",
-      "description": "What's your wish? \u2728 Ask for what you need. People give SOL, and it's only paid out if you reach your goal."
+      "url": "https://dexscreener.com/solana/dx45qv8npshifsthermevuwrhjz4nrneequdxanmpump",
+      "tokenAddress": "Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump",
+      "description": "POPDOG original meme created by @Xavierbfb (artist of POPCAT) on X."
     },
     {
-      "url": "https://dexscreener.com/solana/8eusanehb8tgur2kixn8jvsmkqjamqqnjfs2tlpgpump",
-      "tokenAddress": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
-      "description": "One photo from Elon, one Santa suit, one dog. Every day is the 25th. $FLOKIMAS"
+      "url": "https://dexscreener.com/solana/9mgo8z75s7cafdtbhjbr2v7ibr3proxthvyxjt4n7u3q",
+      "tokenAddress": "9Mgo8Z75s7cAfDtbhJbr2V7ibr3ProxtHVyXjT4n7U3Q",
+      "description": "Step into the world of $DUDU Token, where internet culture meets the mischievous charm of a one-of-a-kind duck."
     },
     {
-      "url": "https://dexscreener.com/solana/7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
-      "tokenAddress": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
-      "description": "The best new launchpad on solana"
+      "url": "https://dexscreener.com/solana/3fwp9a3qxu5kkcsgpnazezmj7ze99w15nktbist8pump",
+      "tokenAddress": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
+      "description": "If you not ballhog then die."
     },
     {
-      "url": "https://dexscreener.com/solana/gg8ivd4bwvv9b4tveaaqpiqvehvyzox7mi7bg8akpump",
-      "tokenAddress": "GG8iVd4BWvv9B4TVEaAqpiqVehVyzox7Mi7bG8aKpump",
-      "description": "Official MOGMAS"
-    },
-    {
-      "url": "https://dexscreener.com/solana/6kdh3wlszmg37nnu7prtkzr7rut7wqgsf33vp1g7pump",
-      "tokenAddress": "6KDh3wLSZMg37nnU7prtKZr7Rut7WQGSf33Vp1G7pump",
-      "description": "OG Black Bull Retribution\nFirst in, last standing"
+      "url": "https://dexscreener.com/solana/43yakhc3tcsutgsxnxfgw8ukl8vkulufa4m6bninpump",
+      "tokenAddress": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
+      "description": "$LC is the token at the centre of Degensafe.\n\nLaunch on Fairflow, where supply unlocks as people buy. Find trends with T"
     }
   ],
   "fearGreed": {
     "value": 7,
     "label": "Extreme Fear"
   },
-  "command": "Risk-off. Paper flat. Do not chase memes.",
+  "command": "Watch BTC ETH SOL. Paper only. You click live.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
