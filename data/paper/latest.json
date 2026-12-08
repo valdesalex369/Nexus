@@ -1,79 +1,79 @@
 {
-  "at": "2026-12-07T22:55:40.241429+00:00",
+  "at": "2026-12-08T08:15:00.203583+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47900.0,
-      "changePct": 4.77942779366392,
+      "price": 47552.0,
+      "changePct": -1.1629487343172742,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1458.14,
-      "changePct": 2.279250939376997,
+      "price": 1441.05,
+      "changePct": -3.721332977502635,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.37,
-      "changePct": -1.9262027351620217,
+      "price": 59.47,
+      "changePct": -4.512691645810226,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 451.95,
-      "changePct": -0.6221226064159022,
+      "price": 449.71,
+      "changePct": -2.9929275345969253,
       "source": "CoinGecko"
     }
   ],
   "memes": [
-    {
-      "url": "https://dexscreener.com/solana/hapnbjrytrx27cxzappifpbp5jahzsxhaxfihkhhpump",
-      "tokenAddress": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
-      "description": "It's going up forever, Laura."
-    },
-    {
-      "url": "https://dexscreener.com/solana/3vkxfukb2nrutfkxhxg76cp5lxk2auqjax5pryvppump",
-      "tokenAddress": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
-      "description": "Terelac is a dark-fantasy strategy game where every win can drop a relic you truly own. Outsmart players in short matche"
-    },
     {
       "url": "https://dexscreener.com/solana/4khkxbo2fspyfhhg8hpmvgva6rgzfjittnbbsbpepump",
       "tokenAddress": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump",
       "description": "ANON is a Dogecoin-like fork for the ZCash blockchain and the first quantum resistant memecoin in the world."
     },
     {
-      "url": "https://dexscreener.com/solana/bcwdf42fe7f5vteutbgtvjmv3u49fes9uqjjeuqrpump",
-      "tokenAddress": "BCWdF42fE7f5vTEuTBgtVJMv3u49FEs9UQJjEUqRpump",
-      "description": "Elon Quantum Doge merges classic Doge meme energy with next-gen quantum hype and cosmic ambition. Built for speed, commu"
+      "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
+      "tokenAddress": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump",
+      "description": "Starting today through December 25th, we will run campaigns 24/7 with livestream.\n\nAll creator fees from $RUNSANTA withi"
     },
     {
-      "url": "https://dexscreener.com/solana/dx45qv8npshifsthermevuwrhjz4nrneequdxanmpump",
-      "tokenAddress": "Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump",
-      "description": "POPDOG original meme created by @Xavierbfb (artist of POPCAT) on X."
+      "url": "https://dexscreener.com/solana/cnbnq2k5pygov22awq7kkydzt9qklbpfzpmgrtlfpump",
+      "tokenAddress": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump",
+      "description": "giANT is a Solana community token inspired by a growing ant colony. Meet the Builder, Worker, Scout and Foodie as they t"
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+      "url": "https://dexscreener.com/solana/bnpnserqkrxzpgjdu717y8mm5urkx9gqvarnrm2spump",
+      "tokenAddress": "BnPNseRQkRxZPgJdu717Y8MM5URKx9gqvArnRM2spump",
+      "description": "What's your wish? \u2728 Ask for what you need. People give SOL, and it's only paid out if you reach your goal."
     },
     {
-      "url": "https://dexscreener.com/solana/asswrjhrrrlmcu6f2kguxwmwbnfnsm6cvuwwvdp6pump",
-      "tokenAddress": "AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump",
-      "description": "Corgi Inu \n\nThe first DOGE \n\nWe rewrote history, knowyourmeme has changed the origin of DOGE from Shiba to Corgi."
+      "url": "https://dexscreener.com/solana/8eusanehb8tgur2kixn8jvsmkqjamqqnjfs2tlpgpump",
+      "tokenAddress": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
+      "description": "One photo from Elon, one Santa suit, one dog. Every day is the 25th. $FLOKIMAS"
     },
     {
-      "url": "https://dexscreener.com/solana/b34nxkzcgsjb9chlushprpxle3wfswyet8cqkzzmpump",
-      "tokenAddress": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-      "description": "Community Takeover of the beloved Fiona the Hippo meme.\nFiona was the famous premature-born Nile hippo from Cincinnati Z"
+      "url": "https://dexscreener.com/solana/7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
+      "tokenAddress": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+      "description": "The best new launchpad on solana"
+    },
+    {
+      "url": "https://dexscreener.com/solana/gg8ivd4bwvv9b4tveaaqpiqvehvyzox7mi7bg8akpump",
+      "tokenAddress": "GG8iVd4BWvv9B4TVEaAqpiqVehVyzox7Mi7bG8aKpump",
+      "description": "Official MOGMAS"
+    },
+    {
+      "url": "https://dexscreener.com/solana/6kdh3wlszmg37nnu7prtkzr7rut7wqgsf33vp1g7pump",
+      "tokenAddress": "6KDh3wLSZMg37nnU7prtKZr7Rut7WQGSf33Vp1G7pump",
+      "description": "OG Black Bull Retribution\nFirst in, last standing"
     }
   ],
   "fearGreed": {
-    "value": 6,
+    "value": 7,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
