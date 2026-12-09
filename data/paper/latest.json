@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-09T05:06:06.617938+00:00",
+  "at": "2026-12-09T18:59:40.960889+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47512.0,
-      "changePct": 0.2940906965580843,
+      "price": 50886.0,
+      "changePct": 6.950211025329202,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1423.1,
-      "changePct": -1.7309497757245769,
+      "price": 1514.12,
+      "changePct": 5.290758530411523,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.51,
-      "changePct": -0.6180953023297459,
+      "price": 62.47,
+      "changePct": 3.0124058631218102,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 445.74,
-      "changePct": -1.1240652948666885,
+      "price": 460.24,
+      "changePct": 2.923634144456353,
       "source": "CoinGecko"
     }
   ],
@@ -34,9 +34,9 @@
       "description": "a coin specifically for retail, not for insiders and kols"
     },
     {
-      "url": "https://dexscreener.com/solana/h23jnbnuqta89icum8dbu7m6lywmj6xqoseqqywhjxqf",
-      "tokenAddress": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF",
-      "description": "One mission, enter Uranus."
+      "url": "https://dexscreener.com/solana/9fqpy62e1hqsqdvxxnx4dhtqers27ngrvxsjvzhtpump",
+      "tokenAddress": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump",
+      "description": "Platform Predition Market with AI"
     },
     {
       "url": "https://dexscreener.com/solana/meszkdpumf5mvnhnk66htz2j8a5dauxbubq31awpump",
@@ -44,36 +44,36 @@
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/bbrfbq5mpd2z6eurn9trssjwnemgmemdzybrjzrxqrur",
-      "tokenAddress": "BBrfbq5MpD2z6eurn9TrSsJWNEmgMEmdZYbRjZRXQRUr",
-      "description": "Quantum-secured L2 for Solana. Post-quantum signatures and onchain-verifiable randomness from quantum hardware."
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/9xswwrzxk6trqddjt7l6yddqvwnohnt7qtw3f7bmpump",
-      "tokenAddress": "9XsWwrZxk6TrQdDjt7L6YDdQVWNoHnT7qTW3f7bmpump",
+      "url": "https://dexscreener.com/solana/engayhhahjgpz4mqbndqtvrnhjjf1uoembpevbvfjdlm",
+      "tokenAddress": "EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM",
+      "description": "chomik here, chomik everywhere"
+    },
+    {
+      "url": "https://dexscreener.com/solana/5mzf4ohzyg6uzyldextonb8jotzlfvuvofpdypfvpump",
+      "tokenAddress": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
+      "description": "The Real Flywheel"
+    },
+    {
+      "url": "https://dexscreener.com/solana/h649hrtwulgwh68bzeq8ezqburvdloix8ckrcv3pump",
+      "tokenAddress": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/seih88pkjua1mi1kbqjpzkujmadpsmombdw5iqr4udn",
-      "tokenAddress": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
-      "description": "AI isn't coming to Charleston, it's already here."
-    },
-    {
-      "url": "https://dexscreener.com/solana/ammyox1olhutnhggv9a4mw8nyym9dkd3pbw5iefapump",
-      "tokenAddress": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
-      "description": "SHIPORDIE is the token for Mike\u2019s Ship or Die challenge: 30 days, one build video every day, and at least three products"
-    },
-    {
-      "url": "https://dexscreener.com/solana/e25hs13q4vnntgepp8wddzqblpu6hbueqmnstjbepump",
-      "tokenAddress": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
-      "description": "ascend or descend. You must decide."
+      "url": "https://dexscreener.com/solana/43yakhc3tcsutgsxnxfgw8ukl8vkulufa4m6bninpump",
+      "tokenAddress": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
+      "description": "$LC is the token at the centre of Degensafe.\n\nLaunch on Fairflow, where supply unlocks as people buy. Find trends with T"
     }
   ],
   "fearGreed": {
     "value": 5,
     "label": "Extreme Fear"
   },
-  "command": "Risk-off. Paper flat. Do not chase memes.",
+  "command": "Watch BTC ETH SOL. Paper only. You click live.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
