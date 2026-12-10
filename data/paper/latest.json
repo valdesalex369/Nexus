@@ -1,47 +1,37 @@
 {
-  "at": "2026-12-09T18:59:40.960889+00:00",
+  "at": "2026-12-10T08:18:39.180230+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 50886.0,
-      "changePct": 6.950211025329202,
+      "price": 48193.0,
+      "changePct": 0.24271058505390694,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1514.12,
-      "changePct": 5.290758530411523,
+      "price": 1473.2,
+      "changePct": 2.8307405538024075,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 62.47,
-      "changePct": 3.0124058631218102,
+      "price": 60.28,
+      "changePct": 0.32037741249261864,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 460.24,
-      "changePct": 2.923634144456353,
+      "price": 447.72,
+      "changePct": -0.175693008379386,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/28zaknxa9lsk5jxi4zrns4qdnofb5rvrnqeeb7ujpump",
-      "tokenAddress": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump",
-      "description": "a coin specifically for retail, not for insiders and kols"
-    },
-    {
-      "url": "https://dexscreener.com/solana/9fqpy62e1hqsqdvxxnx4dhtqers27ngrvxsjvzhtpump",
-      "tokenAddress": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump",
-      "description": "Platform Predition Market with AI"
-    },
-    {
-      "url": "https://dexscreener.com/solana/meszkdpumf5mvnhnk66htz2j8a5dauxbubq31awpump",
-      "tokenAddress": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump",
-      "description": ""
+      "url": "https://dexscreener.com/solana/qrzxt6cx2c9hnefcehjtotiha7fyefy5ji7dmkrpump",
+      "tokenAddress": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
+      "description": "HOLD it"
     },
     {
       "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
@@ -49,24 +39,34 @@
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/engayhhahjgpz4mqbndqtvrnhjjf1uoembpevbvfjdlm",
-      "tokenAddress": "EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM",
-      "description": "chomik here, chomik everywhere"
+      "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
+      "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
-      "url": "https://dexscreener.com/solana/5mzf4ohzyg6uzyldextonb8jotzlfvuvofpdypfvpump",
-      "tokenAddress": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
-      "description": "The Real Flywheel"
+      "url": "https://dexscreener.com/solana/a5uljxnrjejer7gugygjjepxkfc6wijq7nejnh3s5aal",
+      "tokenAddress": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "description": "First inscription on SHRINCS"
     },
     {
-      "url": "https://dexscreener.com/solana/h649hrtwulgwh68bzeq8ezqburvdloix8ckrcv3pump",
-      "tokenAddress": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+      "url": "https://dexscreener.com/solana/3imyw46ztyeczygppzfua3yerdtc49h3sgriwbhkpump",
+      "tokenAddress": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump",
+      "description": "Meet Artemis: your personal quant research team for Solana memecoins, minus the salaries. \ud83c\udff9\n\nEvery launch scanned. Every"
+    },
+    {
+      "url": "https://dexscreener.com/solana/8rjgc1gsbo4fwuxjq7hy12safxgfxbtsjjsfbykvpump",
+      "tokenAddress": "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump",
+      "description": "The Wizarding World of Harry Potter brought to life on-chain.\n\nEcosystem:\nHARRY: 73N1jGkNLzzEgKQNWBx7sDTQGna6V7cgGWCcsUm"
+    },
+    {
+      "url": "https://dexscreener.com/solana/7jhgjfwer6d7emjvpuhjdxprxsqk7tdz7bxvyhefpump",
+      "tokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/43yakhc3tcsutgsxnxfgw8ukl8vkulufa4m6bninpump",
-      "tokenAddress": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
-      "description": "$LC is the token at the centre of Degensafe.\n\nLaunch on Fairflow, where supply unlocks as people buy. Find trends with T"
+      "url": "https://dexscreener.com/solana/4nudep46jxo3zffx17dtvgdsrw2pgghuvioxxlbypump",
+      "tokenAddress": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+      "description": ""
     }
   ],
   "fearGreed": {
