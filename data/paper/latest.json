@@ -1,79 +1,79 @@
 {
-  "at": "2026-12-10T08:18:39.180230+00:00",
+  "at": "2026-12-11T02:01:36.780358+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 48193.0,
-      "changePct": 0.24271058505390694,
+      "price": 47229.0,
+      "changePct": -3.5169102186137744,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1473.2,
-      "changePct": 2.8307405538024075,
+      "price": 1456.94,
+      "changePct": -1.344979434876014,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 60.28,
-      "changePct": 0.32037741249261864,
+      "price": 58.38,
+      "changePct": -3.411522193873573,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 447.72,
-      "changePct": -0.175693008379386,
+      "price": 443.21,
+      "changePct": -1.0968167561636106,
       "source": "CoinGecko"
     }
   ],
   "memes": [
+    {
+      "url": "https://dexscreener.com/solana/28gvkhp5p3knttvzma4dle7iwpg7cotk6mcaihuxpump",
+      "tokenAddress": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump",
+      "description": "128 photonic qubits on a PCIe card. Boot it in your browser."
+    },
     {
       "url": "https://dexscreener.com/solana/qrzxt6cx2c9hnefcehjtotiha7fyefy5ji7dmkrpump",
       "tokenAddress": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
       "description": "HOLD it"
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+      "url": "https://dexscreener.com/solana/gulhptvevazzqamaggu8jpeeyknbfbngc1cd4ejaetch",
+      "tokenAddress": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH",
+      "description": "Quantum Bitcoin ($QBTC)\n\nQuantum is everywhere. The conversation is growing, the narrative is heating up, and $QBTC is r"
     },
     {
-      "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
-      "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
+      "url": "https://dexscreener.com/solana/3himg5m2bpb3cazd7u5qlndg4ndhwx46t7dawbxepump",
+      "tokenAddress": "3HiMg5m2bPB3Cazd7u5QLNDG4ndHwX46T7DaWbXEpump",
+      "description": "Somebody left a bag of those cheap gas-station salad kits in the Starship fridge. The fridge broke. The salad kits ferme"
     },
     {
-      "url": "https://dexscreener.com/solana/a5uljxnrjejer7gugygjjepxkfc6wijq7nejnh3s5aal",
-      "tokenAddress": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
-      "description": "First inscription on SHRINCS"
+      "url": "https://dexscreener.com/solana/5eveufqrxmhktjvvszeg1rjpq13ttjvrxvcqratgpump",
+      "tokenAddress": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump",
+      "description": "Claudia survived every cycle. Now she's quantum and still unbothered."
     },
     {
-      "url": "https://dexscreener.com/solana/3imyw46ztyeczygppzfua3yerdtc49h3sgriwbhkpump",
-      "tokenAddress": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump",
-      "description": "Meet Artemis: your personal quant research team for Solana memecoins, minus the salaries. \ud83c\udff9\n\nEvery launch scanned. Every"
+      "url": "https://dexscreener.com/solana/8wr9kszce7vs69gtfyaform9bewnw2gtdh3e17uppump",
+      "tokenAddress": "8Wr9kSZcE7Vs69gtfYaFoRM9BeWnW2GtDH3E17UPpump",
+      "description": "Deep in a mysterious forest, Felix the Kat stumbled upon a doorway to another world.\n\nCuriosity led him inside, where he"
     },
     {
-      "url": "https://dexscreener.com/solana/8rjgc1gsbo4fwuxjq7hy12safxgfxbtsjjsfbykvpump",
-      "tokenAddress": "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump",
-      "description": "The Wizarding World of Harry Potter brought to life on-chain.\n\nEcosystem:\nHARRY: 73N1jGkNLzzEgKQNWBx7sDTQGna6V7cgGWCcsUm"
+      "url": "https://dexscreener.com/solana/2ypwt4qk1why57mxbzgwbafckbc4nlweal2t6cccqtvw",
+      "tokenAddress": "2YPWT4QK1Why57mxBZGwBAFckBC4nLwEAL2t6CcCQtvw",
+      "description": "Mysterious. Monero."
     },
     {
-      "url": "https://dexscreener.com/solana/7jhgjfwer6d7emjvpuhjdxprxsqk7tdz7bxvyhefpump",
-      "tokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/4nudep46jxo3zffx17dtvgdsrw2pgghuvioxxlbypump",
-      "tokenAddress": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "description": ""
+      "url": "https://dexscreener.com/solana/gfjvya6jdqsy4kceysxrfme4fmzhjcm2rzxhkydjpump",
+      "tokenAddress": "GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump",
+      "description": "Gnome Floyd!"
     }
   ],
   "fearGreed": {
     "value": 5,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
