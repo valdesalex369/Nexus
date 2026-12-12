@@ -1,79 +1,64 @@
 {
-  "at": "2026-12-11T18:15:07.945177+00:00",
+  "at": "2026-12-12T09:46:14.511532+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 46870.0,
-      "changePct": -1.3141787736371586,
+      "price": 47619.0,
+      "changePct": 2.1589346976885317,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1443.37,
-      "changePct": -1.6321824084747953,
+      "price": 1462.5,
+      "changePct": 1.1547579789398217,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 56.84,
-      "changePct": -4.081310453928068,
+      "price": 57.72,
+      "changePct": 1.0819326571081427,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 444.24,
-      "changePct": 0.11538524164223614,
+      "price": 449.54,
+      "changePct": 2.035968373561001,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/4y9vksabgb4nznq8s2qxwm5bvn4hpexvhafk56uppump",
-      "tokenAddress": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
-      "description": "pepe stopped trading frog coins and bought the hoodie."
-    },
-    {
-      "url": "https://dexscreener.com/solana/9pjveywznmr8prdyzy29edxeqdecsp52dwxyki6lezmc",
-      "tokenAddress": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
-      "description": "Remembering Punch"
-    },
-    {
-      "url": "https://dexscreener.com/solana/28gvkhp5p3knttvzma4dle7iwpg7cotk6mcaihuxpump",
-      "tokenAddress": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump",
-      "description": "128 photonic qubits on a PCIe card. Boot it in your browser."
-    },
-    {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
-    },
-    {
-      "url": "https://dexscreener.com/solana/5glywgl8xcirq2bqj3d4x5ahj73sfjdb58aeduelpump",
-      "tokenAddress": "5GLYwGL8XCirQ2Bqj3D4X5ahj73sfjdb58AEDuELpump",
-      "description": "Baby Quantum Cat isn\u2019t just another meme\u2014it\u2019s built to be the next Doge, existing in a quantum state of infinite potenti"
-    },
-    {
-      "url": "https://dexscreener.com/solana/bbyjj2mdcwfs7iy5xyhvwhifyavkk5tg6rd8sptofwdh",
-      "tokenAddress": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH",
+      "url": "https://dexscreener.com/solana/fk7bc3fr8ul8uogn2u8j9yepebqjkr7yksp3g8rvpump",
+      "tokenAddress": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
       "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/6sjidj8z9brmduciyaybj4pqgm2ofpgwpkd8futg1qu8",
+      "tokenAddress": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+      "description": "Poppy was tormented with garden tools, violently shaken inside a cage, stabbed, struck with bricks, attacked by a frater"
+    },
+    {
+      "url": "https://dexscreener.com/solana/hswtmwr3pq9jvtgd7f4d3f9ikbwye91bopr9ynw4sphn",
+      "tokenAddress": "HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN",
+      "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/3umhfkimhyphcklxtbf8aabie8r5hxn86qebaovtpump",
+      "tokenAddress": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump",
+      "description": "HUSS is the official coin of the Larpniverse \u2014 born from the viral \u201cHUSS HUSS!\u201d chant. It\u2019s the sound of pure hustle: ru"
     },
     {
       "url": "https://dexscreener.com/solana/dukqid67jmbbwkciylyb3mcggsnxyyp5napwh5zb35ax",
       "tokenAddress": "DuKQid67JMBbwKciyLyb3mcGGsnXYYP5NaPWH5zb35ax",
       "description": "Quantum Clawde ($QLAWDE) \ud83d\udc31\u269b\ufe0f The AI lab cat that escaped Schr\u00f6dinger\u2019s box and landed on Solana. Planned $QTC (Quantus) "
-    },
-    {
-      "url": "https://dexscreener.com/solana/esszja8xsyehsvvsnuy6t1kxmxgzyyajkbaqyjxt3bid",
-      "tokenAddress": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
-      "description": "Three legends combined their powers to create a mythic beast that goes by the name DoShiPepe\n\nWhen three legendary force"
     }
   ],
   "fearGreed": {
-    "value": 5,
+    "value": 7,
     "label": "Extreme Fear"
   },
-  "command": "Risk-off. Paper flat. Do not chase memes.",
+  "command": "Watch BTC ETH SOL. Paper only. You click live.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
