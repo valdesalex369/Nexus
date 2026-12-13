@@ -1,57 +1,72 @@
 {
-  "at": "2026-12-12T09:46:14.511532+00:00",
+  "at": "2026-12-13T02:01:56.905431+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47619.0,
-      "changePct": 2.1589346976885317,
+      "price": 47864.0,
+      "changePct": 0.7396284939573868,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1462.5,
-      "changePct": 1.1547579789398217,
+      "price": 1466.47,
+      "changePct": 0.5897287088099408,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 57.72,
-      "changePct": 1.0819326571081427,
+      "price": 57.44,
+      "changePct": -0.41982268899729003,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 449.54,
-      "changePct": 2.035968373561001,
+      "price": 451.79,
+      "changePct": 0.8701645499527846,
       "source": "CoinGecko"
     }
   ],
   "memes": [
+    {
+      "url": "https://dexscreener.com/solana/98nfrkjzyblw6g6hjjekdloj7tzwscvdkcf6d74wpump",
+      "tokenAddress": "98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump",
+      "description": "Launched with Heartbeat"
+    },
     {
       "url": "https://dexscreener.com/solana/fk7bc3fr8ul8uogn2u8j9yepebqjkr7yksp3g8rvpump",
       "tokenAddress": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/6sjidj8z9brmduciyaybj4pqgm2ofpgwpkd8futg1qu8",
-      "tokenAddress": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
-      "description": "Poppy was tormented with garden tools, violently shaken inside a cage, stabbed, struck with bricks, attacked by a frater"
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/hswtmwr3pq9jvtgd7f4d3f9ikbwye91bopr9ynw4sphn",
-      "tokenAddress": "HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN",
+      "url": "https://dexscreener.com/solana/2w8mnmuwwdxgzrexkefxakroczqgt1jzf6hsibexpump",
+      "tokenAddress": "2w8mnmUwWDXgzrEXKeFxaKroCZQgT1JZF6hSibEXpump",
+      "description": "RaidBorn is a fantasy idle RPG on Solana where players summon heroes, build their squads, and battle through increasingl"
+    },
+    {
+      "url": "https://dexscreener.com/solana/2enans4thzh5n4r93gfqdhgjp2jkikte3jg9zj4nbeth",
+      "tokenAddress": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/3umhfkimhyphcklxtbf8aabie8r5hxn86qebaovtpump",
-      "tokenAddress": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump",
-      "description": "HUSS is the official coin of the Larpniverse \u2014 born from the viral \u201cHUSS HUSS!\u201d chant. It\u2019s the sound of pure hustle: ru"
+      "url": "https://dexscreener.com/solana/797qscyl7hcuknkheaqqllhzzp9bsy6kp438ykegewwe",
+      "tokenAddress": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe",
+      "description": "The coin with liquidity that evolves. Built on Meteora, it follows the chart instead of sitting still."
     },
     {
-      "url": "https://dexscreener.com/solana/dukqid67jmbbwkciylyb3mcggsnxyyp5napwh5zb35ax",
-      "tokenAddress": "DuKQid67JMBbwKciyLyb3mcGGsnXYYP5NaPWH5zb35ax",
-      "description": "Quantum Clawde ($QLAWDE) \ud83d\udc31\u269b\ufe0f The AI lab cat that escaped Schr\u00f6dinger\u2019s box and landed on Solana. Planned $QTC (Quantus) "
+      "url": "https://dexscreener.com/solana/24dabyi94fafhlhk4jqpd6ogptrh1gs6x3wburwqpump",
+      "tokenAddress": "24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump",
+      "description": "Koji is a baby male Japanese macaque born on June 3, 2026, at NEW Zoo & Adventure Park in Wisconsin, who has drawn compa"
+    },
+    {
+      "url": "https://dexscreener.com/solana/cyqq3npx1n2yxcxx1qy8mv8vgr9e3phhzp7rsv8apump",
+      "tokenAddress": "CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump",
+      "description": "Fomo posted this cat not long ago. Plenty of Fomo wallets can get behind FomoCat."
     }
   ],
   "fearGreed": {
