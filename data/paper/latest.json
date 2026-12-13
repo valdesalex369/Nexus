@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-13T02:01:56.905431+00:00",
+  "at": "2026-12-13T16:02:53.103481+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47864.0,
-      "changePct": 0.7396284939573868,
+      "price": 47818.0,
+      "changePct": -0.6138075596470348,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1466.47,
-      "changePct": 0.5897287088099408,
+      "price": 1479.65,
+      "changePct": 0.5310246967270456,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 57.44,
-      "changePct": -0.41982268899729003,
+      "price": 57.66,
+      "changePct": -0.5172819928113169,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 451.79,
-      "changePct": 0.8701645499527846,
+      "price": 450.98,
+      "changePct": -0.2767492920315045,
       "source": "CoinGecko"
     }
   ],
@@ -39,41 +39,41 @@
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
-    },
-    {
-      "url": "https://dexscreener.com/solana/2w8mnmuwwdxgzrexkefxakroczqgt1jzf6hsibexpump",
-      "tokenAddress": "2w8mnmUwWDXgzrEXKeFxaKroCZQgT1JZF6hSibEXpump",
-      "description": "RaidBorn is a fantasy idle RPG on Solana where players summon heroes, build their squads, and battle through increasingl"
-    },
-    {
-      "url": "https://dexscreener.com/solana/2enans4thzh5n4r93gfqdhgjp2jkikte3jg9zj4nbeth",
-      "tokenAddress": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
-      "description": ""
-    },
-    {
       "url": "https://dexscreener.com/solana/797qscyl7hcuknkheaqqllhzzp9bsy6kp438ykegewwe",
       "tokenAddress": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe",
       "description": "The coin with liquidity that evolves. Built on Meteora, it follows the chart instead of sitting still."
     },
     {
-      "url": "https://dexscreener.com/solana/24dabyi94fafhlhk4jqpd6ogptrh1gs6x3wburwqpump",
-      "tokenAddress": "24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump",
-      "description": "Koji is a baby male Japanese macaque born on June 3, 2026, at NEW Zoo & Adventure Park in Wisconsin, who has drawn compa"
+      "url": "https://dexscreener.com/solana/6as3fdxyuk5rh2durfzcqdbq2hrerehairiyl5uspump",
+      "tokenAddress": "6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump",
+      "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/cyqq3npx1n2yxcxx1qy8mv8vgr9e3phhzp7rsv8apump",
-      "tokenAddress": "CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump",
-      "description": "Fomo posted this cat not long ago. Plenty of Fomo wallets can get behind FomoCat."
+      "url": "https://dexscreener.com/solana/6axqz4rw23hr3qwqis4a9a5vv4zrxyfj7aw6ae2n1tuo",
+      "tokenAddress": "6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo",
+      "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/bcsmnkszvlhd7qc8hiubjh42b66numrx3jomfslwpump",
+      "tokenAddress": "BCsMnkszvLhD7qC8HiUbjH42B66NUmrX3jomfSLWpump",
+      "description": "its finally been tokenised -\u203f-"
+    },
+    {
+      "url": "https://dexscreener.com/solana/7vrq65pjmxwv7avhyjkhsxqkhzm12untbxau3nyaetch",
+      "tokenAddress": "7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH",
+      "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/ekwhgxo3xrzkrpxh7xjunynokcrecwhrkwrdzlwxg7up",
+      "tokenAddress": "EkWHGxo3xrZKrpxH7xjUnYnoKCrecwHrkWrdzLwXG7UP",
+      "description": "The meme launchpad on Solana \u2197 Built on Meteora DBC. Fixed supply, fair bonding curve, creators earn up to 5% in fees. L"
     }
   ],
   "fearGreed": {
     "value": 7,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
