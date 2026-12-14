@@ -1,76 +1,76 @@
 {
-  "at": "2026-12-13T16:02:53.103481+00:00",
+  "at": "2026-12-14T06:28:18.481867+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47818.0,
-      "changePct": -0.6138075596470348,
+      "price": 47479.0,
+      "changePct": -2.2829860292855124,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1479.65,
-      "changePct": 0.5310246967270456,
+      "price": 1484.02,
+      "changePct": -0.5698059638639561,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 57.66,
-      "changePct": -0.5172819928113169,
+      "price": 58.13,
+      "changePct": -0.055370966351219755,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 450.98,
-      "changePct": -0.2767492920315045,
+      "price": 447.12,
+      "changePct": -2.241300972968026,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/98nfrkjzyblw6g6hjjekdloj7tzwscvdkcf6d74wpump",
-      "tokenAddress": "98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump",
-      "description": "Launched with Heartbeat"
+      "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
+      "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
-      "url": "https://dexscreener.com/solana/fk7bc3fr8ul8uogn2u8j9yepebqjkr7yksp3g8rvpump",
-      "tokenAddress": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+      "url": "https://dexscreener.com/solana/3mak8amccxacg21bbdmyjebjcucwcldzmnmag8nupump",
+      "tokenAddress": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
+      "description": "NeoBank on Solana. No-Kyc cards issued within a minute. Google and Apple pay compatible. Trading terminal and launchpad."
+    },
+    {
+      "url": "https://dexscreener.com/solana/gbu7jakhtvtgyrryg8cypiknhonxpuqbrzucdjfupump",
+      "tokenAddress": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
+      "description": "$Snowball is now run by its holders. The community takeover is led by Brian J. Esposito (brianjesposito), who holds abou"
+    },
+    {
+      "url": "https://dexscreener.com/solana/gawkvkyeypuzfglxa5p2kk3chyzsvhbzzgfspckcpump",
+      "tokenAddress": "GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump",
+      "description": "Meet POPEN \u2014 the mischievous raccoon bringing a different kind of energy to Solana meme culture.\n\nNo rules. No limits. J"
+    },
+    {
+      "url": "https://dexscreener.com/solana/7tytaeypvt81ejy39okuzccfzxut9ts5tyewc4shdwxu",
+      "tokenAddress": "7TYtaeYpvT81EjY39oKUZCcfZXUt9Ts5TYEWC4ShdWXU",
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/797qscyl7hcuknkheaqqllhzzp9bsy6kp438ykegewwe",
-      "tokenAddress": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe",
-      "description": "The coin with liquidity that evolves. Built on Meteora, it follows the chart instead of sitting still."
+      "url": "https://dexscreener.com/solana/eeq4wjexooxp9tju9vifmeqkmnkjteumsn321m7cpump",
+      "tokenAddress": "EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump",
+      "description": "The most expensive Pok\u00e9mon incident in history just occurred. Internet superstar Frankie LaPenna accidentally destroyed "
     },
     {
-      "url": "https://dexscreener.com/solana/6as3fdxyuk5rh2durfzcqdbq2hrerehairiyl5uspump",
-      "tokenAddress": "6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump",
+      "url": "https://dexscreener.com/solana/8ofqail2zc987xshjsatp6h1ptozdz4utlnfjakwmoth",
+      "tokenAddress": "8oFqaiL2zC987XsHjsAtP6h1pToZDz4utLNfJAKWmoth",
+      "description": "the moth gpt-6.2 astra always becomes."
+    },
+    {
+      "url": "https://dexscreener.com/solana/argk5mstbzndjvemeuw6ic428uu7plmiry7ep6trpump",
+      "tokenAddress": "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump",
       "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/6axqz4rw23hr3qwqis4a9a5vv4zrxyfj7aw6ae2n1tuo",
-      "tokenAddress": "6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo",
-      "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/bcsmnkszvlhd7qc8hiubjh42b66numrx3jomfslwpump",
-      "tokenAddress": "BCsMnkszvLhD7qC8HiUbjH42B66NUmrX3jomfSLWpump",
-      "description": "its finally been tokenised -\u203f-"
-    },
-    {
-      "url": "https://dexscreener.com/solana/7vrq65pjmxwv7avhyjkhsxqkhzm12untbxau3nyaetch",
-      "tokenAddress": "7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH",
-      "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/ekwhgxo3xrzkrpxh7xjunynokcrecwhrkwrdzlwxg7up",
-      "tokenAddress": "EkWHGxo3xrZKrpxH7xjUnYnoKCrecwHrkWrdzLwXG7UP",
-      "description": "The meme launchpad on Solana \u2197 Built on Meteora DBC. Fixed supply, fair bonding curve, creators earn up to 5% in fees. L"
     }
   ],
   "fearGreed": {
-    "value": 7,
+    "value": 6,
     "label": "Extreme Fear"
   },
   "command": "Risk-off. Paper flat. Do not chase memes.",
