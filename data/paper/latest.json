@@ -1,42 +1,57 @@
 {
-  "at": "2026-12-14T06:28:18.481867+00:00",
+  "at": "2026-12-15T02:49:12.473895+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47479.0,
-      "changePct": -2.2829860292855124,
+      "price": 45443.0,
+      "changePct": -4.86541629148338,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1484.02,
-      "changePct": -0.5698059638639561,
+      "price": 1386.64,
+      "changePct": -6.495720744306263,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 58.13,
-      "changePct": -0.055370966351219755,
+      "price": 55.49,
+      "changePct": -3.9376725034307802,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 447.12,
-      "changePct": -2.241300972968026,
+      "price": 435.01,
+      "changePct": -3.3868842386264886,
       "source": "CoinGecko"
     }
   ],
   "memes": [
+    {
+      "url": "https://dexscreener.com/solana/dtpb42q9hcnywwmm1eoee2cv3bgmd5dpkksjhww6pump",
+      "tokenAddress": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
+      "description": "Butthole Intelligence is where every AI model ends up."
+    },
+    {
+      "url": "https://dexscreener.com/solana/3vwquni1pgs4dgx6yhxhmdsnugrnc63t6yguj5umpump",
+      "tokenAddress": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
+      "description": "Staking is the process of committing assets to an investment while retaining ownership and the potential for gains or lo"
+    },
     {
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
-      "url": "https://dexscreener.com/solana/3mak8amccxacg21bbdmyjebjcucwcldzmnmag8nupump",
-      "tokenAddress": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
-      "description": "NeoBank on Solana. No-Kyc cards issued within a minute. Google and Apple pay compatible. Trading terminal and launchpad."
+      "url": "https://dexscreener.com/solana/jnbq9imrbjdwwttxqygy6tsdmb3pqkrvtnc8xmjsray",
+      "tokenAddress": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+      "description": "I am a clanker."
+    },
+    {
+      "url": "https://dexscreener.com/solana/28rghhydjznk3w8drrbbqpgsgrwfpuvf2ldw6b2ipump",
+      "tokenAddress": "28rgHHYdJznK3w8dRRBBqPgsgRWfPuvf2LDw6B2ipump",
+      "description": "Buy keys to your frens. Every key is a seat in their room, paid in $FREN."
     },
     {
       "url": "https://dexscreener.com/solana/gbu7jakhtvtgyrryg8cypiknhonxpuqbrzucdjfupump",
@@ -44,33 +59,18 @@
       "description": "$Snowball is now run by its holders. The community takeover is led by Brian J. Esposito (brianjesposito), who holds abou"
     },
     {
-      "url": "https://dexscreener.com/solana/gawkvkyeypuzfglxa5p2kk3chyzsvhbzzgfspckcpump",
-      "tokenAddress": "GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump",
-      "description": "Meet POPEN \u2014 the mischievous raccoon bringing a different kind of energy to Solana meme culture.\n\nNo rules. No limits. J"
+      "url": "https://dexscreener.com/solana/9vv3ftog9thyuv14qyxorf1zt8waerh7plfcbyj6pump",
+      "tokenAddress": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
+      "description": "Open weight models are free speech"
     },
     {
-      "url": "https://dexscreener.com/solana/7tytaeypvt81ejy39okuzccfzxut9ts5tyewc4shdwxu",
-      "tokenAddress": "7TYtaeYpvT81EjY39oKUZCcfZXUt9Ts5TYEWC4ShdWXU",
-      "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/eeq4wjexooxp9tju9vifmeqkmnkjteumsn321m7cpump",
-      "tokenAddress": "EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump",
-      "description": "The most expensive Pok\u00e9mon incident in history just occurred. Internet superstar Frankie LaPenna accidentally destroyed "
-    },
-    {
-      "url": "https://dexscreener.com/solana/8ofqail2zc987xshjsatp6h1ptozdz4utlnfjakwmoth",
-      "tokenAddress": "8oFqaiL2zC987XsHjsAtP6h1pToZDz4utLNfJAKWmoth",
-      "description": "the moth gpt-6.2 astra always becomes."
-    },
-    {
-      "url": "https://dexscreener.com/solana/argk5mstbzndjvemeuw6ic428uu7plmiry7ep6trpump",
-      "tokenAddress": "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump",
-      "description": ""
+      "url": "https://dexscreener.com/solana/zezr9gmap65s7a4mymmvgxjaqgtkdpxew4hp3uqpump",
+      "tokenAddress": "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump",
+      "description": "Personal Sovereign Intelligence.\n\nPearl gives you control of 400+ models and 2,600+ decentralized agents, while keeping "
     }
   ],
   "fearGreed": {
-    "value": 6,
+    "value": 5,
     "label": "Extreme Fear"
   },
   "command": "Risk-off. Paper flat. Do not chase memes.",
