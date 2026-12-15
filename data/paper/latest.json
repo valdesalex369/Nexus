@@ -1,42 +1,37 @@
 {
-  "at": "2026-12-15T02:49:12.473895+00:00",
+  "at": "2026-12-15T23:13:58.391925+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 45443.0,
-      "changePct": -4.86541629148338,
+      "price": 44872.0,
+      "changePct": -1.0568252576323676,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1386.64,
-      "changePct": -6.495720744306263,
+      "price": 1397.75,
+      "changePct": 1.5082280255850995,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 55.49,
-      "changePct": -3.9376725034307802,
+      "price": 55.58,
+      "changePct": 0.5660825259742619,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
       "price": 435.01,
-      "changePct": -3.3868842386264886,
+      "changePct": 0.4094040099137403,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/dtpb42q9hcnywwmm1eoee2cv3bgmd5dpkksjhww6pump",
-      "tokenAddress": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
-      "description": "Butthole Intelligence is where every AI model ends up."
-    },
-    {
-      "url": "https://dexscreener.com/solana/3vwquni1pgs4dgx6yhxhmdsnugrnc63t6yguj5umpump",
-      "tokenAddress": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
-      "description": "Staking is the process of committing assets to an investment while retaining ownership and the potential for gains or lo"
+      "url": "https://dexscreener.com/solana/7xh2su9vc4znwnlsk6kzaocus9uedvzru8gjwusjpump",
+      "tokenAddress": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
+      "description": "Files and AI models, written into Solana."
     },
     {
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
@@ -44,36 +39,41 @@
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
-      "url": "https://dexscreener.com/solana/jnbq9imrbjdwwttxqygy6tsdmb3pqkrvtnc8xmjsray",
-      "tokenAddress": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
-      "description": "I am a clanker."
+      "url": "https://dexscreener.com/solana/dtpb42q9hcnywwmm1eoee2cv3bgmd5dpkksjhww6pump",
+      "tokenAddress": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
+      "description": "Butthole Intelligence is where every AI model ends up."
     },
     {
-      "url": "https://dexscreener.com/solana/28rghhydjznk3w8drrbbqpgsgrwfpuvf2ldw6b2ipump",
-      "tokenAddress": "28rgHHYdJznK3w8dRRBBqPgsgRWfPuvf2LDw6B2ipump",
-      "description": "Buy keys to your frens. Every key is a seat in their room, paid in $FREN."
+      "url": "https://dexscreener.com/solana/8fl7ymzajy25absf4nw9s3dqpbf8f8hvmvc5h15cpump",
+      "tokenAddress": "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump",
+      "description": "2 years ago, $5M MC. Last year, $1.1M MC.\n\n40 days of streaming LIVE 24/7 last Christmas\n\nThe trenches are dry. Perfect "
     },
     {
-      "url": "https://dexscreener.com/solana/gbu7jakhtvtgyrryg8cypiknhonxpuqbrzucdjfupump",
-      "tokenAddress": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
-      "description": "$Snowball is now run by its holders. The community takeover is led by Brian J. Esposito (brianjesposito), who holds abou"
+      "url": "https://dexscreener.com/solana/43yakhc3tcsutgsxnxfgw8ukl8vkulufa4m6bninpump",
+      "tokenAddress": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
+      "description": "$LC is the token at the centre of Degensafe.\n\nLaunch on Fairflow, where supply unlocks as people buy. Find trends with T"
     },
     {
-      "url": "https://dexscreener.com/solana/9vv3ftog9thyuv14qyxorf1zt8waerh7plfcbyj6pump",
-      "tokenAddress": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
-      "description": "Open weight models are free speech"
+      "url": "https://dexscreener.com/solana/gawkvkyeypuzfglxa5p2kk3chyzsvhbzzgfspckcpump",
+      "tokenAddress": "GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump",
+      "description": "Meet POPEN \u2014 the mischievous raccoon bringing a different kind of energy to Solana meme culture.\n\nNo rules. No limits. J"
     },
     {
-      "url": "https://dexscreener.com/solana/zezr9gmap65s7a4mymmvgxjaqgtkdpxew4hp3uqpump",
-      "tokenAddress": "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump",
-      "description": "Personal Sovereign Intelligence.\n\nPearl gives you control of 400+ models and 2,600+ decentralized agents, while keeping "
+      "url": "https://dexscreener.com/solana/byaa1s6qqd4x1bw9arnzs7l6pxe5gwp7mywxkpgurips",
+      "tokenAddress": "Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips",
+      "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/8jlr5rurhxr9ocjm5qib5npbnydbyozjchpt8u68pump",
+      "tokenAddress": "8jLR5ruRhxR9oCJM5qib5nPBNyDBYoZJchpT8u68pump",
+      "description": ""
     }
   ],
   "fearGreed": {
     "value": 5,
     "label": "Extreme Fear"
   },
-  "command": "Risk-off. Paper flat. Do not chase memes.",
+  "command": "Watch BTC ETH SOL. Paper only. You click live.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
