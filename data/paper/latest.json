@@ -1,38 +1,33 @@
 {
-  "at": "2026-12-16T10:13:24.905737+00:00",
+  "at": "2026-12-16T19:57:21.559783+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 43966.0,
-      "changePct": -2.3460720832706072,
+      "price": 43737.0,
+      "changePct": -3.6786340608582906,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1370.33,
-      "changePct": -0.5457818580112118,
+      "price": 1348.85,
+      "changePct": -4.097319635713978,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 55.38,
-      "changePct": -0.07714279381349519,
+      "price": 53.71,
+      "changePct": -4.247811447384827,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 427.67,
-      "changePct": 0.19892108630746763,
+      "price": 425.82,
+      "changePct": -2.668655319923286,
       "source": "CoinGecko"
     }
   ],
   "memes": [
-    {
-      "url": "https://dexscreener.com/solana/7xh2su9vc4znwnlsk6kzaocus9uedvzru8gjwusjpump",
-      "tokenAddress": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
-      "description": "Files and AI models, written into Solana."
-    },
     {
       "url": "https://dexscreener.com/solana/8fl7ymzajy25absf4nw9s3dqpbf8f8hvmvc5h15cpump",
       "tokenAddress": "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump",
@@ -49,24 +44,29 @@
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+    },
+    {
       "url": "https://dexscreener.com/solana/7ha2np5j82ty5foj4dkmoapceqdd1qutyu1iwqkememe",
       "tokenAddress": "7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe",
       "description": "MemeTrader's platform token."
     },
     {
-      "url": "https://dexscreener.com/solana/4qh2cjyqv8tk5dvpccdhxmvgy6haernsdpsafrgbpump",
-      "tokenAddress": "4QH2CJyqv8Tk5DvPcCDhXmvgy6haerNSDpsafRGBpump",
-      "description": "Santa season is coming!\n\nElon Musk already posted about it, and now $FLOKIMAS is ready to bring Christmas magic to the m"
+      "url": "https://dexscreener.com/solana/dgnquqwshgkqxxaq6cxs7gvddstuwpeska1dbacwzkht",
+      "tokenAddress": "DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht",
+      "description": "Spelled it backwards so nobody would notice. Nobody noticed. Not bad. $MUSK on Solana."
     },
     {
-      "url": "https://dexscreener.com/solana/sfvguqbhp3bmynlohqwz96y976st9et4k6pbav8pump",
-      "tokenAddress": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump",
-      "description": "Settle is private payments on Solana. Hold SOL, USDC and USDT in a private balance and pay anyone without revealing who "
+      "url": "https://dexscreener.com/solana/anx6hy9pjmmpbvdvczsaqerlkf1mpsn66delevyipump",
+      "tokenAddress": "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump",
+      "description": "\ud83c\udf85 THE CHRISTMAS DOG HAS ARRIVED!\n\nSANTA INU ($SANTA) is bringing Christmas magic, legendary memes, and festive energy to"
     },
     {
-      "url": "https://dexscreener.com/solana/9acjiverckxqslkdnthpt5wlybuwgskqxenpcj9gpump",
-      "tokenAddress": "9ACJivErcKxqSLkdntHpT5WLYbuWGsKqXenpCJ9Gpump",
-      "description": "Chudstool is the live sports tool for people who want the games, the numbers, and the odds without the noise. Track scor"
+      "url": "https://dexscreener.com/solana/dgnhqqs2buspcnzzdhdkzufpme6sywzb8hrjv9yjquqc",
+      "tokenAddress": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc",
+      "description": "Staying alive is winning. Together, lets become the next DOGE"
     }
   ],
   "fearGreed": {
