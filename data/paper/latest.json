@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-15T23:13:58.391925+00:00",
+  "at": "2026-12-16T10:13:24.905737+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 44872.0,
-      "changePct": -1.0568252576323676,
+      "price": 43966.0,
+      "changePct": -2.3460720832706072,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1397.75,
-      "changePct": 1.5082280255850995,
+      "price": 1370.33,
+      "changePct": -0.5457818580112118,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 55.58,
-      "changePct": 0.5660825259742619,
+      "price": 55.38,
+      "changePct": -0.07714279381349519,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 435.01,
-      "changePct": 0.4094040099137403,
+      "price": 427.67,
+      "changePct": 0.19892108630746763,
       "source": "CoinGecko"
     }
   ],
@@ -34,46 +34,46 @@
       "description": "Files and AI models, written into Solana."
     },
     {
-      "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
-      "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
-    },
-    {
-      "url": "https://dexscreener.com/solana/dtpb42q9hcnywwmm1eoee2cv3bgmd5dpkksjhww6pump",
-      "tokenAddress": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
-      "description": "Butthole Intelligence is where every AI model ends up."
-    },
-    {
       "url": "https://dexscreener.com/solana/8fl7ymzajy25absf4nw9s3dqpbf8f8hvmvc5h15cpump",
       "tokenAddress": "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump",
       "description": "2 years ago, $5M MC. Last year, $1.1M MC.\n\n40 days of streaming LIVE 24/7 last Christmas\n\nThe trenches are dry. Perfect "
     },
     {
-      "url": "https://dexscreener.com/solana/43yakhc3tcsutgsxnxfgw8ukl8vkulufa4m6bninpump",
-      "tokenAddress": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
-      "description": "$LC is the token at the centre of Degensafe.\n\nLaunch on Fairflow, where supply unlocks as people buy. Find trends with T"
+      "url": "https://dexscreener.com/solana/9yabyqpocmmrjq3hnvluken3mdhsxeaj1xuy5x6ppump",
+      "tokenAddress": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
+      "description": "i only roll one way. the more i roll, the bigger i get."
     },
     {
-      "url": "https://dexscreener.com/solana/gawkvkyeypuzfglxa5p2kk3chyzsvhbzzgfspckcpump",
-      "tokenAddress": "GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump",
-      "description": "Meet POPEN \u2014 the mischievous raccoon bringing a different kind of energy to Solana meme culture.\n\nNo rules. No limits. J"
+      "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
+      "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
-      "url": "https://dexscreener.com/solana/byaa1s6qqd4x1bw9arnzs7l6pxe5gwp7mywxkpgurips",
-      "tokenAddress": "Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips",
-      "description": ""
+      "url": "https://dexscreener.com/solana/7ha2np5j82ty5foj4dkmoapceqdd1qutyu1iwqkememe",
+      "tokenAddress": "7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe",
+      "description": "MemeTrader's platform token."
     },
     {
-      "url": "https://dexscreener.com/solana/8jlr5rurhxr9ocjm5qib5npbnydbyozjchpt8u68pump",
-      "tokenAddress": "8jLR5ruRhxR9oCJM5qib5nPBNyDBYoZJchpT8u68pump",
-      "description": ""
+      "url": "https://dexscreener.com/solana/4qh2cjyqv8tk5dvpccdhxmvgy6haernsdpsafrgbpump",
+      "tokenAddress": "4QH2CJyqv8Tk5DvPcCDhXmvgy6haerNSDpsafRGBpump",
+      "description": "Santa season is coming!\n\nElon Musk already posted about it, and now $FLOKIMAS is ready to bring Christmas magic to the m"
+    },
+    {
+      "url": "https://dexscreener.com/solana/sfvguqbhp3bmynlohqwz96y976st9et4k6pbav8pump",
+      "tokenAddress": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump",
+      "description": "Settle is private payments on Solana. Hold SOL, USDC and USDT in a private balance and pay anyone without revealing who "
+    },
+    {
+      "url": "https://dexscreener.com/solana/9acjiverckxqslkdnthpt5wlybuwgskqxenpcj9gpump",
+      "tokenAddress": "9ACJivErcKxqSLkdntHpT5WLYbuWGsKqXenpCJ9Gpump",
+      "description": "Chudstool is the live sports tool for people who want the games, the numbers, and the odds without the noise. Track scor"
     }
   ],
   "fearGreed": {
-    "value": 5,
+    "value": 6,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
