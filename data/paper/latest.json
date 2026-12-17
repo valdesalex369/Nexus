@@ -1,37 +1,37 @@
 {
-  "at": "2026-12-16T19:57:21.559783+00:00",
+  "at": "2026-12-17T01:25:27.865190+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 43737.0,
-      "changePct": -3.6786340608582906,
+      "price": 44589.0,
+      "changePct": 0.11110423751102864,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1348.85,
-      "changePct": -4.097319635713978,
+      "price": 1377.98,
+      "changePct": -0.774321212135372,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 53.71,
-      "changePct": -4.247811447384827,
+      "price": 54.5,
+      "changePct": -1.0142119564387497,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 425.82,
-      "changePct": -2.668655319923286,
+      "price": 432.15,
+      "changePct": 0.40383127406807384,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/8fl7ymzajy25absf4nw9s3dqpbf8f8hvmvc5h15cpump",
-      "tokenAddress": "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump",
-      "description": "2 years ago, $5M MC. Last year, $1.1M MC.\n\n40 days of streaming LIVE 24/7 last Christmas\n\nThe trenches are dry. Perfect "
+      "url": "https://dexscreener.com/solana/9qvrgju4orfqacn2jwq9jzu4nlhwuvqi8rt1udnepump",
+      "tokenAddress": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump",
+      "description": "Born To Win"
     },
     {
       "url": "https://dexscreener.com/solana/9yabyqpocmmrjq3hnvluken3mdhsxeaj1xuy5x6ppump",
@@ -39,19 +39,24 @@
       "description": "i only roll one way. the more i roll, the bigger i get."
     },
     {
+      "url": "https://dexscreener.com/solana/fipaxjcrhw4jaxmvua6con8f9qfnstcbdognrtcepump",
+      "tokenAddress": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+      "description": "A small orange signal named Brok, glowing on Bitcoin time and trading on Solana. $BROKBTC"
+    },
+    {
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
-    },
-    {
       "url": "https://dexscreener.com/solana/7ha2np5j82ty5foj4dkmoapceqdd1qutyu1iwqkememe",
       "tokenAddress": "7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe",
       "description": "MemeTrader's platform token."
+    },
+    {
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
       "url": "https://dexscreener.com/solana/dgnquqwshgkqxxaq6cxs7gvddstuwpeska1dbacwzkht",
@@ -62,18 +67,13 @@
       "url": "https://dexscreener.com/solana/anx6hy9pjmmpbvdvczsaqerlkf1mpsn66delevyipump",
       "tokenAddress": "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump",
       "description": "\ud83c\udf85 THE CHRISTMAS DOG HAS ARRIVED!\n\nSANTA INU ($SANTA) is bringing Christmas magic, legendary memes, and festive energy to"
-    },
-    {
-      "url": "https://dexscreener.com/solana/dgnhqqs2buspcnzzdhdkzufpme6sywzb8hrjv9yjquqc",
-      "tokenAddress": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc",
-      "description": "Staying alive is winning. Together, lets become the next DOGE"
     }
   ],
   "fearGreed": {
-    "value": 6,
+    "value": 8,
     "label": "Extreme Fear"
   },
-  "command": "Risk-off. Paper flat. Do not chase memes.",
+  "command": "Watch BTC ETH SOL. Paper only. You click live.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
