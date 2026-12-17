@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-17T19:45:27.033068+00:00",
+  "at": "2026-12-17T23:39:08.537276+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 45946.0,
-      "changePct": 5.403622250838456,
+      "price": 44836.0,
+      "changePct": 2.136005476170114,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1488.14,
-      "changePct": 10.612715047642943,
+      "price": 1440.01,
+      "changePct": 6.48041361480857,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 57.69,
-      "changePct": 7.590194841920771,
+      "price": 56.13,
+      "changePct": 3.911523958721197,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 444.01,
-      "changePct": 4.640577000609569,
+      "price": 435.45,
+      "changePct": 1.7310706812446015,
       "source": "CoinGecko"
     }
   ],
@@ -39,11 +39,6 @@
       "description": "Born To Win"
     },
     {
-      "url": "https://dexscreener.com/solana/fipaxjcrhw4jaxmvua6con8f9qfnstcbdognrtcepump",
-      "tokenAddress": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
-      "description": "A small orange signal named Brok, glowing on Bitcoin time and trading on Solana. $BROKBTC"
-    },
-    {
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
@@ -54,14 +49,19 @@
       "description": "The One TRUE Hitler Coin! With HITLER in the Address.\nNo copy cats, no KOLS, no 'non'sense, just one White Navy Vet.\n\n$H"
     },
     {
+      "url": "https://dexscreener.com/solana/44or3fn9ikuuyvodotsspm9wwdfgz1bfmsnt7bahpump",
+      "tokenAddress": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
+      "description": "Bitcoin has a new mascot. \ud83d\udc31\u20bf\n\nBorn from Bitcoin culture, powered by meme energy, and unleashed on Solana.\n\n$BITCAT bring"
+    },
+    {
       "url": "https://dexscreener.com/solana/5o84yaplyeifujurze6acbhp4kticsnupndk1snkpump",
       "tokenAddress": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
       "description": "i made a website where the whole world votes one country out of the map every day."
     },
     {
-      "url": "https://dexscreener.com/solana/44or3fn9ikuuyvodotsspm9wwdfgz1bfmsnt7bahpump",
-      "tokenAddress": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
-      "description": "Bitcoin has a new mascot. \ud83d\udc31\u20bf\n\nBorn from Bitcoin culture, powered by meme energy, and unleashed on Solana.\n\n$BITCAT bring"
+      "url": "https://dexscreener.com/solana/zcvmnmvnqwgp4w7x9sk3mzaqx2qxxvi87tdoqugpump",
+      "tokenAddress": "zCVMnMVnqWgP4W7X9sK3mZaqX2QxXvi87tdoqugpump",
+      "description": "Red Hulk on Devil Dinosaur. An army of Red Hulks riding Devil Dinosaurs after the Avengers: Doomsday credits, hidden onl"
     },
     {
       "url": "https://dexscreener.com/solana/28xbvb2b9j3khf8zcoownpu6k61iadgb4pfet4okpump",
