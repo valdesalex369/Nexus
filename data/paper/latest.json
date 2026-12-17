@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-17T15:07:14.303476+00:00",
+  "at": "2026-12-17T19:45:27.033068+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 45928.0,
-      "changePct": 6.09530630390292,
+      "price": 45946.0,
+      "changePct": 5.403622250838456,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1481.72,
-      "changePct": 11.102534709603868,
+      "price": 1488.14,
+      "changePct": 10.612715047642943,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 57.59,
-      "changePct": 5.9416023556432,
+      "price": 57.69,
+      "changePct": 7.590194841920771,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 441.54,
-      "changePct": 4.66766880299645,
+      "price": 444.01,
+      "changePct": 4.640577000609569,
       "source": "CoinGecko"
     }
   ],
@@ -54,14 +54,14 @@
       "description": "The One TRUE Hitler Coin! With HITLER in the Address.\nNo copy cats, no KOLS, no 'non'sense, just one White Navy Vet.\n\n$H"
     },
     {
-      "url": "https://dexscreener.com/solana/9wr9lb6xhd8m7wlcq1j8rnxxau9kmmspbayrfjghpump",
-      "tokenAddress": "9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump",
-      "description": "The trenches needed a Christmas runner."
+      "url": "https://dexscreener.com/solana/5o84yaplyeifujurze6acbhp4kticsnupndk1snkpump",
+      "tokenAddress": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
+      "description": "i made a website where the whole world votes one country out of the map every day."
     },
     {
-      "url": "https://dexscreener.com/solana/fbwrg2wkqzxvulrjsxyanve1aaxrowvjmanrgmrea1fa",
-      "tokenAddress": "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa",
-      "description": "$ALPHA powers ALPHA, the multi-chain, multi-asset launchpad.\n\nLaunch a token on any of 12 chains and pair it with crypto"
+      "url": "https://dexscreener.com/solana/44or3fn9ikuuyvodotsspm9wwdfgz1bfmsnt7bahpump",
+      "tokenAddress": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
+      "description": "Bitcoin has a new mascot. \ud83d\udc31\u20bf\n\nBorn from Bitcoin culture, powered by meme energy, and unleashed on Solana.\n\n$BITCAT bring"
     },
     {
       "url": "https://dexscreener.com/solana/28xbvb2b9j3khf8zcoownpu6k61iadgb4pfet4okpump",
