@@ -1,42 +1,42 @@
 {
-  "at": "2026-12-17T01:25:27.865190+00:00",
+  "at": "2026-12-17T07:47:26.755546+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 44589.0,
-      "changePct": 0.11110423751102864,
+      "price": 45211.0,
+      "changePct": 1.6844081997357225,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1377.98,
-      "changePct": -0.774321212135372,
+      "price": 1407.7,
+      "changePct": 0.9402536428904387,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 54.5,
-      "changePct": -1.0142119564387497,
+      "price": 56.14,
+      "changePct": 0.9506127510492238,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 432.15,
-      "changePct": 0.40383127406807384,
+      "price": 434.79,
+      "changePct": 0.6214976409836522,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
+      "url": "https://dexscreener.com/solana/9xorjnkmc5zq1bvzdqu8jmtj2ua6uyjmh728aytopump",
+      "tokenAddress": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+      "description": ""
+    },
+    {
       "url": "https://dexscreener.com/solana/9qvrgju4orfqacn2jwq9jzu4nlhwuvqi8rt1udnepump",
       "tokenAddress": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump",
       "description": "Born To Win"
-    },
-    {
-      "url": "https://dexscreener.com/solana/9yabyqpocmmrjq3hnvluken3mdhsxeaj1xuy5x6ppump",
-      "tokenAddress": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
-      "description": "i only roll one way. the more i roll, the bigger i get."
     },
     {
       "url": "https://dexscreener.com/solana/fipaxjcrhw4jaxmvua6con8f9qfnstcbdognrtcepump",
@@ -49,24 +49,24 @@
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
-      "url": "https://dexscreener.com/solana/7ha2np5j82ty5foj4dkmoapceqdd1qutyu1iwqkememe",
-      "tokenAddress": "7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe",
-      "description": "MemeTrader's platform token."
-    },
-    {
       "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
       "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/dgnquqwshgkqxxaq6cxs7gvddstuwpeska1dbacwzkht",
-      "tokenAddress": "DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht",
-      "description": "Spelled it backwards so nobody would notice. Nobody noticed. Not bad. $MUSK on Solana."
+      "url": "https://dexscreener.com/solana/2d32yskeqnhvtvqudoindbaievzfhkzpdhybfr7tpump",
+      "tokenAddress": "2D32YSkEQnHvtvQudoinDbaievZfHKzPDhyBFr7tpump",
+      "description": "$FNTG is the funft governance token. Hold to have access to the governance room, and be apart of the community that is b"
     },
     {
-      "url": "https://dexscreener.com/solana/anx6hy9pjmmpbvdvczsaqerlkf1mpsn66delevyipump",
-      "tokenAddress": "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump",
-      "description": "\ud83c\udf85 THE CHRISTMAS DOG HAS ARRIVED!\n\nSANTA INU ($SANTA) is bringing Christmas magic, legendary memes, and festive energy to"
+      "url": "https://dexscreener.com/solana/9wr9lb6xhd8m7wlcq1j8rnxxau9kmmspbayrfjghpump",
+      "tokenAddress": "9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump",
+      "description": "The trenches needed a Christmas runner."
+    },
+    {
+      "url": "https://dexscreener.com/solana/2cza996zn3kgdrdfjvfnm7wzsv212ggsp8m5ptsrtxfh",
+      "tokenAddress": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+      "description": "this is the end but it's fine"
     }
   ],
   "fearGreed": {
