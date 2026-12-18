@@ -1,37 +1,42 @@
 {
-  "at": "2026-12-18T20:33:08.610550+00:00",
+  "at": "2026-12-18T23:55:10.444646+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 45613.0,
-      "changePct": -0.9756025768610057,
+      "price": 45791.0,
+      "changePct": 2.2616429855611004,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1498.33,
-      "changePct": 0.5855213643075163,
+      "price": 1516.47,
+      "changePct": 5.694650201730936,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 57.46,
-      "changePct": -0.7235170748081602,
+      "price": 57.74,
+      "changePct": 3.1566363225007796,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 443.19,
-      "changePct": -0.7737008523511428,
+      "price": 443.31,
+      "changePct": 1.8416094206653995,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
-      "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
+      "url": "https://dexscreener.com/solana/g67iqh2mqfcjw8arqid1rwed2or4wtkh4cqwc94qpump",
+      "tokenAddress": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
+      "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/292dwopq5nsfcmhmsqq1gnuttxacvkxaeujpepu4pump",
+      "tokenAddress": "292DwoPq5nSFcMHmSQQ1gnUTtXaCvkxaeUjpepu4pump",
+      "description": "im tism, hi"
     },
     {
       "url": "https://dexscreener.com/solana/ejhfeffvbhht8fzq4dnttmlqexcwckybkvs5m6dwukya",
@@ -39,9 +44,9 @@
       "description": "Etching every open-source AI model permanently onto Solana L1: beyond state bans & corporate kill-switches. Qwen 4 at 35"
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+      "url": "https://dexscreener.com/solana/31eyrgk4m5hxz3kp3gimr5jjrgugzyeahjjhzklopump",
+      "tokenAddress": "31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump",
+      "description": "In 2021 ryoshi left us with a message\n\nPhase 1 was complete \n\nHe included SHIB and a black SHIB\n\n$KURO is the black SHIB"
     },
     {
       "url": "https://dexscreener.com/solana/7gf4k8ayuhpuhxtugadsftzthtn4dciuemkvjqm2pump",
@@ -49,23 +54,18 @@
       "description": "Thumbstake puts money on not scrolling. Set a daily limit for TikTok, X, YouTube, Instagram and Reddit, then lock USDC o"
     },
     {
-      "url": "https://dexscreener.com/solana/31eyrgk4m5hxz3kp3gimr5jjrgugzyeahjjhzklopump",
-      "tokenAddress": "31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump",
-      "description": "In 2021 ryoshi left us with a message\n\nPhase 1 was complete \n\nHe included SHIB and a black SHIB\n\n$KURO is the black SHIB"
-    },
-    {
       "url": "https://dexscreener.com/solana/2cza996zn3kgdrdfjvfnm7wzsv212ggsp8m5ptsrtxfh",
       "tokenAddress": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
       "description": "this is the end but it's fine"
     },
     {
-      "url": "https://dexscreener.com/solana/cnbnq2k5pygov22awq7kkydzt9qklbpfzpmgrtlfpump",
-      "tokenAddress": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump",
-      "description": "giANT is a Solana community token inspired by a growing ant colony. Meet the Builder, Worker, Scout and Foodie as they t"
-    },
-    {
       "url": "https://dexscreener.com/solana/7nuo73wknegusvbgwwhw7imz1saljvfls81cvy8tpump",
       "tokenAddress": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
+      "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/qsrnkweesf4xecbc5hmooynckjhhi2hkbdcwmrxpump",
+      "tokenAddress": "QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump",
       "description": ""
     }
   ],
@@ -73,7 +73,7 @@
     "value": 10,
     "label": "Extreme Fear"
   },
-  "command": "Risk-off. Paper flat. Do not chase memes.",
+  "command": "Watch BTC ETH SOL. Paper only. You click live.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
