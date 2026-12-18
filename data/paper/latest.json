@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-18T02:46:06.775153+00:00",
+  "at": "2026-12-18T09:41:13.452626+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 44315.0,
-      "changePct": -1.2316593292962248,
+      "price": 44612.0,
+      "changePct": -0.7734299961137568,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1415.51,
-      "changePct": 1.7092758897445806,
+      "price": 1431.8,
+      "changePct": 1.6437097396109137,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 55.12,
-      "changePct": -0.36750676808142885,
+      "price": 55.28,
+      "changePct": -1.9195226015967164,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 431.79,
-      "changePct": -0.6107544406478179,
+      "price": 433.2,
+      "changePct": 0.20975388082728746,
       "source": "CoinGecko"
     }
   ],
@@ -39,19 +39,24 @@
       "description": "The One TRUE Hitler Coin! With HITLER in the Address.\nNo copy cats, no KOLS, no 'non'sense, just one White Navy Vet.\n\n$H"
     },
     {
-      "url": "https://dexscreener.com/solana/44or3fn9ikuuyvodotsspm9wwdfgz1bfmsnt7bahpump",
-      "tokenAddress": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
-      "description": "Bitcoin has a new mascot. \ud83d\udc31\u20bf\n\nBorn from Bitcoin culture, powered by meme energy, and unleashed on Solana.\n\n$BITCAT bring"
+      "url": "https://dexscreener.com/solana/aqvbywlhotpyz7r5zbqn4jjhqhxw9mrqzrsiyvwypump",
+      "tokenAddress": "AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump",
+      "description": "Teaching AGI how to love, one iteration at a time."
     },
     {
-      "url": "https://dexscreener.com/solana/5o84yaplyeifujurze6acbhp4kticsnupndk1snkpump",
-      "tokenAddress": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
-      "description": "i made a website where the whole world votes one country out of the map every day."
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
       "url": "https://dexscreener.com/solana/zcvmnmvnqwgp4w7x9sk3mzaqx2qxxvi87tdoqugpump",
       "tokenAddress": "zCVMnMVnqWgP4W7X9sK3mZaqX2QxXvi87tdoqugpump",
       "description": "Red Hulk on Devil Dinosaur. An army of Red Hulks riding Devil Dinosaurs after the Avengers: Doomsday credits, hidden onl"
+    },
+    {
+      "url": "https://dexscreener.com/solana/cnbnq2k5pygov22awq7kkydzt9qklbpfzpmgrtlfpump",
+      "tokenAddress": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump",
+      "description": "giANT is a Solana community token inspired by a growing ant colony. Meet the Builder, Worker, Scout and Foodie as they t"
     },
     {
       "url": "https://dexscreener.com/solana/j4qucfx6siuelvzzgdhdu5ahcjkchglw7yecfsihpump",
@@ -62,18 +67,13 @@
       "url": "https://dexscreener.com/solana/bn7q2bkqrwkyevhdt2wcbxmxpslj5zduaptukhkdegen",
       "tokenAddress": "BN7q2bKqRWKyevhDT2wCBxMxPsLj5ZDUaptUkhkDEGEN",
       "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/beqpyhrermd7dkj6mpqm3bqiqfk6bainvdqvwzqvybqr",
-      "tokenAddress": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
-      "description": "A marketplace for intelligence"
     }
   ],
   "fearGreed": {
-    "value": 8,
+    "value": 10,
     "label": "Extreme Fear"
   },
-  "command": "Risk-off. Paper flat. Do not chase memes.",
+  "command": "Watch BTC ETH SOL. Paper only. You click live.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
