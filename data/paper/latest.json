@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-18T15:57:22.615502+00:00",
+  "at": "2026-12-18T20:33:08.610550+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 44996.0,
-      "changePct": -0.9312769454662815,
+      "price": 45613.0,
+      "changePct": -0.9756025768610057,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1480.63,
-      "changePct": 1.1919174696904111,
+      "price": 1498.33,
+      "changePct": 0.5855213643075163,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 56.03,
-      "changePct": -1.8340435563052968,
+      "price": 57.46,
+      "changePct": -0.7235170748081602,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 438.8,
-      "changePct": -0.0995450442419153,
+      "price": 443.19,
+      "changePct": -0.7737008523511428,
       "source": "CoinGecko"
     }
   ],
@@ -34,9 +34,9 @@
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
-      "url": "https://dexscreener.com/solana/aqvbywlhotpyz7r5zbqn4jjhqhxw9mrqzrsiyvwypump",
-      "tokenAddress": "AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump",
-      "description": "Teaching AGI how to love, one iteration at a time."
+      "url": "https://dexscreener.com/solana/ejhfeffvbhht8fzq4dnttmlqexcwckybkvs5m6dwukya",
+      "tokenAddress": "EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa",
+      "description": "Etching every open-source AI model permanently onto Solana L1: beyond state bans & corporate kill-switches. Qwen 4 at 35"
     },
     {
       "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
@@ -44,29 +44,29 @@
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
+      "url": "https://dexscreener.com/solana/7gf4k8ayuhpuhxtugadsftzthtn4dciuemkvjqm2pump",
+      "tokenAddress": "7gF4K8AyuHpUHXtUGaDsfTZtHtn4DciUeMkvJqm2pump",
+      "description": "Thumbstake puts money on not scrolling. Set a daily limit for TikTok, X, YouTube, Instagram and Reddit, then lock USDC o"
+    },
+    {
+      "url": "https://dexscreener.com/solana/31eyrgk4m5hxz3kp3gimr5jjrgugzyeahjjhzklopump",
+      "tokenAddress": "31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump",
+      "description": "In 2021 ryoshi left us with a message\n\nPhase 1 was complete \n\nHe included SHIB and a black SHIB\n\n$KURO is the black SHIB"
+    },
+    {
+      "url": "https://dexscreener.com/solana/2cza996zn3kgdrdfjvfnm7wzsv212ggsp8m5ptsrtxfh",
+      "tokenAddress": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+      "description": "this is the end but it's fine"
+    },
+    {
       "url": "https://dexscreener.com/solana/cnbnq2k5pygov22awq7kkydzt9qklbpfzpmgrtlfpump",
       "tokenAddress": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump",
       "description": "giANT is a Solana community token inspired by a growing ant colony. Meet the Builder, Worker, Scout and Foodie as they t"
     },
     {
-      "url": "https://dexscreener.com/solana/qsrnkweesf4xecbc5hmooynckjhhi2hkbdcwmrxpump",
-      "tokenAddress": "QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump",
+      "url": "https://dexscreener.com/solana/7nuo73wknegusvbgwwhw7imz1saljvfls81cvy8tpump",
+      "tokenAddress": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
       "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/ck9gn2bvmaxuhyo7txfspyt6yqw7cej1xbt1e6wfpump",
-      "tokenAddress": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump",
-      "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/esdmbpbcfkm7nsfwtyyycek1sp5dm7dmcdrqmghuslru",
-      "tokenAddress": "EsDmBpbCFkM7NSFwtYyYCEK1sp5Dm7DmCDRqMGhuSLRu",
-      "description": "Orbitas is a launchpad for pumpfun coins with a built-in market maker. Launch a coin and a bot trades it from block zero"
-    },
-    {
-      "url": "https://dexscreener.com/solana/5rlfuxngarpghwcck1wsbwwdj8cn6wf97brj2va7edge",
-      "tokenAddress": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
-      "description": "Launch a token and permanently inscribe your token's artwork into Solana Edgenet post-quantum blocks."
     }
   ],
   "fearGreed": {
