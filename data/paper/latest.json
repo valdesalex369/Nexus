@@ -1,43 +1,33 @@
 {
-  "at": "2026-12-17T23:39:08.537276+00:00",
+  "at": "2026-12-18T02:46:06.775153+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 44836.0,
-      "changePct": 2.136005476170114,
+      "price": 44315.0,
+      "changePct": -1.2316593292962248,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1440.01,
-      "changePct": 6.48041361480857,
+      "price": 1415.51,
+      "changePct": 1.7092758897445806,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 56.13,
-      "changePct": 3.911523958721197,
+      "price": 55.12,
+      "changePct": -0.36750676808142885,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 435.45,
-      "changePct": 1.7310706812446015,
+      "price": 431.79,
+      "changePct": -0.6107544406478179,
       "source": "CoinGecko"
     }
   ],
   "memes": [
-    {
-      "url": "https://dexscreener.com/solana/9xorjnkmc5zq1bvzdqu8jmtj2ua6uyjmh728aytopump",
-      "tokenAddress": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-      "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/9qvrgju4orfqacn2jwq9jzu4nlhwuvqi8rt1udnepump",
-      "tokenAddress": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump",
-      "description": "Born To Win"
-    },
     {
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -64,16 +54,26 @@
       "description": "Red Hulk on Devil Dinosaur. An army of Red Hulks riding Devil Dinosaurs after the Avengers: Doomsday credits, hidden onl"
     },
     {
-      "url": "https://dexscreener.com/solana/28xbvb2b9j3khf8zcoownpu6k61iadgb4pfet4okpump",
-      "tokenAddress": "28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump",
-      "description": "binu the trenches bear"
+      "url": "https://dexscreener.com/solana/j4qucfx6siuelvzzgdhdu5ahcjkchglw7yecfsihpump",
+      "tokenAddress": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump",
+      "description": "Introducing ROBMAS\n\nAround two years ago, I ran a coin to over $10M market cap. Now I'm back for a Christmas comeback.\n\n"
+    },
+    {
+      "url": "https://dexscreener.com/solana/bn7q2bkqrwkyevhdt2wcbxmxpslj5zduaptukhkdegen",
+      "tokenAddress": "BN7q2bKqRWKyevhDT2wCBxMxPsLj5ZDUaptUkhkDEGEN",
+      "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/beqpyhrermd7dkj6mpqm3bqiqfk6bainvdqvwzqvybqr",
+      "tokenAddress": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
+      "description": "A marketplace for intelligence"
     }
   ],
   "fearGreed": {
     "value": 8,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
