@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-18T09:41:13.452626+00:00",
+  "at": "2026-12-18T15:57:22.615502+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 44612.0,
-      "changePct": -0.7734299961137568,
+      "price": 44996.0,
+      "changePct": -0.9312769454662815,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1431.8,
-      "changePct": 1.6437097396109137,
+      "price": 1480.63,
+      "changePct": 1.1919174696904111,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 55.28,
-      "changePct": -1.9195226015967164,
+      "price": 56.03,
+      "changePct": -1.8340435563052968,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 433.2,
-      "changePct": 0.20975388082728746,
+      "price": 438.8,
+      "changePct": -0.0995450442419153,
       "source": "CoinGecko"
     }
   ],
@@ -32,11 +32,6 @@
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
-    },
-    {
-      "url": "https://dexscreener.com/solana/hitleryp7z5m1rlnnqcjgqv8jgjrxonvmcwer5ccmlam",
-      "tokenAddress": "HitLERYp7Z5m1RLNnqCJGQv8JGJrxonvmcWEr5ccMLaM",
-      "description": "The One TRUE Hitler Coin! With HITLER in the Address.\nNo copy cats, no KOLS, no 'non'sense, just one White Navy Vet.\n\n$H"
     },
     {
       "url": "https://dexscreener.com/solana/aqvbywlhotpyz7r5zbqn4jjhqhxw9mrqzrsiyvwypump",
@@ -49,31 +44,36 @@
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/zcvmnmvnqwgp4w7x9sk3mzaqx2qxxvi87tdoqugpump",
-      "tokenAddress": "zCVMnMVnqWgP4W7X9sK3mZaqX2QxXvi87tdoqugpump",
-      "description": "Red Hulk on Devil Dinosaur. An army of Red Hulks riding Devil Dinosaurs after the Avengers: Doomsday credits, hidden onl"
-    },
-    {
       "url": "https://dexscreener.com/solana/cnbnq2k5pygov22awq7kkydzt9qklbpfzpmgrtlfpump",
       "tokenAddress": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump",
       "description": "giANT is a Solana community token inspired by a growing ant colony. Meet the Builder, Worker, Scout and Foodie as they t"
     },
     {
-      "url": "https://dexscreener.com/solana/j4qucfx6siuelvzzgdhdu5ahcjkchglw7yecfsihpump",
-      "tokenAddress": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump",
-      "description": "Introducing ROBMAS\n\nAround two years ago, I ran a coin to over $10M market cap. Now I'm back for a Christmas comeback.\n\n"
+      "url": "https://dexscreener.com/solana/qsrnkweesf4xecbc5hmooynckjhhi2hkbdcwmrxpump",
+      "tokenAddress": "QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump",
+      "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/bn7q2bkqrwkyevhdt2wcbxmxpslj5zduaptukhkdegen",
-      "tokenAddress": "BN7q2bKqRWKyevhDT2wCBxMxPsLj5ZDUaptUkhkDEGEN",
+      "url": "https://dexscreener.com/solana/ck9gn2bvmaxuhyo7txfspyt6yqw7cej1xbt1e6wfpump",
+      "tokenAddress": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump",
       "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/esdmbpbcfkm7nsfwtyyycek1sp5dm7dmcdrqmghuslru",
+      "tokenAddress": "EsDmBpbCFkM7NSFwtYyYCEK1sp5Dm7DmCDRqMGhuSLRu",
+      "description": "Orbitas is a launchpad for pumpfun coins with a built-in market maker. Launch a coin and a bot trades it from block zero"
+    },
+    {
+      "url": "https://dexscreener.com/solana/5rlfuxngarpghwcck1wsbwwdj8cn6wf97brj2va7edge",
+      "tokenAddress": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+      "description": "Launch a token and permanently inscribe your token's artwork into Solana Edgenet post-quantum blocks."
     }
   ],
   "fearGreed": {
     "value": 10,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
