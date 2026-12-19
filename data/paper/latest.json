@@ -1,42 +1,42 @@
 {
-  "at": "2026-12-19T19:51:00.083471+00:00",
+  "at": "2026-12-19T23:04:53.670352+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47000.0,
-      "changePct": 3.157713830103812,
+      "price": 47150.0,
+      "changePct": 3.2739818232201228,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1547.6,
-      "changePct": 3.3054488043137447,
+      "price": 1561.95,
+      "changePct": 2.951996871468222,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.87,
-      "changePct": 3.6012014806237906,
+      "price": 60.23,
+      "changePct": 4.609994769670387,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 452.75,
-      "changePct": 2.1926800504802118,
+      "price": 454.33,
+      "changePct": 2.7813692993010597,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
-      "url": "https://dexscreener.com/solana/g67iqh2mqfcjw8arqid1rwed2or4wtkh4cqwc94qpump",
-      "tokenAddress": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
-      "description": "Clankers are back"
-    },
-    {
       "url": "https://dexscreener.com/solana/ekfyqfrunsqnfjcvtrjxukynwkcmr9zo46h2vujvpump",
       "tokenAddress": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
       "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
+      "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
       "url": "https://dexscreener.com/solana/j4qucfx6siuelvzzgdhdu5ahcjkchglw7yecfsihpump",
@@ -46,12 +46,7 @@
     {
       "url": "https://dexscreener.com/solana/9gp7hzce5bhwzbe1xwhan1yqjckyqdcedygoig5tpump",
       "tokenAddress": "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump",
-      "description": "Rotabo \u2014 Need me? Find me. \ud83c\udde8\ud83c\udded\n\nRotabo is a Swiss-made marketplace that connects people with local help and services in t"
-    },
-    {
-      "url": "https://dexscreener.com/solana/gx7gub3hhmvh5ycd4dwijph1ap1wwwy1bwp77dunpump",
-      "tokenAddress": "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
-      "description": "santa mode on. christmas release loaded. optimus riding santa's sleigh through winter wonderland mode"
+      "description": "Rotabo \u2014 Need Me! Find Me! \ud83c\udde8\ud83c\udded\n\nRotabo is a Swiss-made marketplace that connects people with local help and services in t"
     },
     {
       "url": "https://dexscreener.com/solana/gexthzhgaswpaq7fi8qrhfubjpimunsyhjiaa7xzpump",
@@ -59,9 +54,14 @@
       "description": "One of gaming\u2019s most iconic death screens, now owned by the community.\n\nFrom market crashes and rug pulls to missed oppo"
     },
     {
-      "url": "https://dexscreener.com/solana/8rrdkvuamde1zxmz98rhara4midj4ig8rvy62gq6pump",
-      "tokenAddress": "8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump",
-      "description": "Santa traded his sleigh for a Wall Street trading desk to deliver the biggest year-end stock rally of all time"
+      "url": "https://dexscreener.com/solana/c4klpyagkl65vqb4tgsloe1nst8prbb4cmrdkee1pump",
+      "tokenAddress": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
+      "description": "e/opt \u2014 Effective Optimism\n\nOptimism isn't just believing things will get better. It's acting like they can, and making "
+    },
+    {
+      "url": "https://dexscreener.com/solana/eayueqxtvxlizwavlt6k65aqv72kvgf8mlydjvhppump",
+      "tokenAddress": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
+      "description": "Time to Declaude"
     },
     {
       "url": "https://dexscreener.com/solana/38m2z4ucfzekuhfzd48vhkqhfhnyrgto8pzbljnipump",
