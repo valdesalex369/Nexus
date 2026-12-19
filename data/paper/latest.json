@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-19T15:55:13.113211+00:00",
+  "at": "2026-12-19T19:51:00.083471+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47332.0,
-      "changePct": 5.132147638080547,
+      "price": 47000.0,
+      "changePct": 3.157713830103812,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1564.44,
-      "changePct": 5.617688158188509,
+      "price": 1547.6,
+      "changePct": 3.3054488043137447,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 60.33,
-      "changePct": 7.676288784696419,
+      "price": 59.87,
+      "changePct": 3.6012014806237906,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 455.96,
-      "changePct": 3.8897833446613945,
+      "price": 452.75,
+      "changePct": 2.1926800504802118,
       "source": "CoinGecko"
     }
   ],
@@ -44,14 +44,19 @@
       "description": "Introducing ROBMAS\n\nAround two years ago, I ran a coin to over $10M market cap. Now I'm back for a Christmas comeback.\n\n"
     },
     {
+      "url": "https://dexscreener.com/solana/9gp7hzce5bhwzbe1xwhan1yqjckyqdcedygoig5tpump",
+      "tokenAddress": "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump",
+      "description": "Rotabo \u2014 Need me? Find me. \ud83c\udde8\ud83c\udded\n\nRotabo is a Swiss-made marketplace that connects people with local help and services in t"
+    },
+    {
       "url": "https://dexscreener.com/solana/gx7gub3hhmvh5ycd4dwijph1ap1wwwy1bwp77dunpump",
       "tokenAddress": "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
       "description": "santa mode on. christmas release loaded. optimus riding santa's sleigh through winter wonderland mode"
     },
     {
-      "url": "https://dexscreener.com/solana/6gjuppprkkwngatyb83rv3bfcgfd3igfxd2cls4spump",
-      "tokenAddress": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
-      "description": "I'd be happy to help you with your wishlist. no coal, only gifts."
+      "url": "https://dexscreener.com/solana/gexthzhgaswpaq7fi8qrhfubjpimunsyhjiaa7xzpump",
+      "tokenAddress": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump",
+      "description": "One of gaming\u2019s most iconic death screens, now owned by the community.\n\nFrom market crashes and rug pulls to missed oppo"
     },
     {
       "url": "https://dexscreener.com/solana/8rrdkvuamde1zxmz98rhara4midj4ig8rvy62gq6pump",
@@ -59,14 +64,9 @@
       "description": "Santa traded his sleigh for a Wall Street trading desk to deliver the biggest year-end stock rally of all time"
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
-    },
-    {
-      "url": "https://dexscreener.com/solana/5qr4jwipmrcaunui68rrwrltjvv4umxxx4egtackrefi",
-      "tokenAddress": "5Qr4jWiPmRCAUNUi68rrWrLtJVV4UMXXx4EgTAcKrEfi",
-      "description": "affective autism > effective altruism\n\nall creator rewards to down syndrome association of wisconsin"
+      "url": "https://dexscreener.com/solana/38m2z4ucfzekuhfzd48vhkqhfhnyrgto8pzbljnipump",
+      "tokenAddress": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "description": ""
     }
   ],
   "fearGreed": {
