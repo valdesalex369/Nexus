@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-19T11:01:35.459447+00:00",
+  "at": "2026-12-19T15:55:13.113211+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47119.0,
-      "changePct": 5.676477533159203,
+      "price": 47332.0,
+      "changePct": 5.132147638080547,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1567.77,
-      "changePct": 8.845128252685102,
+      "price": 1564.44,
+      "changePct": 5.617688158188509,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.96,
-      "changePct": 8.256621899654238,
+      "price": 60.33,
+      "changePct": 7.676288784696419,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 456.07,
-      "changePct": 5.2046867972533555,
+      "price": 455.96,
+      "changePct": 3.8897833446613945,
       "source": "CoinGecko"
     }
   ],
@@ -49,11 +49,6 @@
       "description": "santa mode on. christmas release loaded. optimus riding santa's sleigh through winter wonderland mode"
     },
     {
-      "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
-      "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
-    },
-    {
       "url": "https://dexscreener.com/solana/6gjuppprkkwngatyb83rv3bfcgfd3igfxd2cls4spump",
       "tokenAddress": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
       "description": "I'd be happy to help you with your wishlist. no coal, only gifts."
@@ -62,6 +57,11 @@
       "url": "https://dexscreener.com/solana/8rrdkvuamde1zxmz98rhara4midj4ig8rvy62gq6pump",
       "tokenAddress": "8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump",
       "description": "Santa traded his sleigh for a Wall Street trading desk to deliver the biggest year-end stock rally of all time"
+    },
+    {
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
       "url": "https://dexscreener.com/solana/5qr4jwipmrcaunui68rrwrltjvv4umxxx4egtackrefi",
