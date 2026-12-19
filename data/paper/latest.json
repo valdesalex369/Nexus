@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-19T05:17:53.152128+00:00",
+  "at": "2026-12-19T11:01:35.459447+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 46883.0,
-      "changePct": 5.166763550376934,
+      "price": 47119.0,
+      "changePct": 5.676477533159203,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1553.65,
-      "changePct": 9.033116860024851,
+      "price": 1567.77,
+      "changePct": 8.845128252685102,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.73,
-      "changePct": 7.741227156113581,
+      "price": 59.96,
+      "changePct": 8.256621899654238,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 451.5,
-      "changePct": 4.550984942745143,
+      "price": 456.07,
+      "changePct": 5.2046867972533555,
       "source": "CoinGecko"
     }
   ],
@@ -44,29 +44,29 @@
       "description": "Introducing ROBMAS\n\nAround two years ago, I ran a coin to over $10M market cap. Now I'm back for a Christmas comeback.\n\n"
     },
     {
+      "url": "https://dexscreener.com/solana/gx7gub3hhmvh5ycd4dwijph1ap1wwwy1bwp77dunpump",
+      "tokenAddress": "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
+      "description": "santa mode on. christmas release loaded. optimus riding santa's sleigh through winter wonderland mode"
+    },
+    {
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
-      "url": "https://dexscreener.com/solana/292dwopq5nsfcmhmsqq1gnuttxacvkxaeujpepu4pump",
-      "tokenAddress": "292DwoPq5nSFcMHmSQQ1gnUTtXaCvkxaeUjpepu4pump",
-      "description": "im tism, hi"
+      "url": "https://dexscreener.com/solana/6gjuppprkkwngatyb83rv3bfcgfd3igfxd2cls4spump",
+      "tokenAddress": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
+      "description": "I'd be happy to help you with your wishlist. no coal, only gifts."
     },
     {
-      "url": "https://dexscreener.com/solana/31eyrgk4m5hxz3kp3gimr5jjrgugzyeahjjhzklopump",
-      "tokenAddress": "31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump",
-      "description": "In 2021 ryoshi left us with a message\n\nPhase 1 was complete \n\nHe included SHIB and a black SHIB\n\n$KURO is the black SHIB"
+      "url": "https://dexscreener.com/solana/8rrdkvuamde1zxmz98rhara4midj4ig8rvy62gq6pump",
+      "tokenAddress": "8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump",
+      "description": "Santa traded his sleigh for a Wall Street trading desk to deliver the biggest year-end stock rally of all time"
     },
     {
-      "url": "https://dexscreener.com/solana/7gf4k8ayuhpuhxtugadsftzthtn4dciuemkvjqm2pump",
-      "tokenAddress": "7gF4K8AyuHpUHXtUGaDsfTZtHtn4DciUeMkvJqm2pump",
-      "description": "Thumbstake puts money on not scrolling. Set a daily limit for TikTok, X, YouTube, Instagram and Reddit, then lock USDC o"
-    },
-    {
-      "url": "https://dexscreener.com/solana/ejhfeffvbhht8fzq4dnttmlqexcwckybkvs5m6dwukya",
-      "tokenAddress": "EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa",
-      "description": "Etching every open-source AI model permanently onto Solana L1: beyond state bans & corporate kill-switches. Qwen 4 at 35"
+      "url": "https://dexscreener.com/solana/5qr4jwipmrcaunui68rrwrltjvv4umxxx4egtackrefi",
+      "tokenAddress": "5Qr4jWiPmRCAUNUi68rrWrLtJVV4UMXXx4EgTAcKrEfi",
+      "description": "affective autism > effective altruism\n\nall creator rewards to down syndrome association of wisconsin"
     }
   ],
   "fearGreed": {
