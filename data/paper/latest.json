@@ -1,42 +1,62 @@
 {
-  "at": "2026-12-20T18:53:19.334059+00:00",
+  "at": "2026-12-20T22:27:14.162195+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 46845.0,
-      "changePct": -0.03312240790423808,
+      "price": 46411.0,
+      "changePct": -1.476193798603629,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1551.1,
-      "changePct": 0.5000159527178902,
+      "price": 1537.43,
+      "changePct": -1.3216161394652537,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 60.27,
-      "changePct": 1.0348324704305956,
+      "price": 59.56,
+      "changePct": -0.9034795654916297,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 453.28,
-      "changePct": 0.4225428765907998,
+      "price": 450.83,
+      "changePct": -0.6676239199084251,
       "source": "CoinGecko"
     }
   ],
   "memes": [
+    {
+      "url": "https://dexscreener.com/solana/6mfa9hkjjako3nbwhyffaugrxw5g1ayavfyerl96pump",
+      "tokenAddress": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+      "description": "Artist Frogboy Memes"
+    },
+    {
+      "url": "https://dexscreener.com/solana/gxomosib7ftjtccyfyhs61gyatsjxn4khkx5neufpump",
+      "tokenAddress": "GxomosiB7ftJTCCYFYHs61gYatSjXN4KhKx5neufpump",
+      "description": "$USELESS put \"Launch a meditation token (never)\" on their official Q1 2026 roadmap as a joke. They said never, so we mad"
+    },
     {
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
+      "url": "https://dexscreener.com/solana/29555nqsge26jndwazoz7susgj2gs5h3p2ajavnjpump",
+      "tokenAddress": "29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump",
+      "description": "im just a fwogboy"
+    },
+    {
       "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
       "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+    },
+    {
+      "url": "https://dexscreener.com/solana/j3pn2shiyv5haghqttdlgr93lwgahg9o1vwt54pkueth",
+      "tokenAddress": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH",
+      "description": ""
     },
     {
       "url": "https://dexscreener.com/solana/bc7kjezysece3hrap6srvfdhedneqtqn1bxqeweuetch",
@@ -47,33 +67,13 @@
       "url": "https://dexscreener.com/solana/gbxqrgxqt7hapdjgam18rgwwjjdzymxq7vxkrmpf33o1",
       "tokenAddress": "GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1",
       "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/fqxrbktaxcgvcsdeebesnwtbc4btarhjkyjfijlkpump",
-      "tokenAddress": "FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump",
-      "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/sfvguqbhp3bmynlohqwz96y976st9et4k6pbav8pump",
-      "tokenAddress": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump",
-      "description": "Settle is private payments on Solana. Hold SOL, USDC and USDT in a private balance and pay anyone without revealing who "
-    },
-    {
-      "url": "https://dexscreener.com/solana/fembdox7r1psc4gecvjdsbnbza3bfztcydcatjvjpump",
-      "tokenAddress": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "description": "Three is a marketplace and runtime for 3D AI agents \u2014 autonomous characters that users can discover, deploy, and pay to "
-    },
-    {
-      "url": "https://dexscreener.com/solana/dogemasghwnxeez1dzzy9v7dm5eqs5dfyb1ipzrjxdgn",
-      "tokenAddress": "DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn",
-      "description": "LIVE on Pumpfun 24/7 pushing $DOGEMAS with the goal of reaching millions.\n\nI'll be using creator fees to market the coin"
     }
   ],
   "fearGreed": {
     "value": 13,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
