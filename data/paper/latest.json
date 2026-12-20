@@ -1,38 +1,33 @@
 {
-  "at": "2026-12-20T01:57:07.354168+00:00",
+  "at": "2026-12-20T08:14:47.056591+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47006.0,
-      "changePct": 0.021546003041805137,
+      "price": 46576.0,
+      "changePct": -1.5131838910533548,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1563.9,
-      "changePct": 0.08721590183253673,
+      "price": 1551.14,
+      "changePct": -1.9645743260282584,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 60.04,
-      "changePct": 0.8350432128136301,
+      "price": 59.74,
+      "changePct": -0.8519186352332049,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 452.99,
-      "changePct": 0.0984488206216438,
+      "price": 451.13,
+      "changePct": -1.2112794466571561,
       "source": "CoinGecko"
     }
   ],
   "memes": [
-    {
-      "url": "https://dexscreener.com/solana/ekfyqfrunsqnfjcvtrjxukynwkcmr9zo46h2vujvpump",
-      "tokenAddress": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
-      "description": ""
-    },
     {
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -44,19 +39,14 @@
       "description": "Rotabo \u2014 Need Me! Find Me! \ud83c\udde8\ud83c\udded\n\nRotabo is a Swiss-made marketplace that connects people with local help and services in t"
     },
     {
-      "url": "https://dexscreener.com/solana/gexthzhgaswpaq7fi8qrhfubjpimunsyhjiaa7xzpump",
-      "tokenAddress": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump",
-      "description": "One of gaming\u2019s most iconic death screens, now owned by the community.\n\nFrom market crashes and rug pulls to missed oppo"
+      "url": "https://dexscreener.com/solana/eayueqxtvxlizwavlt6k65aqv72kvgf8mlydjvhppump",
+      "tokenAddress": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
+      "description": "Time to Declaude"
     },
     {
       "url": "https://dexscreener.com/solana/eya6crknjtaasqnp4u3kst2koxqpszcyfvzyggyopump",
       "tokenAddress": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
       "description": "Santana, the festive anime AI agent, is now broadcasting on Solana."
-    },
-    {
-      "url": "https://dexscreener.com/solana/eayueqxtvxlizwavlt6k65aqv72kvgf8mlydjvhppump",
-      "tokenAddress": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
-      "description": "Time to Declaude"
     },
     {
       "url": "https://dexscreener.com/solana/c4klpyagkl65vqb4tgsloe1nst8prbb4cmrdkee1pump",
@@ -67,13 +57,23 @@
       "url": "https://dexscreener.com/solana/beqpyhrermd7dkj6mpqm3bqiqfk6bainvdqvwzqvybqr",
       "tokenAddress": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
       "description": "A marketplace for intelligence"
+    },
+    {
+      "url": "https://dexscreener.com/solana/293gbbcoyhjffux3v45hpz3lvabhfhap9gnhzmyzpump",
+      "tokenAddress": "293gbBCoYhJfFUx3V45hpz3LVABhFhAp9GNhzmyzpump",
+      "description": "zibzob"
+    },
+    {
+      "url": "https://dexscreener.com/solana/4nudep46jxo3zffx17dtvgdsrw2pgghuvioxxlbypump",
+      "tokenAddress": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+      "description": "This time of year reminds us of the greatest gift ever given: God came close to us in Jesus.\n\nIn a world that can feel u"
     }
   ],
   "fearGreed": {
     "value": 13,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
