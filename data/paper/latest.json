@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-19T23:04:53.670352+00:00",
+  "at": "2026-12-20T01:57:07.354168+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47150.0,
-      "changePct": 3.2739818232201228,
+      "price": 47006.0,
+      "changePct": 0.021546003041805137,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1561.95,
-      "changePct": 2.951996871468222,
+      "price": 1563.9,
+      "changePct": 0.08721590183253673,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 60.23,
-      "changePct": 4.609994769670387,
+      "price": 60.04,
+      "changePct": 0.8350432128136301,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 454.33,
-      "changePct": 2.7813692993010597,
+      "price": 452.99,
+      "changePct": 0.0984488206216438,
       "source": "CoinGecko"
     }
   ],
@@ -39,11 +39,6 @@
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
-      "url": "https://dexscreener.com/solana/j4qucfx6siuelvzzgdhdu5ahcjkchglw7yecfsihpump",
-      "tokenAddress": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump",
-      "description": "Introducing ROBMAS\n\nAround two years ago, I ran a coin to over $10M market cap. Now I'm back for a Christmas comeback.\n\n"
-    },
-    {
       "url": "https://dexscreener.com/solana/9gp7hzce5bhwzbe1xwhan1yqjckyqdcedygoig5tpump",
       "tokenAddress": "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump",
       "description": "Rotabo \u2014 Need Me! Find Me! \ud83c\udde8\ud83c\udded\n\nRotabo is a Swiss-made marketplace that connects people with local help and services in t"
@@ -54,9 +49,9 @@
       "description": "One of gaming\u2019s most iconic death screens, now owned by the community.\n\nFrom market crashes and rug pulls to missed oppo"
     },
     {
-      "url": "https://dexscreener.com/solana/c4klpyagkl65vqb4tgsloe1nst8prbb4cmrdkee1pump",
-      "tokenAddress": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
-      "description": "e/opt \u2014 Effective Optimism\n\nOptimism isn't just believing things will get better. It's acting like they can, and making "
+      "url": "https://dexscreener.com/solana/eya6crknjtaasqnp4u3kst2koxqpszcyfvzyggyopump",
+      "tokenAddress": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
+      "description": "Santana, the festive anime AI agent, is now broadcasting on Solana."
     },
     {
       "url": "https://dexscreener.com/solana/eayueqxtvxlizwavlt6k65aqv72kvgf8mlydjvhppump",
@@ -64,13 +59,18 @@
       "description": "Time to Declaude"
     },
     {
-      "url": "https://dexscreener.com/solana/38m2z4ucfzekuhfzd48vhkqhfhnyrgto8pzbljnipump",
-      "tokenAddress": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
-      "description": ""
+      "url": "https://dexscreener.com/solana/c4klpyagkl65vqb4tgsloe1nst8prbb4cmrdkee1pump",
+      "tokenAddress": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
+      "description": "e/opt \u2014 Effective Optimism\n\nOptimism isn't just believing things will get better. It's acting like they can, and making "
+    },
+    {
+      "url": "https://dexscreener.com/solana/beqpyhrermd7dkj6mpqm3bqiqfk6bainvdqvwzqvybqr",
+      "tokenAddress": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
+      "description": "A marketplace for intelligence"
     }
   ],
   "fearGreed": {
-    "value": 12,
+    "value": 13,
     "label": "Extreme Fear"
   },
   "command": "Watch BTC ETH SOL. Paper only. You click live.",
