@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-20T08:14:47.056591+00:00",
+  "at": "2026-12-20T14:39:55.939329+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 46576.0,
-      "changePct": -1.5131838910533548,
+      "price": 46280.0,
+      "changePct": -2.1595947207625246,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1551.14,
-      "changePct": -1.9645743260282584,
+      "price": 1529.3,
+      "changePct": -2.0989686339978246,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.74,
-      "changePct": -0.8519186352332049,
+      "price": 60.12,
+      "changePct": -0.22742792810531245,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 451.13,
-      "changePct": -1.2112794466571561,
+      "price": 449.07,
+      "changePct": -1.5456502768011815,
       "source": "CoinGecko"
     }
   ],
@@ -34,39 +34,39 @@
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+    },
+    {
       "url": "https://dexscreener.com/solana/9gp7hzce5bhwzbe1xwhan1yqjckyqdcedygoig5tpump",
       "tokenAddress": "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump",
       "description": "Rotabo \u2014 Need Me! Find Me! \ud83c\udde8\ud83c\udded\n\nRotabo is a Swiss-made marketplace that connects people with local help and services in t"
     },
     {
-      "url": "https://dexscreener.com/solana/eayueqxtvxlizwavlt6k65aqv72kvgf8mlydjvhppump",
-      "tokenAddress": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
-      "description": "Time to Declaude"
+      "url": "https://dexscreener.com/solana/gbxqrgxqt7hapdjgam18rgwwjjdzymxq7vxkrmpf33o1",
+      "tokenAddress": "GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1",
+      "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/eya6crknjtaasqnp4u3kst2koxqpszcyfvzyggyopump",
-      "tokenAddress": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-      "description": "Santana, the festive anime AI agent, is now broadcasting on Solana."
+      "url": "https://dexscreener.com/solana/fqxrbktaxcgvcsdeebesnwtbc4btarhjkyjfijlkpump",
+      "tokenAddress": "FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump",
+      "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/c4klpyagkl65vqb4tgsloe1nst8prbb4cmrdkee1pump",
-      "tokenAddress": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
-      "description": "e/opt \u2014 Effective Optimism\n\nOptimism isn't just believing things will get better. It's acting like they can, and making "
+      "url": "https://dexscreener.com/solana/fembdox7r1psc4gecvjdsbnbza3bfztcydcatjvjpump",
+      "tokenAddress": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "description": "Three is a marketplace and runtime for 3D AI agents \u2014 autonomous characters that users can discover, deploy, and pay to "
     },
     {
-      "url": "https://dexscreener.com/solana/beqpyhrermd7dkj6mpqm3bqiqfk6bainvdqvwzqvybqr",
-      "tokenAddress": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
-      "description": "A marketplace for intelligence"
+      "url": "https://dexscreener.com/solana/dogemasghwnxeez1dzzy9v7dm5eqs5dfyb1ipzrjxdgn",
+      "tokenAddress": "DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn",
+      "description": "LIVE on Pumpfun 24/7 pushing $DOGEMAS with the goal of reaching millions.\n\nI'll be using creator fees to market the coin"
     },
     {
-      "url": "https://dexscreener.com/solana/293gbbcoyhjffux3v45hpz3lvabhfhap9gnhzmyzpump",
-      "tokenAddress": "293gbBCoYhJfFUx3V45hpz3LVABhFhAp9GNhzmyzpump",
-      "description": "zibzob"
-    },
-    {
-      "url": "https://dexscreener.com/solana/4nudep46jxo3zffx17dtvgdsrw2pgghuvioxxlbypump",
-      "tokenAddress": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "description": "This time of year reminds us of the greatest gift ever given: God came close to us in Jesus.\n\nIn a world that can feel u"
+      "url": "https://dexscreener.com/solana/dzkbm41zuztspwjddzj9lnkfpm8fgheheiqqbxkk2pcn",
+      "tokenAddress": "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn",
+      "description": "NIKUMARU is a meme coin inspired by a pygmy hippo calf born on August 11, 2026, at Higashiyama Zoo in Japan.\n\nAfter losi"
     }
   ],
   "fearGreed": {
