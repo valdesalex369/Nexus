@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-20T14:39:55.939329+00:00",
+  "at": "2026-12-20T18:53:19.334059+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 46280.0,
-      "changePct": -2.1595947207625246,
+      "price": 46845.0,
+      "changePct": -0.03312240790423808,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1529.3,
-      "changePct": -2.0989686339978246,
+      "price": 1551.1,
+      "changePct": 0.5000159527178902,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 60.12,
-      "changePct": -0.22742792810531245,
+      "price": 60.27,
+      "changePct": 1.0348324704305956,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 449.07,
-      "changePct": -1.5456502768011815,
+      "price": 453.28,
+      "changePct": 0.4225428765907998,
       "source": "CoinGecko"
     }
   ],
@@ -39,9 +39,9 @@
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/9gp7hzce5bhwzbe1xwhan1yqjckyqdcedygoig5tpump",
-      "tokenAddress": "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump",
-      "description": "Rotabo \u2014 Need Me! Find Me! \ud83c\udde8\ud83c\udded\n\nRotabo is a Swiss-made marketplace that connects people with local help and services in t"
+      "url": "https://dexscreener.com/solana/bc7kjezysece3hrap6srvfdhedneqtqn1bxqeweuetch",
+      "tokenAddress": "Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH",
+      "description": "A multiplayer pixel RPG where you mine, build, trade and raid rival islands."
     },
     {
       "url": "https://dexscreener.com/solana/gbxqrgxqt7hapdjgam18rgwwjjdzymxq7vxkrmpf33o1",
@@ -54,6 +54,11 @@
       "description": ""
     },
     {
+      "url": "https://dexscreener.com/solana/sfvguqbhp3bmynlohqwz96y976st9et4k6pbav8pump",
+      "tokenAddress": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump",
+      "description": "Settle is private payments on Solana. Hold SOL, USDC and USDT in a private balance and pay anyone without revealing who "
+    },
+    {
       "url": "https://dexscreener.com/solana/fembdox7r1psc4gecvjdsbnbza3bfztcydcatjvjpump",
       "tokenAddress": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
       "description": "Three is a marketplace and runtime for 3D AI agents \u2014 autonomous characters that users can discover, deploy, and pay to "
@@ -62,18 +67,13 @@
       "url": "https://dexscreener.com/solana/dogemasghwnxeez1dzzy9v7dm5eqs5dfyb1ipzrjxdgn",
       "tokenAddress": "DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn",
       "description": "LIVE on Pumpfun 24/7 pushing $DOGEMAS with the goal of reaching millions.\n\nI'll be using creator fees to market the coin"
-    },
-    {
-      "url": "https://dexscreener.com/solana/dzkbm41zuztspwjddzj9lnkfpm8fgheheiqqbxkk2pcn",
-      "tokenAddress": "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn",
-      "description": "NIKUMARU is a meme coin inspired by a pygmy hippo calf born on August 11, 2026, at Higashiyama Zoo in Japan.\n\nAfter losi"
     }
   ],
   "fearGreed": {
     "value": 13,
     "label": "Extreme Fear"
   },
-  "command": "Risk-off. Paper flat. Do not chase memes.",
+  "command": "Watch BTC ETH SOL. Paper only. You click live.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
