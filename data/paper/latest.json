@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-20T22:27:14.162195+00:00",
+  "at": "2026-12-21T01:34:36.501545+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 46411.0,
-      "changePct": -1.476193798603629,
+      "price": 45920.0,
+      "changePct": -2.2380843031559805,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1537.43,
-      "changePct": -1.3216161394652537,
+      "price": 1516.21,
+      "changePct": -3.072693336504079,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.56,
-      "changePct": -0.9034795654916297,
+      "price": 58.76,
+      "changePct": -2.1325041527685036,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 450.83,
-      "changePct": -0.6676239199084251,
+      "price": 447.01,
+      "changePct": -1.2553915887117346,
       "source": "CoinGecko"
     }
   ],
@@ -46,7 +46,7 @@
     {
       "url": "https://dexscreener.com/solana/29555nqsge26jndwazoz7susgj2gs5h3p2ajavnjpump",
       "tokenAddress": "29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump",
-      "description": "im just a fwogboy"
+      "description": "its just a fwogboy"
     },
     {
       "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
@@ -64,13 +64,13 @@
       "description": "A multiplayer pixel RPG where you mine, build, trade and raid rival islands."
     },
     {
-      "url": "https://dexscreener.com/solana/gbxqrgxqt7hapdjgam18rgwwjjdzymxq7vxkrmpf33o1",
-      "tokenAddress": "GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1",
-      "description": ""
+      "url": "https://dexscreener.com/solana/sfvguqbhp3bmynlohqwz96y976st9et4k6pbav8pump",
+      "tokenAddress": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump",
+      "description": "Settle is private payments on Solana. Hold SOL, USDC and USDT in a private balance and pay anyone without revealing who "
     }
   ],
   "fearGreed": {
-    "value": 13,
+    "value": 14,
     "label": "Extreme Fear"
   },
   "command": "Risk-off. Paper flat. Do not chase memes.",
