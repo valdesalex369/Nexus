@@ -1,42 +1,47 @@
 {
-  "at": "2026-12-21T01:34:36.501545+00:00",
+  "at": "2026-12-21T07:55:42.041334+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 45920.0,
-      "changePct": -2.2380843031559805,
+      "price": 45940.0,
+      "changePct": -1.2871019613411205,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1516.21,
-      "changePct": -3.072693336504079,
+      "price": 1522.34,
+      "changePct": -1.817567165665526,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 58.76,
-      "changePct": -2.1325041527685036,
+      "price": 59.01,
+      "changePct": -1.1516030713600356,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 447.01,
-      "changePct": -1.2553915887117346,
+      "price": 447.3,
+      "changePct": -0.9168819231433337,
       "source": "CoinGecko"
     }
   ],
   "memes": [
+    {
+      "url": "https://dexscreener.com/solana/gxomosib7ftjtccyfyhs61gyatsjxn4khkx5neufpump",
+      "tokenAddress": "GxomosiB7ftJTCCYFYHs61gYatSjXN4KhKx5neufpump",
+      "description": "$USELESS put \"Launch a meditation token (never)\" on their official Q1 2026 roadmap as a joke. They said never, so we mad"
+    },
     {
       "url": "https://dexscreener.com/solana/6mfa9hkjjako3nbwhyffaugrxw5g1ayavfyerl96pump",
       "tokenAddress": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
       "description": "Artist Frogboy Memes"
     },
     {
-      "url": "https://dexscreener.com/solana/gxomosib7ftjtccyfyhs61gyatsjxn4khkx5neufpump",
-      "tokenAddress": "GxomosiB7ftJTCCYFYHs61gYatSjXN4KhKx5neufpump",
-      "description": "$USELESS put \"Launch a meditation token (never)\" on their official Q1 2026 roadmap as a joke. They said never, so we mad"
+      "url": "https://dexscreener.com/solana/brcgfohzxkqcayil9bbcmpzp7sgcyrwjmbg5xkehpump",
+      "tokenAddress": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
+      "description": ""
     },
     {
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
@@ -54,19 +59,14 @@
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
+      "url": "https://dexscreener.com/solana/7mymwmvn53aymfcvtf73w1gkfpyrzvmp7fd6xnxzpump",
+      "tokenAddress": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
+      "description": "I'd be happy to help you with your wishlist. no coal, only gifts."
+    },
+    {
       "url": "https://dexscreener.com/solana/j3pn2shiyv5haghqttdlgr93lwgahg9o1vwt54pkueth",
       "tokenAddress": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH",
       "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/bc7kjezysece3hrap6srvfdhedneqtqn1bxqeweuetch",
-      "tokenAddress": "Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH",
-      "description": "A multiplayer pixel RPG where you mine, build, trade and raid rival islands."
-    },
-    {
-      "url": "https://dexscreener.com/solana/sfvguqbhp3bmynlohqwz96y976st9et4k6pbav8pump",
-      "tokenAddress": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump",
-      "description": "Settle is private payments on Solana. Hold SOL, USDC and USDT in a private balance and pay anyone without revealing who "
     }
   ],
   "fearGreed": {
