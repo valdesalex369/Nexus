@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-21T07:55:42.041334+00:00",
+  "at": "2026-12-21T17:56:27.848870+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 45940.0,
-      "changePct": -1.2871019613411205,
+      "price": 44948.0,
+      "changePct": -3.8023730198928916,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1522.34,
-      "changePct": -1.817567165665526,
+      "price": 1481.46,
+      "changePct": -4.3443692670090694,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.01,
-      "changePct": -1.1516030713600356,
+      "price": 57.32,
+      "changePct": -4.830493978904147,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 447.3,
-      "changePct": -0.9168819231433337,
+      "price": 439.14,
+      "changePct": -2.831381894531473,
       "source": "CoinGecko"
     }
   ],
@@ -37,6 +37,11 @@
       "url": "https://dexscreener.com/solana/6mfa9hkjjako3nbwhyffaugrxw5g1ayavfyerl96pump",
       "tokenAddress": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
       "description": "Artist Frogboy Memes"
+    },
+    {
+      "url": "https://dexscreener.com/solana/a18vntawxrjneoa4mgwobxfrlcnbml3whzcpb5zspump",
+      "tokenAddress": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
+      "description": "Red stamp ready. every appeal gets denied and every dip gets shredded"
     },
     {
       "url": "https://dexscreener.com/solana/brcgfohzxkqcayil9bbcmpzp7sgcyrwjmbg5xkehpump",
@@ -59,14 +64,9 @@
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/7mymwmvn53aymfcvtf73w1gkfpyrzvmp7fd6xnxzpump",
-      "tokenAddress": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
-      "description": "I'd be happy to help you with your wishlist. no coal, only gifts."
-    },
-    {
-      "url": "https://dexscreener.com/solana/j3pn2shiyv5haghqttdlgr93lwgahg9o1vwt54pkueth",
-      "tokenAddress": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH",
-      "description": ""
+      "url": "https://dexscreener.com/solana/2qy95bnh9fsfllpda7bf9yjl2lwomyzjwz8lsbilpump",
+      "tokenAddress": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
+      "description": "smug santa pepe here. delivering green candles to every nice wallet on solana"
     }
   ],
   "fearGreed": {
