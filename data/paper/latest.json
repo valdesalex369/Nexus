@@ -1,37 +1,47 @@
 {
-  "at": "2026-12-22T15:01:36.183056+00:00",
+  "at": "2026-12-22T20:52:05.203464+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 45449.0,
-      "changePct": 0.7792128307213754,
+      "price": 46622.0,
+      "changePct": 4.472888346616059,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1473.23,
-      "changePct": -0.44345036768241786,
+      "price": 1512.13,
+      "changePct": 3.1730412162565753,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 57.59,
-      "changePct": -0.2327908776156324,
+      "price": 59.38,
+      "changePct": 4.322814806061835,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 443.53,
-      "changePct": 0.9561669655913078,
+      "price": 452.66,
+      "changePct": 3.689072914950422,
       "source": "CoinGecko"
     }
   ],
   "memes": [
     {
+      "url": "https://dexscreener.com/solana/bvgmfvbgvrrp27fgy8frkzsom8gvxx5zt3c6v6dwpump",
+      "tokenAddress": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
+      "description": ""
+    },
+    {
       "url": "https://dexscreener.com/solana/a18vntawxrjneoa4mgwobxfrlcnbml3whzcpb5zspump",
       "tokenAddress": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
       "description": "Red stamp ready. every appeal gets denied and every dip gets shredded"
+    },
+    {
+      "url": "https://dexscreener.com/solana/gpqdtzyroawvcweqkgc6mgvjuy2s1g1xase1lvoepump",
+      "tokenAddress": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
+      "description": "SWEENY knows when you are sleeping. She knows when you're awake."
     },
     {
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
@@ -49,24 +59,14 @@
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/47qrs2lt6xf5ehxxxctphjzudjp3fyzmkcaut4uapump",
-      "tokenAddress": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
-      "description": "ho-ho-ho at every present, rate the whole family naughty or nice, and wear the suit nonstop"
+      "url": "https://dexscreener.com/solana/296dmnfnqjr5fgmkffbdhn4wtzahtv6vu9rhaswnpump",
+      "tokenAddress": "296dmNfnqjR5fgMKfFBdhn4WTZAhTV6vU9rHasWNpump",
+      "description": "frankfrankfrank"
     },
     {
-      "url": "https://dexscreener.com/solana/578q3r5mdhejnwvci1tpvujpgfebj9razstqht45pump",
-      "tokenAddress": "578Q3r5MDHEJNWvCi1TpVuJPGFeBj9razSTQHT45pump",
-      "description": "Frogboy Memecoin"
-    },
-    {
-      "url": "https://dexscreener.com/solana/ezw3sqjyjestbesquopf5cysrmybhffbu5ih9sfppump",
-      "tokenAddress": "EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump",
-      "description": "One good boy stole Christmas."
-    },
-    {
-      "url": "https://dexscreener.com/solana/7mxvabwghesqrp1uuclydtkgaajeryvazxndyrs5pump",
-      "tokenAddress": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump",
-      "description": "An electric-blue milk bar on Solana. Pull the lever, pour a mystery shake, and collect all six flavors on your late-nigh"
+      "url": "https://dexscreener.com/solana/6mfa9hkjjako3nbwhyffaugrxw5g1ayavfyerl96pump",
+      "tokenAddress": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+      "description": "Artist Frogboy Memes Memecoin"
     }
   ],
   "fearGreed": {
