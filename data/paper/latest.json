@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-22T07:04:31.317692+00:00",
+  "at": "2026-12-22T15:01:36.183056+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 44740.0,
-      "changePct": -2.4429985193490427,
+      "price": 45449.0,
+      "changePct": 0.7792128307213754,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1450.21,
-      "changePct": -4.505284563151261,
+      "price": 1473.23,
+      "changePct": -0.44345036768241786,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 56.52,
-      "changePct": -4.51610185361776,
+      "price": 57.59,
+      "changePct": -0.2327908776156324,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 436.71,
-      "changePct": -2.256261748401544,
+      "price": 443.53,
+      "changePct": 0.9561669655913078,
       "source": "CoinGecko"
     }
   ],
@@ -49,31 +49,31 @@
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/9bzanpkofdupgcktxl8ktgrgzbcv66ox5rfvv9kkpump",
-      "tokenAddress": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
-      "description": "The orange tabby with tiger bloodline who already won the comparison."
+      "url": "https://dexscreener.com/solana/47qrs2lt6xf5ehxxxctphjzudjp3fyzmkcaut4uapump",
+      "tokenAddress": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
+      "description": "ho-ho-ho at every present, rate the whole family naughty or nice, and wear the suit nonstop"
     },
     {
-      "url": "https://dexscreener.com/solana/azpzlvaywfprxnhsv3hwafgsztx3dfkadsveay53snpm",
-      "tokenAddress": "AZPzLVaywFprxnHsv3hwafgsZTx3DFKAdsvEay53SnPM",
-      "description": "Who Made Solami"
+      "url": "https://dexscreener.com/solana/578q3r5mdhejnwvci1tpvujpgfebj9razstqht45pump",
+      "tokenAddress": "578Q3r5MDHEJNWvCi1TpVuJPGFeBj9razSTQHT45pump",
+      "description": "Frogboy Memecoin"
     },
     {
-      "url": "https://dexscreener.com/solana/bnag7xukvohhfethx353ntf2nyqfnxyahetveasorion",
-      "tokenAddress": "BNag7xuKVoHHfethx353nTF2nyQFnxYAHETvEasorion",
-      "description": "DOUMBE is a Solana memecoin born around one fight: Cedric Doumbe vs Jake Paul, December 24, 2026, in Dubai. Fight poster"
+      "url": "https://dexscreener.com/solana/ezw3sqjyjestbesquopf5cysrmybhffbu5ih9sfppump",
+      "tokenAddress": "EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump",
+      "description": "One good boy stole Christmas."
     },
     {
-      "url": "https://dexscreener.com/solana/4dzxzvtwiseebsewbzmp1v7dr6vzhvcjd8y8d6rcpump",
-      "tokenAddress": "4DZXzvtWiSEeBSEWBzmp1v7DR6vZhVCJd8Y8d6rcpump",
-      "description": "YoBro is a trading app on Solana. Play Edge for free: Ride or Fade the biggest whales on Hyperliquid. When you're ready,"
+      "url": "https://dexscreener.com/solana/7mxvabwghesqrp1uuclydtkgaajeryvazxndyrs5pump",
+      "tokenAddress": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump",
+      "description": "An electric-blue milk bar on Solana. Pull the lever, pour a mystery shake, and collect all six flavors on your late-nigh"
     }
   ],
   "fearGreed": {
     "value": 12,
     "label": "Extreme Fear"
   },
-  "command": "Risk-off. Paper flat. Do not chase memes.",
+  "command": "Watch BTC ETH SOL. Paper only. You click live.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
