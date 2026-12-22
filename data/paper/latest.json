@@ -1,43 +1,33 @@
 {
-  "at": "2026-12-21T17:56:27.848870+00:00",
+  "at": "2026-12-22T00:40:02.326898+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 44948.0,
-      "changePct": -3.8023730198928916,
+      "price": 44957.0,
+      "changePct": -2.6475593913561712,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1481.46,
-      "changePct": -4.3443692670090694,
+      "price": 1485.57,
+      "changePct": -2.857620578708948,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 57.32,
-      "changePct": -4.830493978904147,
+      "price": 58.03,
+      "changePct": -1.8725301365116769,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 439.14,
-      "changePct": -2.831381894531473,
+      "price": 440.62,
+      "changePct": -1.9746291405057987,
       "source": "CoinGecko"
     }
   ],
   "memes": [
-    {
-      "url": "https://dexscreener.com/solana/gxomosib7ftjtccyfyhs61gyatsjxn4khkx5neufpump",
-      "tokenAddress": "GxomosiB7ftJTCCYFYHs61gYatSjXN4KhKx5neufpump",
-      "description": "$USELESS put \"Launch a meditation token (never)\" on their official Q1 2026 roadmap as a joke. They said never, so we mad"
-    },
-    {
-      "url": "https://dexscreener.com/solana/6mfa9hkjjako3nbwhyffaugrxw5g1ayavfyerl96pump",
-      "tokenAddress": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
-      "description": "Artist Frogboy Memes"
-    },
     {
       "url": "https://dexscreener.com/solana/a18vntawxrjneoa4mgwobxfrlcnbml3whzcpb5zspump",
       "tokenAddress": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
@@ -54,23 +44,33 @@
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
-      "url": "https://dexscreener.com/solana/29555nqsge26jndwazoz7susgj2gs5h3p2ajavnjpump",
-      "tokenAddress": "29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump",
-      "description": "its just a fwogboy"
-    },
-    {
       "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
       "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
-      "url": "https://dexscreener.com/solana/2qy95bnh9fsfllpda7bf9yjl2lwomyzjwz8lsbilpump",
-      "tokenAddress": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
-      "description": "smug santa pepe here. delivering green candles to every nice wallet on solana"
+      "url": "https://dexscreener.com/solana/9bzanpkofdupgcktxl8ktgrgzbcv66ox5rfvv9kkpump",
+      "tokenAddress": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
+      "description": "The orange tabby with tiger bloodline who already won the comparison."
+    },
+    {
+      "url": "https://dexscreener.com/solana/4nudep46jxo3zffx17dtvgdsrw2pgghuvioxxlbypump",
+      "tokenAddress": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+      "description": "This time of year reminds us of the greatest gift ever given: God came close to us in Jesus.\n\nIn a world that can feel u"
+    },
+    {
+      "url": "https://dexscreener.com/solana/azpzlvaywfprxnhsv3hwafgsztx3dfkadsveay53snpm",
+      "tokenAddress": "AZPzLVaywFprxnHsv3hwafgsZTx3DFKAdsvEay53SnPM",
+      "description": "Who Made Solami"
+    },
+    {
+      "url": "https://dexscreener.com/solana/bnag7xukvohhfethx353ntf2nyqfnxyahetveasorion",
+      "tokenAddress": "BNag7xuKVoHHfethx353nTF2nyQFnxYAHETvEasorion",
+      "description": "DOUMBE is a Solana memecoin born around one fight: Cedric Doumbe vs Jake Paul, December 24, 2026, in Dubai. Fight poster"
     }
   ],
   "fearGreed": {
-    "value": 14,
+    "value": 12,
     "label": "Extreme Fear"
   },
   "command": "Risk-off. Paper flat. Do not chase memes.",
