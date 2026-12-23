@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-23T07:53:24.866201+00:00",
+  "at": "2026-12-23T15:49:26.674051+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47281.0,
-      "changePct": 5.286197633462441,
+      "price": 46423.0,
+      "changePct": 1.925553169901062,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1524.79,
-      "changePct": 5.049754019037279,
+      "price": 1492.79,
+      "changePct": 1.1247010563517683,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.03,
-      "changePct": 3.6344368047221116,
+      "price": 58.3,
+      "changePct": 1.1181130465651696,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 450.02,
-      "changePct": 2.617292276559449,
+      "price": 447.32,
+      "changePct": 0.7165121733308167,
       "source": "CoinGecko"
     }
   ],
@@ -32,11 +32,6 @@
       "url": "https://dexscreener.com/solana/bvgmfvbgvrrp27fgy8frkzsom8gvxx5zt3c6v6dwpump",
       "tokenAddress": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
       "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/a18vntawxrjneoa4mgwobxfrlcnbml3whzcpb5zspump",
-      "tokenAddress": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-      "description": "Red stamp ready. every appeal gets denied and every dip gets shredded"
     },
     {
       "url": "https://dexscreener.com/solana/gpqdtzyroawvcweqkgc6mgvjuy2s1g1xase1lvoepump",
@@ -49,24 +44,29 @@
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
-      "url": "https://dexscreener.com/solana/cbgkscb9a4jeyejmzbzpdgiobpbyo9hmzdp7yu2vpump",
-      "tokenAddress": "CBgKscB9a4JeyeJmzBzpDgioBPBYo9HMzdP7YU2vpump",
-      "description": "The first launchpad where you design an AI robot from scratch"
-    },
-    {
       "url": "https://dexscreener.com/solana/2uvrgfaknzzrytxra3x5dn22cm15tbfpcucznr2f1krv",
       "tokenAddress": "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv",
       "description": "An Anonymous Shiba"
     },
     {
-      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
-      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+      "url": "https://dexscreener.com/solana/cbgkscb9a4jeyejmzbzpdgiobpbyo9hmzdp7yu2vpump",
+      "tokenAddress": "CBgKscB9a4JeyeJmzBzpDgioBPBYo9HMzdP7YU2vpump",
+      "description": "The first launchpad where you design an AI robot from scratch"
+    },
+    {
+      "url": "https://dexscreener.com/solana/8llrmdqzlq2qsjrlfhnd349w5d6twhslgtvkzehupump",
+      "tokenAddress": "8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump",
+      "description": "The Coldest Frog in Crypto."
     },
     {
       "url": "https://dexscreener.com/solana/296dmnfnqjr5fgmkffbdhn4wtzahtv6vu9rhaswnpump",
       "tokenAddress": "296dmNfnqjR5fgMKfFBdhn4WTZAhTV6vU9rHasWNpump",
       "description": "frankfrankfrank"
+    },
+    {
+      "url": "https://dexscreener.com/solana/aupmnmdvabs5lzsef978pmwlmwsdxxjcxh23cc9kpump",
+      "tokenAddress": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump",
+      "description": ""
     }
   ],
   "fearGreed": {
