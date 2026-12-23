@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-23T01:25:39.772049+00:00",
+  "at": "2026-12-23T07:53:24.866201+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47487.0,
-      "changePct": 5.863181908476864,
+      "price": 47281.0,
+      "changePct": 5.286197633462441,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1526.27,
-      "changePct": 3.23148270736925,
+      "price": 1524.79,
+      "changePct": 5.049754019037279,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.28,
-      "changePct": 3.019667039887241,
+      "price": 59.03,
+      "changePct": 3.6344368047221116,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 455.71,
-      "changePct": 3.5822896742726096,
+      "price": 450.02,
+      "changePct": 2.617292276559449,
       "source": "CoinGecko"
     }
   ],
@@ -59,14 +59,14 @@
       "description": "An Anonymous Shiba"
     },
     {
-      "url": "https://dexscreener.com/solana/6wdhwstfjpcjtufwhwxbskiy8jg2ryvfhavwacjvpump",
-      "tokenAddress": "6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump",
-      "description": ""
-    },
-    {
       "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
       "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
+    },
+    {
+      "url": "https://dexscreener.com/solana/296dmnfnqjr5fgmkffbdhn4wtzahtv6vu9rhaswnpump",
+      "tokenAddress": "296dmNfnqjR5fgMKfFBdhn4WTZAhTV6vU9rHasWNpump",
+      "description": "frankfrankfrank"
     }
   ],
   "fearGreed": {
