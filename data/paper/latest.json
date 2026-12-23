@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-22T20:52:05.203464+00:00",
+  "at": "2026-12-23T01:25:39.772049+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 46622.0,
-      "changePct": 4.472888346616059,
+      "price": 47487.0,
+      "changePct": 5.863181908476864,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1512.13,
-      "changePct": 3.1730412162565753,
+      "price": 1526.27,
+      "changePct": 3.23148270736925,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.38,
-      "changePct": 4.322814806061835,
+      "price": 59.28,
+      "changePct": 3.019667039887241,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 452.66,
-      "changePct": 3.689072914950422,
+      "price": 455.71,
+      "changePct": 3.5822896742726096,
       "source": "CoinGecko"
     }
   ],
@@ -49,6 +49,16 @@
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
+      "url": "https://dexscreener.com/solana/cbgkscb9a4jeyejmzbzpdgiobpbyo9hmzdp7yu2vpump",
+      "tokenAddress": "CBgKscB9a4JeyeJmzBzpDgioBPBYo9HMzdP7YU2vpump",
+      "description": "The first launchpad where you design an AI robot from scratch"
+    },
+    {
+      "url": "https://dexscreener.com/solana/2uvrgfaknzzrytxra3x5dn22cm15tbfpcucznr2f1krv",
+      "tokenAddress": "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv",
+      "description": "An Anonymous Shiba"
+    },
+    {
       "url": "https://dexscreener.com/solana/6wdhwstfjpcjtufwhwxbskiy8jg2ryvfhavwacjvpump",
       "tokenAddress": "6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump",
       "description": ""
@@ -57,20 +67,10 @@
       "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
       "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
-    },
-    {
-      "url": "https://dexscreener.com/solana/296dmnfnqjr5fgmkffbdhn4wtzahtv6vu9rhaswnpump",
-      "tokenAddress": "296dmNfnqjR5fgMKfFBdhn4WTZAhTV6vU9rHasWNpump",
-      "description": "frankfrankfrank"
-    },
-    {
-      "url": "https://dexscreener.com/solana/6mfa9hkjjako3nbwhyffaugrxw5g1ayavfyerl96pump",
-      "tokenAddress": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
-      "description": "Artist Frogboy Memes Memecoin"
     }
   ],
   "fearGreed": {
-    "value": 12,
+    "value": 10,
     "label": "Extreme Fear"
   },
   "command": "Watch BTC ETH SOL. Paper only. You click live.",
