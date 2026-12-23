@@ -1,43 +1,33 @@
 {
-  "at": "2026-12-23T15:49:26.674051+00:00",
+  "at": "2026-12-23T21:21:17.628476+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 46423.0,
-      "changePct": 1.925553169901062,
+      "price": 46909.0,
+      "changePct": -0.6598142963379174,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1492.79,
-      "changePct": 1.1247010563517683,
+      "price": 1514.42,
+      "changePct": -0.6706894244853943,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 58.3,
-      "changePct": 1.1181130465651696,
+      "price": 58.81,
+      "changePct": -1.8598550830225515,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 447.32,
-      "changePct": 0.7165121733308167,
+      "price": 452.95,
+      "changePct": -0.580357197279949,
       "source": "CoinGecko"
     }
   ],
   "memes": [
-    {
-      "url": "https://dexscreener.com/solana/bvgmfvbgvrrp27fgy8frkzsom8gvxx5zt3c6v6dwpump",
-      "tokenAddress": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
-      "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/gpqdtzyroawvcweqkgc6mgvjuy2s1g1xase1lvoepump",
-      "tokenAddress": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
-      "description": "SWEENY knows when you are sleeping. She knows when you're awake."
-    },
     {
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -59,13 +49,23 @@
       "description": "The Coldest Frog in Crypto."
     },
     {
-      "url": "https://dexscreener.com/solana/296dmnfnqjr5fgmkffbdhn4wtzahtv6vu9rhaswnpump",
-      "tokenAddress": "296dmNfnqjR5fgMKfFBdhn4WTZAhTV6vU9rHasWNpump",
-      "description": "frankfrankfrank"
-    },
-    {
       "url": "https://dexscreener.com/solana/aupmnmdvabs5lzsef978pmwlmwsdxxjcxh23cc9kpump",
       "tokenAddress": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump",
+      "description": ""
+    },
+    {
+      "url": "https://dexscreener.com/solana/68zwjjjnxdnld7p9a2qrgtsjudnqjfw29b9haqzdtxka",
+      "tokenAddress": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa",
+      "description": "Everything is Whoopzee! Cuz Whoopzee Loves FOREVER!"
+    },
+    {
+      "url": "https://dexscreener.com/solana/diq2lom6l6x1ygzgu8fhryycq63nmqduw2hntzqmpump",
+      "tokenAddress": "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump",
+      "description": "claude wanted the code. the repo said no. MIT + NO CLAUDE, stamped and sent \ud83d\udeab"
+    },
+    {
+      "url": "https://dexscreener.com/solana/24vwewg3bby1bn8eyvrf34q9vkdahp5esuvfv18dyixu",
+      "tokenAddress": "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu",
       "description": ""
     }
   ],
@@ -73,7 +73,7 @@
     "value": 10,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
