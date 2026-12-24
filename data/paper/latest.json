@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-24T01:57:42.295136+00:00",
+  "at": "2026-12-24T08:54:42.930130+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47089.0,
-      "changePct": -0.1037957908451142,
+      "price": 47996.0,
+      "changePct": 1.6145278414473798,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1528.68,
-      "changePct": 0.6053187006741212,
+      "price": 1565.59,
+      "changePct": 3.057268851161652,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 59.07,
-      "changePct": 0.3505085325718522,
+      "price": 60.13,
+      "changePct": 1.96130564976961,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 453.36,
-      "changePct": 0.1451102454725403,
+      "price": 462.6,
+      "changePct": 2.6713808879578123,
       "source": "CoinGecko"
     }
   ],
@@ -34,9 +34,19 @@
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
     },
     {
+      "url": "https://dexscreener.com/solana/cwt57sizgcjqab47x4mpaytqwla8bzuambvqgrtkpump",
+      "tokenAddress": "CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump",
+      "description": "One day from americas biggest holiday!!"
+    },
+    {
       "url": "https://dexscreener.com/solana/8llrmdqzlq2qsjrlfhnd349w5d6twhslgtvkzehupump",
       "tokenAddress": "8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump",
       "description": "The Coldest Frog in Crypto."
+    },
+    {
+      "url": "https://dexscreener.com/solana/ekfyqfrunsqnfjcvtrjxukynwkcmr9zo46h2vujvpump",
+      "tokenAddress": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
+      "description": ""
     },
     {
       "url": "https://dexscreener.com/solana/aupmnmdvabs5lzsef978pmwlmwsdxxjcxh23cc9kpump",
@@ -49,24 +59,14 @@
       "description": "Everything is Whoopzee! Cuz Whoopzee Loves FOREVER!"
     },
     {
-      "url": "https://dexscreener.com/solana/diq2lom6l6x1ygzgu8fhryycq63nmqduw2hntzqmpump",
-      "tokenAddress": "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump",
-      "description": "claude wanted the code. the repo said no. MIT + NO CLAUDE, stamped and sent \ud83d\udeab"
+      "url": "https://dexscreener.com/solana/mamzzmvrpyxds9nzpacuv4f4vdakmixfw8fu7z6pump",
+      "tokenAddress": "mamZzmVrpyXdS9nzpaCUv4F4VDAkmixFW8Fu7z6pump",
+      "description": "Dogs barked. Cats meowed. Frogs croaked. Buno didn't take his hands out of his pockets. Now it's time for the bunny. It'"
     },
     {
       "url": "https://dexscreener.com/solana/dktpwb7sq8nwsnzet8mwbbqw8sbgtmbr7wwesjf3pump",
       "tokenAddress": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
       "description": "I AM RYOSHI.\n\nby the $SHIB founding team."
-    },
-    {
-      "url": "https://dexscreener.com/solana/24vwewg3bby1bn8eyvrf34q9vkdahp5esuvfv18dyixu",
-      "tokenAddress": "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu",
-      "description": ""
-    },
-    {
-      "url": "https://dexscreener.com/solana/7xpxxubvnxxhwctrlujugs4r5hr3gkgj7vknzwwupump",
-      "tokenAddress": "7xpXxUbvnxXhWCtRLuJUgS4r5Hr3gkGj7VkNzwwUpump",
-      "description": "Turn your Solana wallet into a personality card and compare live P&L and trader stats with friends."
     }
   ],
   "fearGreed": {
