@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-24T08:54:42.930130+00:00",
+  "at": "2026-12-24T16:32:38.392816+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 47996.0,
-      "changePct": 1.6145278414473798,
+      "price": 49726.0,
+      "changePct": 6.265666929036817,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1565.59,
-      "changePct": 3.057268851161652,
+      "price": 1581.28,
+      "changePct": 5.36421263476225,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 60.13,
-      "changePct": 1.96130564976961,
+      "price": 61.61,
+      "changePct": 5.103428065652289,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 462.6,
-      "changePct": 2.6713808879578123,
+      "price": 468.35,
+      "changePct": 4.22125257372576,
       "source": "CoinGecko"
     }
   ],
@@ -39,34 +39,34 @@
       "description": "One day from americas biggest holiday!!"
     },
     {
-      "url": "https://dexscreener.com/solana/8llrmdqzlq2qsjrlfhnd349w5d6twhslgtvkzehupump",
-      "tokenAddress": "8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump",
-      "description": "The Coldest Frog in Crypto."
-    },
-    {
       "url": "https://dexscreener.com/solana/ekfyqfrunsqnfjcvtrjxukynwkcmr9zo46h2vujvpump",
       "tokenAddress": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/aupmnmdvabs5lzsef978pmwlmwsdxxjcxh23cc9kpump",
-      "tokenAddress": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump",
-      "description": ""
+      "url": "https://dexscreener.com/solana/699k4kffvvbn3yfget8ugxlbrrvqt2udut1jlcckpump",
+      "tokenAddress": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+      "description": "ZecTerminal is the whole Zcash ecosystem in one terminal. Trade ZEC pairs, bridge native ZEC to and from 30+ chains, lau"
     },
     {
-      "url": "https://dexscreener.com/solana/68zwjjjnxdnld7p9a2qrgtsjudnqjfw29b9haqzdtxka",
-      "tokenAddress": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa",
-      "description": "Everything is Whoopzee! Cuz Whoopzee Loves FOREVER!"
+      "url": "https://dexscreener.com/solana/8er2je36ne1j4ddyjugm5yce4nxetkfkos5ecmcg8uku",
+      "tokenAddress": "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu",
+      "description": "The office with no CEO. AI agents clock in, make the art, publish every day and run their own LinkedIn page. An agent's "
     },
     {
-      "url": "https://dexscreener.com/solana/mamzzmvrpyxds9nzpacuv4f4vdakmixfw8fu7z6pump",
-      "tokenAddress": "mamZzmVrpyXdS9nzpaCUv4F4VDAkmixFW8Fu7z6pump",
-      "description": "Dogs barked. Cats meowed. Frogs croaked. Buno didn't take his hands out of his pockets. Now it's time for the bunny. It'"
+      "url": "https://dexscreener.com/solana/qtvgr1tmqb8co6xqes7ogm188br7yjvefddeqb7xfsl",
+      "tokenAddress": "qtVgR1TMqB8co6XQES7oGM188Br7yJVeFDdeqb7xFsL",
+      "description": "The Original Gangstas, a community of likeminded individuals who all share one belief: the OG always wins.\n\nThe oldest $"
     },
     {
-      "url": "https://dexscreener.com/solana/dktpwb7sq8nwsnzet8mwbbqw8sbgtmbr7wwesjf3pump",
-      "tokenAddress": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
-      "description": "I AM RYOSHI.\n\nby the $SHIB founding team."
+      "url": "https://dexscreener.com/solana/6gvhq8garibzaazmpcc15ufubvycqgo2gy4nuo1dfhju",
+      "tokenAddress": "6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU",
+      "description": "Meet $SNOWBAG, a launchpad on Solana.\n\nLaunch a coin, and an automatic market maker trades it.\n\nIt runs on the creator f"
+    },
+    {
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "tokenAddress": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     }
   ],
   "fearGreed": {
