@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-25T09:04:09.848379+00:00",
+  "at": "2026-12-25T16:37:25.900690+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 50008.0,
-      "changePct": 4.1086872006708655,
+      "price": 49367.0,
+      "changePct": -0.8186922214467879,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1592.86,
-      "changePct": 1.7149923382832455,
+      "price": 1574.46,
+      "changePct": -0.4164144672964464,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 61.98,
-      "changePct": 3.0662549218250343,
+      "price": 60.92,
+      "changePct": -1.00161331608994,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 470.08,
-      "changePct": 1.606454690227251,
+      "price": 465.61,
+      "changePct": -0.6265336085049797,
       "source": "CoinGecko"
     }
   ],
@@ -54,26 +54,26 @@
       "description": "A world forged from a real AI, shattered into 130,010 pieces and post-quantum sealed on Solana. The first PQ AI game (#P"
     },
     {
+      "url": "https://dexscreener.com/solana/699k4kffvvbn3yfget8ugxlbrrvqt2udut1jlcckpump",
+      "tokenAddress": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+      "description": "ZecTerminal is the whole Zcash ecosystem in one terminal. Trade ZEC pairs, bridge native ZEC to and from 30+ chains, lau"
+    },
+    {
+      "url": "https://dexscreener.com/solana/audpzwvbs7cbeb8q3zcodpnrknyvrndlf2uzs2a9pump",
+      "tokenAddress": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
+      "description": "A tiny Santa kitten hid presents in the snowy pines. Follow the pawprints, shake the gift boxes, and see what Cat Mas le"
+    },
+    {
       "url": "https://dexscreener.com/solana/6jwn6hcqszdhg7fvq7slyiwn5xexskmw3qlj529bpump",
       "tokenAddress": "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump",
       "description": "$STAMPED is the official memecoin of StampedFi, built around the people, art, communities and stories that define crypto"
-    },
-    {
-      "url": "https://dexscreener.com/solana/2crkqyabuyyttkbryroqbs1bvhdikybbsgjbcndc7pwc",
-      "tokenAddress": "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc",
-      "description": "AXQ is a community-driven token on Solana designed for fair distribution and long-term alignment. With controlled releas"
-    },
-    {
-      "url": "https://dexscreener.com/solana/fembdox7r1psc4gecvjdsbnbza3bfztcydcatjvjpump",
-      "tokenAddress": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "description": "Three is a marketplace and runtime for 3D AI agents \u2014 autonomous characters that users can discover, deploy, and pay to "
     }
   ],
   "fearGreed": {
     "value": 15,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
