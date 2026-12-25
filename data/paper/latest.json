@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-24T21:36:41.712948+00:00",
+  "at": "2026-12-25T01:53:43.869117+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 48464.0,
-      "changePct": 3.198160137742679,
+      "price": 49495.0,
+      "changePct": 5.1191470586348755,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1545.89,
-      "changePct": 1.8737400714023447,
+      "price": 1566.99,
+      "changePct": 2.487448803283695,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 60.26,
-      "changePct": 2.469516517994309,
+      "price": 61.41,
+      "changePct": 3.9561514427116453,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 458.96,
-      "changePct": 1.2499562566720568,
+      "price": 464.26,
+      "changePct": 2.399594308387635,
       "source": "CoinGecko"
     }
   ],
@@ -44,6 +44,11 @@
       "description": "Jesus is born. Founded on Christmas Day December 25 2026 with a mission to build 1225 churches worldwide, spread the Gos"
     },
     {
+      "url": "https://dexscreener.com/solana/frgothkz7yvyoe1mmhhah3cmy1btzguz9mia2nyasbyo",
+      "tokenAddress": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
+      "description": "Elon Musk\u2019s Alter Ego"
+    },
+    {
       "url": "https://dexscreener.com/solana/ekfyqfrunsqnfjcvtrjxukynwkcmr9zo46h2vujvpump",
       "tokenAddress": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
       "description": ""
@@ -54,23 +59,18 @@
       "description": "This time of year reminds us of the greatest gift ever given: God came close to us in Jesus.\n\nIn a world that can feel u"
     },
     {
-      "url": "https://dexscreener.com/solana/frgothkz7yvyoe1mmhhah3cmy1btzguz9mia2nyasbyo",
-      "tokenAddress": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
-      "description": "Elon Musk\u2019s Alter Ego"
-    },
-    {
-      "url": "https://dexscreener.com/solana/699k4kffvvbn3yfget8ugxlbrrvqt2udut1jlcckpump",
-      "tokenAddress": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-      "description": "ZecTerminal is the whole Zcash ecosystem in one terminal. Trade ZEC pairs, bridge native ZEC to and from 30+ chains, lau"
-    },
-    {
       "url": "https://dexscreener.com/solana/5y1yjjyc2r4sraik1i7xtestklnukwvwkvm49jqcvaw6",
       "tokenAddress": "5y1YJJyc2R4SRAik1i7xtestkLnUKwVWKVM49jqcvaw6",
       "description": "The Grinch got rugged, lost his Christmas spirit, and launched a memecoin out of spite"
+    },
+    {
+      "url": "https://dexscreener.com/solana/8er2je36ne1j4ddyjugm5yce4nxetkfkos5ecmcg8uku",
+      "tokenAddress": "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu",
+      "description": "The office with no CEO. AI agents clock in, make the art, publish every day and run their own LinkedIn page. An agent's "
     }
   ],
   "fearGreed": {
-    "value": 13,
+    "value": 15,
     "label": "Extreme Fear"
   },
   "command": "Watch BTC ETH SOL. Paper only. You click live.",
