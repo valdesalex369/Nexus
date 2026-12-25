@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-25T01:53:43.869117+00:00",
+  "at": "2026-12-25T09:04:09.848379+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 49495.0,
-      "changePct": 5.1191470586348755,
+      "price": 50008.0,
+      "changePct": 4.1086872006708655,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1566.99,
-      "changePct": 2.487448803283695,
+      "price": 1592.86,
+      "changePct": 1.7149923382832455,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 61.41,
-      "changePct": 3.9561514427116453,
+      "price": 61.98,
+      "changePct": 3.0662549218250343,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 464.26,
-      "changePct": 2.399594308387635,
+      "price": 470.08,
+      "changePct": 1.606454690227251,
       "source": "CoinGecko"
     }
   ],
@@ -32,11 +32,6 @@
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "tokenAddress": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
       "description": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec."
-    },
-    {
-      "url": "https://dexscreener.com/solana/cwt57sizgcjqab47x4mpaytqwla8bzuambvqgrtkpump",
-      "tokenAddress": "CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump",
-      "description": "One day from americas biggest holiday!!"
     },
     {
       "url": "https://dexscreener.com/solana/5gxkgqd3oeagc7gkri2m19gpn9znnkjyxqu5k2w6pump",
@@ -49,24 +44,29 @@
       "description": "Elon Musk\u2019s Alter Ego"
     },
     {
-      "url": "https://dexscreener.com/solana/ekfyqfrunsqnfjcvtrjxukynwkcmr9zo46h2vujvpump",
-      "tokenAddress": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
-      "description": ""
-    },
-    {
       "url": "https://dexscreener.com/solana/4nudep46jxo3zffx17dtvgdsrw2pgghuvioxxlbypump",
       "tokenAddress": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
       "description": "This time of year reminds us of the greatest gift ever given: God came close to us in Jesus.\n\nIn a world that can feel u"
     },
     {
-      "url": "https://dexscreener.com/solana/5y1yjjyc2r4sraik1i7xtestklnukwvwkvm49jqcvaw6",
-      "tokenAddress": "5y1YJJyc2R4SRAik1i7xtestkLnUKwVWKVM49jqcvaw6",
-      "description": "The Grinch got rugged, lost his Christmas spirit, and launched a memecoin out of spite"
+      "url": "https://dexscreener.com/solana/ftm1bfhjfwbecfl5eefxb5hu6rj6jnv72szmamwfpump",
+      "tokenAddress": "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump",
+      "description": "A world forged from a real AI, shattered into 130,010 pieces and post-quantum sealed on Solana. The first PQ AI game (#P"
     },
     {
-      "url": "https://dexscreener.com/solana/8er2je36ne1j4ddyjugm5yce4nxetkfkos5ecmcg8uku",
-      "tokenAddress": "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu",
-      "description": "The office with no CEO. AI agents clock in, make the art, publish every day and run their own LinkedIn page. An agent's "
+      "url": "https://dexscreener.com/solana/6jwn6hcqszdhg7fvq7slyiwn5xexskmw3qlj529bpump",
+      "tokenAddress": "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump",
+      "description": "$STAMPED is the official memecoin of StampedFi, built around the people, art, communities and stories that define crypto"
+    },
+    {
+      "url": "https://dexscreener.com/solana/2crkqyabuyyttkbryroqbs1bvhdikybbsgjbcndc7pwc",
+      "tokenAddress": "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc",
+      "description": "AXQ is a community-driven token on Solana designed for fair distribution and long-term alignment. With controlled releas"
+    },
+    {
+      "url": "https://dexscreener.com/solana/fembdox7r1psc4gecvjdsbnbza3bfztcydcatjvjpump",
+      "tokenAddress": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "description": "Three is a marketplace and runtime for 3D AI agents \u2014 autonomous characters that users can discover, deploy, and pay to "
     }
   ],
   "fearGreed": {
