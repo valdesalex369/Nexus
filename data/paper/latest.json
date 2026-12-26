@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-26T01:49:05.298172+00:00",
+  "at": "2026-12-26T08:42:38.565010+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 49991.0,
-      "changePct": 1.0691609989521291,
+      "price": 49070.0,
+      "changePct": -1.607428414292548,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1591.01,
-      "changePct": 1.6177891859030729,
+      "price": 1565.03,
+      "changePct": -1.4215660038627702,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 61.43,
-      "changePct": 0.06418542607092512,
+      "price": 59.91,
+      "changePct": -3.1704402983111675,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 467.07,
-      "changePct": 0.6417996052385406,
+      "price": 464.18,
+      "changePct": -1.1342883105212198,
       "source": "CoinGecko"
     }
   ],
@@ -44,36 +44,36 @@
       "description": ""
     },
     {
-      "url": "https://dexscreener.com/solana/49wr7hxjhdjq5ji6s6gvqfbkne7ws6ezl87pz2yspump",
-      "tokenAddress": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
-      "description": "Everyone else kept inventing reasons to hold the fees, so wobbles asked to help somebody instead."
-    },
-    {
       "url": "https://dexscreener.com/solana/4nmcqf3mp2pd5t8wjnv3du2uxa2hl3awhhrqgfchpump",
       "tokenAddress": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
       "description": "no spine, no stop loss. five tentacles all pointing straight up the order book"
     },
     {
-      "url": "https://dexscreener.com/solana/bwroqegzcmjplgk83ydhnkshdog5anrzwlewv5cgpump",
-      "tokenAddress": "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump",
-      "description": "doge saw the kids waiting on a first stock portfolio and showed up with a warm paw and a tiny heart."
+      "url": "https://dexscreener.com/solana/68zwjjjnxdnld7p9a2qrgtsjudnqjfw29b9haqzdtxka",
+      "tokenAddress": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa",
+      "description": "Everything is Whoopzee! Cuz Whoopzee Loves FOREVER!"
     },
     {
-      "url": "https://dexscreener.com/solana/audpzwvbs7cbeb8q3zcodpnrknyvrndlf2uzs2a9pump",
-      "tokenAddress": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
-      "description": "A tiny Santa kitten hid presents in the snowy pines. Follow the pawprints, shake the gift boxes, and see what Cat Mas le"
+      "url": "https://dexscreener.com/solana/gjrf89vnfwgtja92y5xe7ydu95gv2tngv8fenfaxpump",
+      "tokenAddress": "GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump",
+      "description": "A BEAUTIFUL Christmas narrative. During the recording of a social experiment, where wallets full of cash were dropped in"
     },
     {
-      "url": "https://dexscreener.com/solana/4nudep46jxo3zffx17dtvgdsrw2pgghuvioxxlbypump",
-      "tokenAddress": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "description": "This time of year reminds us of the greatest gift ever given: God came close to us in Jesus.\n\nIn a world that can feel u"
+      "url": "https://dexscreener.com/solana/8er2je36ne1j4ddyjugm5yce4nxetkfkos5ecmcg8uku",
+      "tokenAddress": "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu",
+      "description": "The office with no CEO. AI agents clock in, make the art, publish every day and run their own LinkedIn page. An agent's "
+    },
+    {
+      "url": "https://dexscreener.com/solana/fembdox7r1psc4gecvjdsbnbza3bfztcydcatjvjpump",
+      "tokenAddress": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "description": "Three is a marketplace and runtime for 3D AI agents \u2014 autonomous characters that users can discover, deploy, and pay to "
     }
   ],
   "fearGreed": {
     "value": 15,
     "label": "Extreme Fear"
   },
-  "command": "Watch BTC ETH SOL. Paper only. You click live.",
+  "command": "Risk-off. Paper flat. Do not chase memes.",
   "liveOrders": false,
   "errors": [
     "binance: HTTP 451"
