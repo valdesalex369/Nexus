@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-25T21:38:17.707556+00:00",
+  "at": "2026-12-26T01:49:05.298172+00:00",
   "venue": "paper",
   "tape": [
     {
       "symbol": "BTC",
-      "price": 49759.0,
-      "changePct": 2.7453318336579824,
+      "price": 49991.0,
+      "changePct": 1.0691609989521291,
       "source": "CoinGecko"
     },
     {
       "symbol": "ETH",
-      "price": 1585.0,
-      "changePct": 2.5630628675961704,
+      "price": 1591.01,
+      "changePct": 1.6177891859030729,
       "source": "CoinGecko"
     },
     {
       "symbol": "SOL",
-      "price": 61.18,
-      "changePct": 1.6258376789570688,
+      "price": 61.43,
+      "changePct": 0.06418542607092512,
       "source": "CoinGecko"
     },
     {
       "symbol": "BNB",
-      "price": 466.91,
-      "changePct": 1.8307173855981351,
+      "price": 467.07,
+      "changePct": 0.6417996052385406,
       "source": "CoinGecko"
     }
   ],
@@ -39,14 +39,19 @@
       "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. \ud83e\ude99 B"
     },
     {
+      "url": "https://dexscreener.com/solana/glcwaav7rkcsppapeqaae2r9wreyb4k2zuuwss7xpump",
+      "tokenAddress": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump",
+      "description": ""
+    },
+    {
       "url": "https://dexscreener.com/solana/49wr7hxjhdjq5ji6s6gvqfbkne7ws6ezl87pz2yspump",
       "tokenAddress": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
       "description": "Everyone else kept inventing reasons to hold the fees, so wobbles asked to help somebody instead."
     },
     {
-      "url": "https://dexscreener.com/solana/audpzwvbs7cbeb8q3zcodpnrknyvrndlf2uzs2a9pump",
-      "tokenAddress": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
-      "description": "A tiny Santa kitten hid presents in the snowy pines. Follow the pawprints, shake the gift boxes, and see what Cat Mas le"
+      "url": "https://dexscreener.com/solana/4nmcqf3mp2pd5t8wjnv3du2uxa2hl3awhhrqgfchpump",
+      "tokenAddress": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
+      "description": "no spine, no stop loss. five tentacles all pointing straight up the order book"
     },
     {
       "url": "https://dexscreener.com/solana/bwroqegzcmjplgk83ydhnkshdog5anrzwlewv5cgpump",
@@ -54,19 +59,14 @@
       "description": "doge saw the kids waiting on a first stock portfolio and showed up with a warm paw and a tiny heart."
     },
     {
-      "url": "https://dexscreener.com/solana/699k4kffvvbn3yfget8ugxlbrrvqt2udut1jlcckpump",
-      "tokenAddress": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-      "description": "ZecTerminal is the whole Zcash ecosystem in one terminal. Trade ZEC pairs, bridge native ZEC to and from 30+ chains, lau"
+      "url": "https://dexscreener.com/solana/audpzwvbs7cbeb8q3zcodpnrknyvrndlf2uzs2a9pump",
+      "tokenAddress": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
+      "description": "A tiny Santa kitten hid presents in the snowy pines. Follow the pawprints, shake the gift boxes, and see what Cat Mas le"
     },
     {
       "url": "https://dexscreener.com/solana/4nudep46jxo3zffx17dtvgdsrw2pgghuvioxxlbypump",
       "tokenAddress": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
       "description": "This time of year reminds us of the greatest gift ever given: God came close to us in Jesus.\n\nIn a world that can feel u"
-    },
-    {
-      "url": "https://dexscreener.com/solana/hysvqx9rjwzgvbf8begwgdjtnskybhqx6bnhu9dwpump",
-      "tokenAddress": "Hysvqx9RJWZgVBf8BEgWgdjTnsKYBHQX6BNhU9DWpump",
-      "description": ""
     }
   ],
   "fearGreed": {
